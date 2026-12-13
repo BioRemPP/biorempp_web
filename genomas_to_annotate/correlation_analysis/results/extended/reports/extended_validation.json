@@ -1,0 +1,20 @@
+{
+  "shared_annotated_isolates": 51,
+  "dcpip_treatment_means": 201,
+  "observed_isolates_by_treatment": {
+    "PL1": 51,
+    "PL2": 51,
+    "PP1": 51,
+    "PP2": 48
+  },
+  "missing_dcpip_kept_missing": true,
+  "repeat_subset_isolates": 23,
+  "sources": {
+    "BioRemPP": 51,
+    "KEGG": 51,
+    "HADEG": 51
+  },
+  "outputs_tables": 18,
+  "outputs_figures": 20,
+  "analysis_validation_passed": true
+}

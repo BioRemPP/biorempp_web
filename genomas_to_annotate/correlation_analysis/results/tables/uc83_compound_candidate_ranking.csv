@@ -1,0 +1,104 @@
+compoundclass,compoundname,unique_ko_universe,n_isolates,n_isolates_with_any_ko,score_mean_pct,score_sd_pct,score_range_pct,hadeg_pathways_associated,kegg_pathways_associated,requires_chemical_identity_and_relevance_review,ready_for_bench,rank_within_class,shortlist_top3
+Aliphatic,Glu-P-1,1,51,26,50.98039215686274,50.48781642974013,100.0,,,True,False,1,True
+Aliphatic,Vinyl fluoride,1,51,21,41.1764705882353,49.70501217477084,100.0,,,True,False,2,True
+Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,51,19,37.254901960784316,48.8294350314459,100.0,,Aminobenzoate,True,False,3,True
+Aliphatic,Chloral,1,51,19,37.254901960784316,48.8294350314459,100.0,,Aminobenzoate,True,False,4,False
+Aliphatic,Propylthiouracil,1,51,19,37.254901960784316,48.8294350314459,100.0,,Aminobenzoate,True,False,5,False
+Aliphatic,"1,1,1-Trichloroethane",1,51,13,25.49019607843137,44.01425793945394,100.0,Aromatics,Aromatic,True,False,6,False
+Aliphatic,"1,1,2-Trichloroethane",1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,7,False
+Aliphatic,"1,2,3-Trichloropropane",1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,8,False
+Aliphatic,"1,2-Dichloroethane",1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,9,False
+Aliphatic,"1,2-Epoxybutane",1,51,13,25.49019607843137,44.01425793945394,100.0,Aromatics,Aromatic,True,False,10,False
+Aliphatic,3-Chloro-2-methylpropene,1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,11,False
+Aliphatic,Bis(2-chloroethyl)ether,1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,12,False
+Aliphatic,alpha-Hexachlorocyclohexane,1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,13,False
+Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,14,False
+Aliphatic,"cis-1,3-Dichloropropene",1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,15,False
+Aliphatic,"trans-1,3-Dichloropropene",1,51,13,25.49019607843137,44.01425793945394,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,16,False
+Aliphatic,"1,3-Dichloro-2-propanol",1,51,12,23.529411764705884,42.84033283772499,100.0,,,True,False,17,False
+Aliphatic,Acetamide,1,51,40,78.43137254901961,41.539020162714856,100.0,Polymers,Aminobenzoate; Styrene,True,False,18,False
+Aliphatic,Ethyl acrylate,1,51,40,78.43137254901961,41.539020162714856,100.0,Polymers,Aminobenzoate; Styrene,True,False,19,False
+Aliphatic,"3-Carboxy-cis,cis-muconate",3,51,10,18.30065359477124,38.478695687178536,100.0,Aromatics,Aromatic; Benzoate; PAH,True,False,20,False
+Aliphatic,2-Nitropropane,1,51,45,88.23529411764706,32.53956867279843,100.0,,,True,False,21,False
+Aliphatic,Methylnitrosourea,1,51,45,88.23529411764706,32.53956867279843,100.0,,,True,False,22,False
+Aliphatic,BHC,1,51,6,11.764705882352942,32.53956867279843,100.0,,Aromatic; Caprolactam,True,False,23,False
+Aliphatic,beta-Butyrolactone,1,51,6,11.764705882352942,32.53956867279843,100.0,,Aromatic; Caprolactam,True,False,24,False
+Aliphatic,Vinyl acetate,4,51,43,50.98039215686274,27.36822259196123,100.0,Polymers,,True,False,25,False
+Aliphatic,2-Ethoxyethanol,2,51,50,73.52941176470588,27.116307227332026,100.0,,Aromatic; Cl. alkane and Cl.alkene; Cytochrome P450; Naphthalene,True,False,26,False
+Aliphatic,"1,1,2,2-Tetrachloroethane",3,51,32,26.79738562091503,26.683001532925413,100.0,Alkanes; Biosurfactant,,True,False,27,False
+Aliphatic,Methyl chloride,2,51,26,25.49019607843137,25.243908214870064,50.0,Aromatics,Aromatic; Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,28,False
+Aliphatic,Methyl bromide,3,51,50,75.16339869281045,23.89154871953396,100.0,,,True,False,29,False
+Aliphatic,Chloroform,3,51,28,21.568627450980387,23.873303929763804,100.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene; Styrene,True,False,30,False
+Aliphatic,Ethylene glycol,1,51,3,5.882352941176471,23.763541031440187,100.0,Polymers,PAH,True,False,31,False
+Aliphatic,Cyclohexyl isocyanide,1,51,3,5.882352941176471,23.763541031440184,100.0,,Caprolactam,True,False,32,False
+Aliphatic,Trichloroethene,3,51,39,33.986928104575156,23.560981000545386,66.66666666666666,Alkenes; Aromatics,Aminobenzoate; Aromatic; Cytochrome P450,True,False,33,False
+Aliphatic,Methyl isobutyl ketone,5,51,51,54.90196078431372,21.482322874364204,60.0,,Aromatic; Cl. alkane and Cl.alkene; Cytochrome P450; Naphthalene,True,False,34,False
+Aliphatic,Methane,3,51,20,15.032679738562091,20.345597929769124,66.66666666666666,Aromatics,Aromatic,True,False,35,False
+Aliphatic,Methyl tert-butyl ether,2,51,46,48.03921568627451,19.901719306948053,100.0,Alkanes; Aromatics,Aromatic; Caprolactam; Cl. alkane and Cl.alkene; Cytochrome P450; Naphthalene,True,False,36,False
+Aliphatic,N-Nitrosomorpholine,1,51,2,3.9215686274509802,19.603921176392138,100.0,,,True,False,37,False
+Aliphatic,Digoxin,3,51,38,28.104575163398685,19.29023819864204,66.66666666666666,,,True,False,38,False
+Aliphatic,4-Methylimidazole,4,51,49,38.23529411764706,18.270838224114534,75.0,,,True,False,39,False
+Aliphatic,Acrylamide,3,51,40,27.450980392156858,17.263812316121676,100.0,Polymers,Aminobenzoate; Fluorobenzoate; Styrene,True,False,40,False
+Aliphatic,"1,4-Dioxane",3,51,50,43.7908496732026,16.98390882692775,66.66666666666666,,Aromatic; Cl. alkane and Cl.alkene; Cytochrome P450; Naphthalene; Steroid,True,False,41,False
+Aliphatic,alpha-Chlorohydrin,4,51,51,62.254901960784316,15.307309544469142,50.0,,Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene,True,False,42,False
+Aliphatic,"1,1-Dimethylhydrazine",4,51,9,6.372549019607843,14.868706445839498,50.0,,Aminobenzoate,True,False,43,False
+Aliphatic,Acrylonitrile,3,51,2,2.61437908496732,14.671419313151315,100.0,,Aminobenzoate; Fluorobenzoate; Styrene,True,False,44,False
+Aliphatic,Streptozocin,10,51,50,42.15686274509804,14.326719860483916,60.0,Aromatics,,True,False,45,False
+Aliphatic,Ethyl methanesulfonate,2,51,49,50.0,14.142135623730951,100.0,,,True,False,46,False
+Aliphatic,"2,4-Hexadienal",1,51,1,1.9607843137254901,14.0028008402801,100.0,,Aromatic; Caprolactam,True,False,47,False
+Aliphatic,Ethylene oxide,1,51,1,1.9607843137254901,14.0028008402801,100.0,Alkenes,Cl. alkane and Cl.alkene,True,False,48,False
+Aliphatic,"N,N-Dimethylformamide",1,51,1,1.9607843137254901,14.0028008402801,100.0,,,True,False,49,False
+Aliphatic,Epichlorohydrin,8,51,51,40.19607843137255,13.06563371267255,50.0,Alkenes; Aromatics,Aromatic; Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene; Cytochrome P450,True,False,50,False
+Aliphatic,Acetone,4,51,20,9.803921568627452,12.327237497254828,25.0,,,True,False,51,False
+Aliphatic,Chloral hydrate,6,51,51,49.99999999999999,11.547005383792513,33.33333333333333,,Aromatic; Cl. alkane and Cl.alkene; Cytochrome P450; Naphthalene,True,False,52,False
+Aliphatic,Aziridine,4,51,48,26.96078431372549,11.003564484863485,50.0,,,True,False,53,False
+Aliphatic,Formaldehyde,28,51,51,26.330532212885156,10.545353564139852,42.857142857142854,Alkanes; Alkenes,Aminobenzoate; Aromatic; Cl. alkane and Cl.alkene; Cl. cyclohexane and Cl. benzene; Toluene,True,False,54,False
+Aliphatic,Acetaldehyde,34,51,51,32.35294117647059,10.440140793705204,41.17647058823529,Alkanes; Alkenes; Aromatics; Polymers,Aromatic; Benzoate; Caprolactam; Cl. alkane and Cl.alkene; Cytochrome P450; Dioxin; Naphthalene; Xylene,True,False,55,False
+Aliphatic,Thiouracil,11,51,51,42.067736185383254,10.438451535481525,54.54545454545454,,,True,False,56,False
+Aliphatic,Thioacetamide,14,51,51,44.537815126050425,10.359678043823017,50.00000000000001,Aromatics; Polymers,Aminobenzoate; Aromatic; Cl. alkane and Cl.alkene; Cytochrome P450; Fluorobenzoate; Naphthalene; Styrene,True,False,57,False
+Aliphatic,Ethanol,12,51,51,34.150326797385624,9.465566538304381,41.66666666666667,,Aromatic; Caprolactam; Cl. alkane and Cl.alkene; Cytochrome P450; Naphthalene,True,False,58,False
+Aliphatic,Glycidaldehyde,1,51,51,100.0,0.0,0.0,,,True,False,59,False
+Polyaromatic,"N,N'-Diacetylbenzidine",1,51,27,52.94117647058823,50.410083025008355,100.0,,,True,False,1,True
+Polyaromatic,Fluoranthene,1,51,28,54.90196078431372,50.25425550218042,100.0,,,True,False,2,True
+Polyaromatic,Ochratoxin A,1,51,23,45.09803921568628,50.25425550218042,100.0,,,True,False,3,True
+Polyaromatic,Nitrofen,1,51,32,62.745098039215684,48.829435031445904,100.0,,,True,False,4,False
+Polyaromatic,Benzophenone,1,51,19,37.254901960784316,48.8294350314459,100.0,,,True,False,5,False
+Polyaromatic,"2,3,3',4,5-Pentachlorobiphenyl",1,51,16,31.372549019607842,46.86233489032049,100.0,,,True,False,6,False
+Polyaromatic,"4,4'-Methylenebis(N,N-dimethylaniline)",1,51,16,31.372549019607842,46.86233489032049,100.0,,,True,False,7,False
+Polyaromatic,Benzo[k]fluoranthene,1,51,16,31.372549019607842,46.86233489032049,100.0,Polymers,,True,False,8,False
+Polyaromatic,"3,3'-Dimethylbenzidine",1,51,15,29.41176470588235,46.017899330842226,100.0,,,True,False,9,False
+Polyaromatic,para-(Dimethylamino)azobenzene,1,51,15,29.41176470588235,46.017899330842226,100.0,,,True,False,10,False
+Polyaromatic,Acenaphthene,3,51,37,45.7516339869281,37.09494383858532,100.0,,Aminobenzoate,True,False,11,False
+Polyaromatic,1-Hydroxy-2-naphthoate,1,51,5,9.803921568627452,30.03266195850321,100.0,Aromatics,Aromatic; Dioxin; Naphthalene; PAH,True,False,12,False
+Polyaromatic,"Naphthalene-1,2-diol",1,51,5,9.803921568627452,30.03266195850321,100.0,Aromatics,Aromatic; Dioxin; Naphthalene; PAH,True,False,13,False
+Polyaromatic,2-Naphthylamine,2,51,46,59.80392156862745,30.032661958503205,100.0,,,True,False,14,False
+Polyaromatic,"3,3'-Dimethoxybenzidine",8,51,44,52.205882352941174,27.46655720518832,87.5,Aromatics,,True,False,15,False
+Polyaromatic,Auramine,1,51,4,7.8431372549019605,27.15243823233531,100.0,,,True,False,16,False
+Polyaromatic,Disperse Blue 1,1,51,4,7.8431372549019605,27.15243823233531,100.0,,,True,False,17,False
+Polyaromatic,Arylmercury,4,51,42,41.666666666666664,26.299556396765833,100.0,,,True,False,18,False
+Polyaromatic,Phenolphthalein,2,51,28,27.45098039215686,25.12712775109021,50.0,,Aminobenzoate; Steroid,True,False,19,False
+Polyaromatic,Tamoxifen,2,51,20,19.607843137254903,24.65447499450966,50.0,,Aminobenzoate,True,False,20,False
+Polyaromatic,"(+)-(3S,4R)-cis-3,4-Dihydroxy-3,4-dihydrofluorene",2,51,18,17.647058823529413,24.131989996195312,50.0,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,21,False
+Polyaromatic,Anthracene,2,51,18,17.647058823529413,24.131989996195312,50.0,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,22,False
+Polyaromatic,"Anthracene-cis-1,2-dihydrodiol",2,51,18,17.647058823529413,24.131989996195312,50.0,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,23,False
+Polyaromatic,"Benzo[a]pyrene-cis-9,10-dihydrodiol",2,51,18,17.647058823529413,24.131989996195312,50.0,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,24,False
+Polyaromatic,Fluoren-9-ol,2,51,18,17.647058823529413,24.131989996195312,50.0,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,25,False
+Polyaromatic,Fluorene,2,51,18,17.647058823529413,24.131989996195312,50.0,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,26,False
+Polyaromatic,Etoposide,3,51,45,44.444444444444436,22.771001702132438,66.66666666666666,,,True,False,27,False
+Polyaromatic,para-Aminoazobenzene,3,51,50,60.130718954248366,22.130529785431662,100.0,Aromatics,,True,False,28,False
+Polyaromatic,Aristolochic acid,2,51,10,9.803921568627452,20.04895968158262,50.0,,,True,False,29,False
+Polyaromatic,Methoxychlor,1,51,2,3.9215686274509802,19.603921176392138,100.0,,Steroid,True,False,30,False
+Polyaromatic,Mitomycin,6,51,47,28.75816993464052,16.013338666578704,66.66666666666666,,,True,False,31,False
+Polyaromatic,Mitoxantrone,5,51,50,45.09803921568628,15.921375445558446,60.0,Aromatics; Biosurfactant,Aminobenzoate,True,False,32,False
+Polyaromatic,Sulfasalazine,16,51,50,22.426470588235293,15.571231014088696,62.5,,,True,False,33,False
+Polyaromatic,Amsacrine,6,51,51,92.48366013071896,15.388930180921927,50.0,,,True,False,34,False
+Polyaromatic,Cypermethrin,11,51,51,46.524064171122994,15.064276479901288,54.54545454545455,Alkenes,Cytochrome P450,True,False,35,False
+Polyaromatic,Benzo[a]pyrene,3,51,37,24.183006535947708,15.023583494032927,33.33333333333333,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,36,False
+Polyaromatic,Naphthalene,3,51,37,24.183006535947708,15.023583494032927,33.33333333333333,Aromatics,Aminobenzoate; Aromatic; Ethylbenzene; Naphthalene; Nitrotoluene; PAH,True,False,37,False
+Polyaromatic,"2,2',4,4',6,6'-Hexachlorobiphenyl",1,51,50,98.03921568627452,14.0028008402801,100.0,,,True,False,38,False
+Polyaromatic,"2,2',4,4'-Tetrachlorobiphenyl",1,51,50,98.03921568627452,14.0028008402801,100.0,,,True,False,39,False
+Polyaromatic,"2,2',5,5'-Tetrachlorobiphenyl",1,51,50,98.03921568627452,14.0028008402801,100.0,,,True,False,40,False
+Polyaromatic,"3,4,3',4'-Tetrachlorobiphenyl",1,51,50,98.03921568627452,14.0028008402801,100.0,,,True,False,41,False
+Polyaromatic,"3,4,5,3',4',5'-Hexachlorobiphenyl",1,51,50,98.03921568627452,14.0028008402801,100.0,,,True,False,42,False
+Polyaromatic,Phenytoin,1,51,1,1.9607843137254901,14.0028008402801,100.0,,Aromatic; Caprolactam,True,False,43,False
+Polyaromatic,Nafenopin,5,51,50,57.64705882352941,13.051932469043448,80.0,,,True,False,44,False

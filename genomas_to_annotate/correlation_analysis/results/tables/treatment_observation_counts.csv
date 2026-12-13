@@ -1,0 +1,5 @@
+treatment,n_isolates_observed,n_isolates_expected,n_isolates_missing
+PL1,51,51,0
+PL2,51,51,0
+PP1,51,51,0
+PP2,48,51,3

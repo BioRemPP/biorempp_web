@@ -1,0 +1,4 @@
+compoundclass,annotated_isolates,candidate_guilds,global_selected_guilds,global_selected_isolates,global_unique_compounds,global_covered_compounds,coverage_percent,displayed_guild_facets
+Aliphatic,51,23,6,10,59,59,100.0,8
+Aromatic,51,26,6,11,61,61,100.0,7
+Polyaromatic,51,23,4,6,44,44,100.0,7

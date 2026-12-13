@@ -1,0 +1,17 @@
+{
+  "annotated_isolates": 51,
+  "main_model_observations": 201,
+  "observed_isolates_by_treatment": {
+    "PL1": 51,
+    "PL2": 51,
+    "PP1": 51,
+    "PP2": 48
+  },
+  "missing_values_kept_as_missing": true,
+  "main_gee_models_converged": 5,
+  "main_gee_models_total": 5,
+  "repeat_sensitivity_isolates": 23,
+  "uc83_shortlist_count": 6,
+  "uc83_candidates_released_for_bench": 0,
+  "validation_passed": true
+}

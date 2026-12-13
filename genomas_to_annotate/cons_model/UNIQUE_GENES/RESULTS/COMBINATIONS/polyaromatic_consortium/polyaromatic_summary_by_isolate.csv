@@ -1,0 +1,4 @@
+target_group,compound_classes,sample,total_ko_gene_features,unique_ko_gene_features,total_unique_kos,sample_compounds,unique_feature_compounds,total_target_features_all_samples
+Polyaromatic,Polyaromatic,BD120,40,14,40,27,19,53
+Polyaromatic,Polyaromatic,BD54,29,9,29,28,14,53
+Polyaromatic,Polyaromatic,BD117,19,3,19,17,4,53

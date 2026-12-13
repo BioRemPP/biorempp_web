@@ -1,0 +1,23 @@
+{
+  "cutoff": 50.0,
+  "included_rule": "DCPIP > 50",
+  "excluded_rule": "DCPIP <= 50",
+  "available_observations": 201,
+  "retained_observations": 144,
+  "excluded_observations": 57,
+  "retained_by_treatment": {
+    "PL1": 39,
+    "PL2": 46,
+    "PP1": 30,
+    "PP2": 29
+  },
+  "excluded_by_treatment": {
+    "PL1": 12,
+    "PL2": 5,
+    "PP1": 21,
+    "PP2": 19
+  },
+  "figures": 15,
+  "tables": 19,
+  "passed": true
+}

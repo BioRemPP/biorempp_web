@@ -1,0 +1,193 @@
+Sample,ko,cpd,compoundname,genesymbol,referenceAG,compoundclass,enzyme_activity
+BD120,K00036,C10984,Cypermethrin,G6PD,EPC,Polyaromatic,dehydrogenase
+BD120,K00231,C11065,Nitrofen,PPOX,IARC2B,Polyaromatic,oxidase
+BD120,K00432,C01576,Etoposide,gpx,IARC1,Polyaromatic,peroxidase
+BD120,K00433,C19312,Acenaphthene,cpo,EPA,Polyaromatic,chloroperoxidase
+BD120,K00433,C19312,Acenaphthene,cpo,ATSDR,Polyaromatic,chloroperoxidase
+BD120,K00433,C19425,Fluoranthene,cpo,EPC,Polyaromatic,chloroperoxidase
+BD120,K00433,C19425,Fluoranthene,cpo,ATSDR,Polyaromatic,chloroperoxidase
+BD120,K00433,C19425,Fluoranthene,cpo,WFD,Polyaromatic,chloroperoxidase
+BD120,K00433,C19425,Fluoranthene,cpo,EPA,Polyaromatic,chloroperoxidase
+BD120,K00681,C02227,2-Naphthylamine,ggt,IARC1,Polyaromatic,gamma-glutamyltranspeptidase
+BD120,K00688,C10984,Cypermethrin,PYG,EPC,Polyaromatic,phosphorylase
+BD120,K00823,C10984,Cypermethrin,puuE,EPC,Polyaromatic,aminotransferase
+BD120,K07250,C10984,Cypermethrin,gabT,EPC,Polyaromatic,aminotransferase
+BD120,K00927,C07316,Sulfasalazine,PGK,IARC2B,Polyaromatic,kinase
+BD120,K01090,C10984,Cypermethrin,E3.1.3.16,EPC,Polyaromatic,phosphatase
+BD120,K01104,C11195,Mitoxantrone,E3.1.3.48,IARC2B,Polyaromatic,phosphatase
+BD120,K01179,C01783,Arylmercury,E3.2.1.4,WFD,Polyaromatic,endoglucanase
+BD120,K01179,C01783,Arylmercury,E3.2.1.4,EPC,Polyaromatic,endoglucanase
+BD120,K01255,C19187,para-Aminoazobenzene,CARP,IARC2B,Polyaromatic,aminopeptidase
+BD120,K01259,C19187,para-Aminoazobenzene,pip,IARC2B,Polyaromatic,iminopeptidase
+BD120,K01585,C01783,Arylmercury,speA,EPC,Polyaromatic,decarboxylase
+BD120,K01585,C01783,Arylmercury,speA,WFD,Polyaromatic,decarboxylase
+BD120,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD120,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD120,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD120,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD120,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD120,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD120,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD120,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD120,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD120,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD120,K01732,C06681,Mitomycin,E4.2.2.10,IARC2B,Polyaromatic,lyase
+BD120,K01961,C11371,Nafenopin,accC,IARC2B,Polyaromatic,carboxylase
+BD120,K01962,C11371,Nafenopin,accA,IARC2B,Polyaromatic,carboxylase
+BD120,K01963,C11371,Nafenopin,accD,IARC2B,Polyaromatic,carboxylase
+BD120,K18104,C01576,Etoposide,abcA,IARC1,Polyaromatic,ATP-binding
+BD120,K18104,C09955,Ochratoxin A,abcA,IARC2B,Polyaromatic,ATP-binding
+BD120,K18104,C10984,Cypermethrin,abcA,EPC,Polyaromatic,ATP-binding
+BD120,K18104,C11195,Mitoxantrone,abcA,IARC2B,Polyaromatic,ATP-binding
+BD120,K18104,C19312,Acenaphthene,abcA,ATSDR,Polyaromatic,ATP-binding
+BD120,K18104,C19312,Acenaphthene,abcA,EPA,Polyaromatic,ATP-binding
+BD120,K02274,C19231,"3,3'-Dimethoxybenzidine",coxA,IARC2B,Polyaromatic,oxidase
+BD120,K02275,C19231,"3,3'-Dimethoxybenzidine",coxB,IARC2B,Polyaromatic,oxidase
+BD120,K02276,C19231,"3,3'-Dimethoxybenzidine",coxC,IARC2B,Polyaromatic,oxidase
+BD120,K02277,C19231,"3,3'-Dimethoxybenzidine",coxD,IARC2B,Polyaromatic,oxidase
+BD120,K02469,C01553,Amsacrine,gyrA,IARC2B,Polyaromatic,gyrase
+BD120,K02470,C01553,Amsacrine,gyrB,IARC2B,Polyaromatic,gyrase
+BD120,K02621,C01553,Amsacrine,parC,IARC2B,Polyaromatic,topoisomerase
+BD120,K02622,C01553,Amsacrine,parE,IARC2B,Polyaromatic,topoisomerase
+BD120,K03168,C01553,Amsacrine,topA,IARC2B,Polyaromatic,topoisomerase
+BD120,K03169,C01553,Amsacrine,topB,IARC2B,Polyaromatic,topoisomerase
+BD120,K03206,C14443,"3,3'-Dimethylbenzidine",azr,IARC2B,Polyaromatic,reductase
+BD120,K03206,C19187,para-Aminoazobenzene,azr,IARC2B,Polyaromatic,reductase
+BD120,K03206,C03764,para-(Dimethylamino)azobenzene,azr,IARC2B,Polyaromatic,reductase
+BD120,K03809,C06681,Mitomycin,wrbA,IARC2B,Polyaromatic,dehydrogenase
+BD120,K03928,C10984,Cypermethrin,yvaK,EPC,Polyaromatic,carboxylesterase
+BD120,K14338,C11195,Mitoxantrone,cypD_E,IARC2B,Polyaromatic,cytochrome P450
+BD120,K14338,C14286,Phenolphthalein,cypD_E,IARC2B,Polyaromatic,cytochrome P450
+BD120,K14338,C19312,Acenaphthene,cypD_E,EPA,Polyaromatic,cytochrome P450
+BD120,K14338,C19312,Acenaphthene,cypD_E,ATSDR,Polyaromatic,cytochrome P450
+BD120,K14338,C00829,Naphthalene,cypD_E,WFD,Polyaromatic,cytochrome P450
+BD120,K14338,C00829,Naphthalene,cypD_E,ATSDR,Polyaromatic,cytochrome P450
+BD120,K14338,C00829,Naphthalene,cypD_E,EPC,Polyaromatic,cytochrome P450
+BD120,K14338,C00829,Naphthalene,cypD_E,EPA,Polyaromatic,cytochrome P450
+BD120,K14338,C00829,Naphthalene,cypD_E,CONAMA,Polyaromatic,cytochrome P450
+BD120,K14338,C00829,Naphthalene,cypD_E,IARC2B,Polyaromatic,cytochrome P450
+BD120,K14338,C07108,Tamoxifen,cypD_E,IARC1,Polyaromatic,cytochrome P450
+BD120,K14338,C07535,Benzo[a]pyrene,cypD_E,EPC,Polyaromatic,cytochrome P450
+BD120,K14338,C07535,Benzo[a]pyrene,cypD_E,IARC1,Polyaromatic,cytochrome P450
+BD120,K14338,C07535,Benzo[a]pyrene,cypD_E,EPA,Polyaromatic,cytochrome P450
+BD120,K14338,C07535,Benzo[a]pyrene,cypD_E,CONAMA,Polyaromatic,cytochrome P450
+BD120,K14338,C07535,Benzo[a]pyrene,cypD_E,ATSDR,Polyaromatic,cytochrome P450
+BD120,K14338,C07535,Benzo[a]pyrene,cypD_E,WFD,Polyaromatic,cytochrome P450
+BD120,K14338,C07535,Benzo[a]pyrene,cypD_E,PSL,Polyaromatic,cytochrome P450
+BD120,K16216,C06354,Benzophenone,yueD,IARC2B,Polyaromatic,reductase
+BD120,K18967,C07316,Sulfasalazine,dge1,IARC2B,Polyaromatic,cyclase
+BD120,K19551,C06681,Mitomycin,pelC,IARC2B,Polyaromatic,lyase
+BD120,K19701,C02227,2-Naphthylamine,ywaD,IARC1,Polyaromatic,aminopeptidase
+BD120,K21023,C07316,Sulfasalazine,mucR,IARC2B,Polyaromatic,cyclase
+BD54,K00432,C01576,Etoposide,gpx,IARC1,Polyaromatic,peroxidase
+BD54,K00433,C19312,Acenaphthene,cpo,EPA,Polyaromatic,chloroperoxidase
+BD54,K00433,C19312,Acenaphthene,cpo,ATSDR,Polyaromatic,chloroperoxidase
+BD54,K00433,C19425,Fluoranthene,cpo,EPC,Polyaromatic,chloroperoxidase
+BD54,K00433,C19425,Fluoranthene,cpo,ATSDR,Polyaromatic,chloroperoxidase
+BD54,K00433,C19425,Fluoranthene,cpo,WFD,Polyaromatic,chloroperoxidase
+BD54,K00433,C19425,Fluoranthene,cpo,EPA,Polyaromatic,chloroperoxidase
+BD54,K00681,C02227,2-Naphthylamine,ggt,IARC1,Polyaromatic,gamma-glutamyltranspeptidase
+BD54,K00799,C10984,Cypermethrin,GST,EPC,Polyaromatic,S-transferase
+BD54,K00823,C10984,Cypermethrin,puuE,EPC,Polyaromatic,aminotransferase
+BD54,K07250,C10984,Cypermethrin,gabT,EPC,Polyaromatic,aminotransferase
+BD54,K00927,C07316,Sulfasalazine,PGK,IARC2B,Polyaromatic,kinase
+BD54,K01058,C08469,Aristolochic acid,pldA,IARC1,Polyaromatic,phospholipase
+BD54,K01104,C11195,Mitoxantrone,E3.1.3.48,IARC2B,Polyaromatic,phosphatase
+BD54,K01255,C19187,para-Aminoazobenzene,CARP,IARC2B,Polyaromatic,aminopeptidase
+BD54,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD54,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD54,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD54,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD54,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD54,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD54,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD54,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD54,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD54,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD54,K01961,C11371,Nafenopin,accC,IARC2B,Polyaromatic,carboxylase
+BD54,K01962,C11371,Nafenopin,accA,IARC2B,Polyaromatic,carboxylase
+BD54,K01963,C11371,Nafenopin,accD,IARC2B,Polyaromatic,carboxylase
+BD54,K02469,C01553,Amsacrine,gyrA,IARC2B,Polyaromatic,gyrase
+BD54,K02470,C01553,Amsacrine,gyrB,IARC2B,Polyaromatic,gyrase
+BD54,K02621,C01553,Amsacrine,parC,IARC2B,Polyaromatic,topoisomerase
+BD54,K02622,C01553,Amsacrine,parE,IARC2B,Polyaromatic,topoisomerase
+BD54,K03168,C01553,Amsacrine,topA,IARC2B,Polyaromatic,topoisomerase
+BD54,K03594,C19217,"N,N'-Diacetylbenzidine",bfr,IARC2B,Polyaromatic,bacterioferritin
+BD54,K03809,C06681,Mitomycin,wrbA,IARC2B,Polyaromatic,dehydrogenase
+BD54,K03981,C14135,"4,4'-Methylenebis(N,N-dimethylaniline)",dsbC,IARC2B,Polyaromatic,thiol:disulfide
+BD54,K03981,C14365,"2,3,3',4,5-Pentachlorobiphenyl",dsbC,ATSDR,Polyaromatic,thiol:disulfide
+BD54,K03981,C14365,"2,3,3',4,5-Pentachlorobiphenyl",dsbC,IARC1,Polyaromatic,thiol:disulfide
+BD54,K14581,C00829,Naphthalene,nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C00829,Naphthalene,nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C00829,Naphthalene,nahAa,EPA,Polyaromatic,dioxygenase
+BD54,K14581,C00829,Naphthalene,nahAa,CONAMA,Polyaromatic,dioxygenase
+BD54,K14581,C00829,Naphthalene,nahAa,IARC2B,Polyaromatic,dioxygenase
+BD54,K14581,C00829,Naphthalene,nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C06711,Fluoren-9-ol,nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C06711,Fluoren-9-ol,nahAa,PSL,Polyaromatic,dioxygenase
+BD54,K14581,C06711,Fluoren-9-ol,nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C06711,Fluoren-9-ol,nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C07535,Benzo[a]pyrene,nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C07535,Benzo[a]pyrene,nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C07535,Benzo[a]pyrene,nahAa,EPA,Polyaromatic,dioxygenase
+BD54,K14581,C07535,Benzo[a]pyrene,nahAa,CONAMA,Polyaromatic,dioxygenase
+BD54,K14581,C07535,Benzo[a]pyrene,nahAa,IARC1,Polyaromatic,dioxygenase
+BD54,K14581,C07535,Benzo[a]pyrene,nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C07535,Benzo[a]pyrene,nahAa,PSL,Polyaromatic,dioxygenase
+BD54,K14581,C07715,Fluorene,nahAa,PSL,Polyaromatic,dioxygenase
+BD54,K14581,C07715,Fluorene,nahAa,EPA,Polyaromatic,dioxygenase
+BD54,K14581,C07715,Fluorene,nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C07715,Fluorene,nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C07715,Fluorene,nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C07721,"(+)-(3S,4R)-cis-3,4-Dihydroxy-3,4-dihydrofluorene",nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C07721,"(+)-(3S,4R)-cis-3,4-Dihydroxy-3,4-dihydrofluorene",nahAa,PSL,Polyaromatic,dioxygenase
+BD54,K14581,C07721,"(+)-(3S,4R)-cis-3,4-Dihydroxy-3,4-dihydrofluorene",nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C07721,"(+)-(3S,4R)-cis-3,4-Dihydroxy-3,4-dihydrofluorene",nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C14315,Anthracene,nahAa,EPA,Polyaromatic,dioxygenase
+BD54,K14581,C14315,Anthracene,nahAa,PSL,Polyaromatic,dioxygenase
+BD54,K14581,C14315,Anthracene,nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C14315,Anthracene,nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C14315,Anthracene,nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C16203,"Anthracene-cis-1,2-dihydrodiol",nahAa,PSL,Polyaromatic,dioxygenase
+BD54,K14581,C16203,"Anthracene-cis-1,2-dihydrodiol",nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C16203,"Anthracene-cis-1,2-dihydrodiol",nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C16203,"Anthracene-cis-1,2-dihydrodiol",nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C18276,"Benzo[a]pyrene-cis-9,10-dihydrodiol",nahAa,WFD,Polyaromatic,dioxygenase
+BD54,K14581,C18276,"Benzo[a]pyrene-cis-9,10-dihydrodiol",nahAa,ATSDR,Polyaromatic,dioxygenase
+BD54,K14581,C18276,"Benzo[a]pyrene-cis-9,10-dihydrodiol",nahAa,EPC,Polyaromatic,dioxygenase
+BD54,K14581,C18276,"Benzo[a]pyrene-cis-9,10-dihydrodiol",nahAa,PSL,Polyaromatic,dioxygenase
+BD54,K11263,C11371,Nafenopin,bccA,IARC2B,Polyaromatic,carboxylase
+BD54,K11444,C07316,Sulfasalazine,wspR,IARC2B,Polyaromatic,chemotaxis
+BD54,K20956,C07316,Sulfasalazine,cdgA,IARC2B,Polyaromatic,cyclase
+BD54,K21021,C07316,Sulfasalazine,tpbB,IARC2B,Polyaromatic,cyclase
+BD54,K21020,C07316,Sulfasalazine,siaD,IARC2B,Polyaromatic,cyclase
+BD54,K21023,C07316,Sulfasalazine,mucR,IARC2B,Polyaromatic,cyclase
+BD117,K00036,C10984,Cypermethrin,G6PD,EPC,Polyaromatic,dehydrogenase
+BD117,K00231,C11065,Nitrofen,PPOX,IARC2B,Polyaromatic,oxidase
+BD117,K00758,C06681,Mitomycin,deoA,IARC2B,Polyaromatic,phosphorylase
+BD117,K00927,C07316,Sulfasalazine,PGK,IARC2B,Polyaromatic,kinase
+BD117,K01104,C11195,Mitoxantrone,E3.1.3.48,IARC2B,Polyaromatic,phosphatase
+BD117,K01255,C19187,para-Aminoazobenzene,CARP,IARC2B,Polyaromatic,aminopeptidase
+BD117,K01259,C19187,para-Aminoazobenzene,pip,IARC2B,Polyaromatic,iminopeptidase
+BD117,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD117,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD117,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD117,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD117,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD117,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD117,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD117,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD117,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase
+BD117,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase
+BD117,K02274,C19231,"3,3'-Dimethoxybenzidine",coxA,IARC2B,Polyaromatic,oxidase
+BD117,K02275,C19231,"3,3'-Dimethoxybenzidine",coxB,IARC2B,Polyaromatic,oxidase
+BD117,K02276,C19231,"3,3'-Dimethoxybenzidine",coxC,IARC2B,Polyaromatic,oxidase
+BD117,K02469,C01553,Amsacrine,gyrA,IARC2B,Polyaromatic,gyrase
+BD117,K02470,C01553,Amsacrine,gyrB,IARC2B,Polyaromatic,gyrase
+BD117,K03168,C01553,Amsacrine,topA,IARC2B,Polyaromatic,topoisomerase
+BD117,K03928,C10984,Cypermethrin,yvaK,EPC,Polyaromatic,carboxylesterase
+BD117,K07250,C10984,Cypermethrin,gabT,EPC,Polyaromatic,aminotransferase
+BD117,K11263,C11371,Nafenopin,bccA,IARC2B,Polyaromatic,carboxylase
+BD117,K15733,C19193,Auramine,E1.11.1.19,IARC2B,Polyaromatic,peroxidase
+BD117,K15733,C19236,Disperse Blue 1,E1.11.1.19,IARC2B,Polyaromatic,peroxidase
+BD117,K16045,C11043,Methoxychlor,hsd,ATSDR,Polyaromatic,dehydrogenase

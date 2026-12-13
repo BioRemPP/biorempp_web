@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{pdflscape}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+\title{Analise de genes unicos BioRemPP por consorcio}
+\date{}
+\begin{document}
+\maketitle
+
+\section{Criterio de mapeamento}
+
+Cada entrada unica foi definida pelo par KO e gene symbol do BioRemPP dentro de cada combinacao. Em seguida, cada KO foi consultado contra o organismo KEGG representativo mais compativel com a taxonomia oficial do isolado. Entradas sem gene KEGG indicam que o KO unico nao foi encontrado no organismo representativo usado.
+
+\section{Resultados por combinacao}
+
+\subsection{Consorcio alifatico}
+
+\textbf{Combinacao:} BD127 + E7 + BD117.
+
+Foram avaliadas 35 entradas unicas KO/gene BioRemPP. O mapeamento recuperou 27 entradas de genes KEGG especificas do organismo representativo.
+
+\textbf{KOs unicos por isolado:} E7: 16; BD127: 12; BD117: 7.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{aliphatic_consortium_aliphatic_upset_plot.png}
+\caption{UpSet plot dos genes KO/gene unicos para Consorcio alifatico.}
+\label{fig:aliphatic_consortium:aliphatic}
+\end{figure}
+
+\begin{landscape}
+\scriptsize
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.3cm}>{\raggedright\arraybackslash}p{2.5cm}>{\centering\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}p{4.5cm}>{\centering\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{3.0cm}}
+\caption{Genes unicos mapeados para Consorcio alifatico}\label{tab:aliphatic_consortium:aliphatic}\\
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endfirsthead
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endhead
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K00148 & fdhA & mlu:Mlut\_04320 \\
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K00221 & E4.99.1.2 & -- \\
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K00301 & E1.5.3.1 & -- \\
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K01619 & deoC & mlu:Mlut\_05590 \\
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K01758 & CTH & mlu:Mlut\_22690 \\
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K02825 & pyrR & mlu:Mlut\_12630 \\
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K22363 & etnE & -- \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K00303 & soxB & -- \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K00569 & TPMT & axy:AXYL\_04870 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K00574 & cfa & axy:AXYL\_03852 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K00574 & cfa & axy:AXYL\_04803 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K00824 & dat & axy:AXYL\_03859 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K00824 & dat & axy:AXYL\_06268 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K01053 & gnl & axy:AXYL\_02287 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K01053 & gnl & axy:AXYL\_04712 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K01502 & E3.5.5.7 & -- \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K06163 & phnJ & axy:AXYL\_05075 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K08728 & E2.4.2.6 & -- \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K15228 & mauA & axy:AXYL\_02126 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K15229 & mauB & axy:AXYL\_02123 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K18199 & inhA & axy:AXYL\_02520 \\
+BD127 & Achromobacter & axy & Achromobacter xylosoxidans A8 & K19967 & dta & axy:AXYL\_00071 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00276 & AOC3 & acb:A1S\_1854 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00448 & pcaG & acb:A1S\_1884 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00449 & pcaH & acb:A1S\_1885 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00496 & alkB1\_2 & acb:A1S\_1641 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K01027 & OXCT & -- \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K01568 & PDC & -- \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K03735 & eutB & acb:A1S\_2104 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K03736 & eutC & acb:A1S\_2106 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K03862 & vanA & acb:A1S\_1116 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K03863 & vanB & acb:A1S\_1115 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K13954 & yiaY & acb:A1S\_2098 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K13979 & yahK & acb:A1S\_1788 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K15852 & luxR & -- \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K16161 & mmoC & -- \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K17228 & sfnG & acb:A1S\_3306 \\
+E7 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K21105 & E3.1.1.102 & -- \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{landscape}
+
+\subsection{Consorcio poliaromatico}
+
+\textbf{Combinacao:} BD120 + BD54 + BD117.
+
+Foram avaliadas 18 entradas unicas KO/gene BioRemPP. O mapeamento recuperou 22 entradas de genes KEGG especificas do organismo representativo.
+
+\textbf{KOs unicos por isolado:} BD120: 8; BD54: 8; BD117: 2.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{polyaromatic_consortium_polyaromatic_upset_plot.png}
+\caption{UpSet plot dos genes KO/gene unicos para Consorcio poliaromatico.}
+\label{fig:polyaromatic_consortium:polyaromatic}
+\end{figure}
+
+\begin{landscape}
+\scriptsize
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.3cm}>{\raggedright\arraybackslash}p{2.5cm}>{\centering\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}p{4.5cm}>{\centering\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{3.0cm}}
+\caption{Genes unicos mapeados para Consorcio poliaromatico}\label{tab:polyaromatic_consortium:polyaromatic}\\
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endfirsthead
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endhead
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K15733 & E1.11.1.19 & mlu:Mlut\_19120 \\
+BD117 & Micrococcus luteus & mlu & Micrococcus luteus NCTC 2665 & K16045 & hsd & -- \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K00688 & PYG & bsu:BSU30940 \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K01179 & E3.2.1.4 & bsu:BSU18130 \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K01732 & E4.2.2.10 & bsu:BSU18650 \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K03169 & topB & bsu:BSU04260 \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K03206 & azr & bsu:BSU09340 \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K18104 & abcA & bsu:BSU34820 \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K18967 & dge1 & bsu:BSU09120 \\
+BD120 & Bacillus subtilis & bsu & Bacillus subtilis subsp. subtilis 168 & K19551 & pelC & bsu:BSU34950 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_0136 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_0408 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_1195 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_1199 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_1412 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_1489 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_2087 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K00799 & GST & acb:A1S\_3460 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K01058 & pldA & acb:A1S\_1919 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K03981 & dsbC & acb:A1S\_0240 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K03981 & dsbC & acb:A1S\_2825 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K03981 & dsbC & acb:A1S\_2976 \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K11444 & wspR & -- \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K14581 & nahAa & -- \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K20956 & cdgA & -- \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K21020 & siaD & -- \\
+BD54 & Acinetobacter & acb & Acinetobacter baumannii ATCC 17978 & K21021 & tpbB & acb:A1S\_2986 \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{landscape}
+
+\subsection{Controle negativo: alifaticos}
+
+\textbf{Combinacao:} BD161 + BD2 + BD147.
+
+Foram avaliadas 24 entradas unicas KO/gene BioRemPP. O mapeamento recuperou 19 entradas de genes KEGG especificas do organismo representativo.
+
+\textbf{KOs unicos por isolado:} BD161: 16; BD2: 5; BD147: 3.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{negative_control_aliphatic_upset_plot.png}
+\caption{UpSet plot dos genes KO/gene unicos para Controle negativo: alifaticos.}
+\label{fig:negative_control:aliphatic}
+\end{figure}
+
+\begin{landscape}
+\scriptsize
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.3cm}>{\raggedright\arraybackslash}p{2.5cm}>{\centering\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}p{4.5cm}>{\centering\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{3.0cm}}
+\caption{Genes unicos mapeados para Controle negativo: alifaticos}\label{tab:negative_control:aliphatic}\\
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endfirsthead
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endhead
+BD147 & Cellulomonas & cfl & Cellulomonas flavigena DSM 20109 & K01464 & DPYS & cfl:Cfla\_1432 \\
+BD147 & Cellulomonas & cfl & Cellulomonas flavigena DSM 20109 & K04072 & adhE & cfl:Cfla\_1049 \\
+BD147 & Cellulomonas & cfl & Cellulomonas flavigena DSM 20109 & K05349 & bglX & cfl:Cfla\_3027 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K00263 & E1.4.1.9 & bvq:FHE72\_14610 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K00457 & HPD & bvq:FHE72\_02680 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K00459 & ncd2 & bvq:FHE72\_11455 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K00929 & buk & -- \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K00965 & galT & bvq:FHE72\_21760 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01028 & scoA & bvq:FHE72\_14385 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01029 & scoB & bvq:FHE72\_14380 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01434 & pac & -- \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01495 & GCH1 & bvq:FHE72\_13995 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01574 & adc & -- \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01580 & E4.1.1.15 & -- \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01673 & cynT & bvq:FHE72\_03065 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K04486 & E3.1.3.15B & bvq:FHE72\_18065 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K13531 & adaB & -- \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K16329 & psuG & bvq:FHE72\_03250 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K22278 & pgdA & bvq:FHE72\_05380 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K00823 & puuE & sau:SA2397 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K01620 & ltaE & sau:SA1154 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K07145 & isdG & sau:SA0160 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K07145 & isdG & sau:SA0983 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K12410 & cobB & sau:SA1999 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K18369 & adh2 & -- \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{landscape}
+
+\subsection{Controle negativo: poliaromaticos}
+
+\textbf{Combinacao:} BD161 + BD2 + BD147.
+
+Foram avaliadas 4 entradas unicas KO/gene BioRemPP. O mapeamento recuperou 6 entradas de genes KEGG especificas do organismo representativo.
+
+\textbf{KOs unicos por isolado:} BD161: 2; BD2: 2.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{negative_control_polyaromatic_upset_plot.png}
+\caption{UpSet plot dos genes KO/gene unicos para Controle negativo: poliaromaticos.}
+\label{fig:negative_control:polyaromatic}
+\end{figure}
+
+\begin{landscape}
+\scriptsize
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.3cm}>{\raggedright\arraybackslash}p{2.5cm}>{\centering\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}p{4.5cm}>{\centering\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{3.0cm}}
+\caption{Genes unicos mapeados para Controle negativo: poliaromaticos}\label{tab:negative_control:polyaromatic}\\
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endfirsthead
+\toprule
+Isolado & Taxon oficial & Org. KEGG & Organismo KEGG representativo & KO & Gene BioRemPP & Gene KEGG \\
+\midrule
+\endhead
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01259 & pip & bvq:FHE72\_05555 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01259 & pip & bvq:FHE72\_11780 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01259 & pip & bvq:FHE72\_16605 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K01259 & pip & bvq:FHE72\_16865 \\
+BD161 & Rossellomorea & bvq & Rossellomorea vietnamensis 151-6 & K03809 & wrbA & bvq:FHE72\_07150 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K00823 & puuE & sau:SA2397 \\
+BD2 & Staphylococcus & sau & Staphylococcus aureus subsp. aureus N315 & K07313 & pphA & -- \\
+\bottomrule
+\end{longtable}
+\normalsize
+\end{landscape}
+
+\section{Arquivos de origem}
+
+\begin{itemize}
+\item Figuras: arquivos PNG posicionados na mesma pasta deste documento \texttt{.tex}.
+\item Tabelas por consorcio: arquivos CSV segmentados por combinacao.
+\item Total de linhas tabuladas neste documento: 97
+\end{itemize}
+
+\section{Pares KO/gene compartilhados}
+
+Foram identificados 20 pares KO/gene presentes em mais de um isolado. Esses pares nao foram priorizados nas tabelas de genes unicos, mas ficam registrados como informacao de redundancia funcional para apoiar decisoes de substituicao ou interpretacao do consorcio.
+
+\scriptsize
+\begin{longtable}{>{\centering\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{5.2cm}}
+\caption{Pares KO/gene compartilhados entre isolados}\label{tab:shared_ko_gene_pairs}\\
+\toprule
+KO & Gene BioRemPP & Isolados & Alvos & Compostos associados \\
+\midrule
+\endfirsthead
+\toprule
+KO & Gene BioRemPP & Isolados & Alvos & Compostos associados \\
+\midrule
+\endhead
+K00005 & gldA & BD127; BD147 & Aliphatic & 1,3-Dichloro-2-propanol; 1,4-Dioxane; alpha-Chlorohydrin \\
+K00274 & MAO & BD117; BD161 & Aliphatic & Methyl isobutyl ketone \\
+K00383 & GSR & BD127; BD2 & Aliphatic & Digoxin \\
+K00433 & cpo & BD161; E7 & Aliphatic; Polyaromatic & Acenaphthene; Fluoranthene; Thiouracil \\
+K00758 & deoA & BD117; BD147 & Polyaromatic & Mitomycin \\
+K01046 & lip & BD2; E7 & Aliphatic & Vinyl acetate \\
+K01090 & E3.1.3.16 & BD120; BD161 & Polyaromatic & Cypermethrin \\
+K01563 & dhaA & BD127; BD161 & Aliphatic & 1,1,2-Trichloroethane; 1,2,3-Trichloropropane; 1,2-Dichloroethane; 3-Chloro-2-methylpropene; Bis(2-chloroethyl)ether; Chloroform; Epichlorohydrin; Formaldehyde; Methyl chloride; alpha-Chlorohydrin; alpha-Hexachlorocyclohexane; beta-1,2,3,4,5,6-Hexachlorocyclohexane; cis-1,3-Dichloropropene; trans-1,3-Dichloropropene \\
+K01585 & speA & BD120; BD161 & Polyaromatic & Arylmercury \\
+K02277 & coxD & BD120; BD161 & Polyaromatic & 3,3'-Dimethoxybenzidine \\
+K03594 & bfr & BD161; BD54 & Polyaromatic & N,N'-Diacetylbenzidine \\
+K03782 & katG & BD161; E7 & Aliphatic & Formaldehyde \\
+K04091 & ssuD & BD147; E7 & Aliphatic & 1,1,2,2-Tetrachloroethane; Formaldehyde \\
+K05602 & hisN & BD117; BD147 & Aliphatic & Aziridine \\
+K09007 & folE2 & BD127; BD2 & Aliphatic & Streptozocin \\
+K11751 & ushA & BD161; E7 & Aliphatic & Thioacetamide \\
+K14338 & cypD\_E & BD120; BD161 & Aliphatic; Polyaromatic & 4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone; Chloral; Formaldehyde; Propylthiouracil; Trichloroethene; Acenaphthene; Benzo[a]pyrene; Mitoxantrone; Naphthalene; Phenolphthalein; Tamoxifen \\
+K16216 & yueD & BD120; BD161 & Polyaromatic & Benzophenone \\
+K18370 & adh3 & BD117; BD147 & Aliphatic & Acetone \\
+K19701 & ywaD & BD120; BD161 & Polyaromatic & 2-Naphthylamine \\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\end{document}

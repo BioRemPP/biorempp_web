@@ -1,0 +1,5 @@
+analysis,treatment,feature_name,feature,n,n_genera,partial_spearman_rho,p_value,residual_df,q_bh_four_treatments
+dcpip_gt_50_sensitivity,PL1,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,39,12,0.18744933398581207,0.3491383582461913,25,0.3491383582461913
+dcpip_gt_50_sensitivity,PL2,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,46,14,0.3394457848080198,0.05734559447928068,30,0.11469118895856135
+dcpip_gt_50_sensitivity,PP1,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,30,10,-0.3014122368451578,0.19654886534877739,18,0.26206515379836987
+dcpip_gt_50_sensitivity,PP2,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,29,11,0.7371862633999251,0.0004819239182594977,16,0.001927695673037991

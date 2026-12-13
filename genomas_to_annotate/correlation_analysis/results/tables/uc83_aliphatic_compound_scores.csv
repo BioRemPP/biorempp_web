@@ -1,0 +1,3010 @@
+sample,compoundclass,compoundname,unique_kos_in_sample,unique_kos_in_dataset,uc83_completeness_pct
+AP1BH01-1,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+AP1BH01-1,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+AP1BH01-1,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+AP1BH01-1,Aliphatic,"1,1-Dimethylhydrazine",1,4,25.0
+AP1BH01-1,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+AP1BH01-1,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+AP1BH01-1,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+AP1BH01-1,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+AP1BH01-1,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+AP1BH01-1,Aliphatic,"2,4-Hexadienal",0,1,0.0
+AP1BH01-1,Aliphatic,2-Ethoxyethanol,1,2,50.0
+AP1BH01-1,Aliphatic,2-Nitropropane,1,1,100.0
+AP1BH01-1,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+AP1BH01-1,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+AP1BH01-1,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+AP1BH01-1,Aliphatic,4-Methylimidazole,1,4,25.0
+AP1BH01-1,Aliphatic,Acetaldehyde,13,34,38.23529411764706
+AP1BH01-1,Aliphatic,Acetamide,1,1,100.0
+AP1BH01-1,Aliphatic,Acetone,0,4,0.0
+AP1BH01-1,Aliphatic,Acrylamide,1,3,33.33333333333333
+AP1BH01-1,Aliphatic,Acrylonitrile,0,3,0.0
+AP1BH01-1,Aliphatic,Aziridine,2,4,50.0
+AP1BH01-1,Aliphatic,BHC,1,1,100.0
+AP1BH01-1,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+AP1BH01-1,Aliphatic,Chloral,0,1,0.0
+AP1BH01-1,Aliphatic,Chloral hydrate,3,6,50.0
+AP1BH01-1,Aliphatic,Chloroform,0,3,0.0
+AP1BH01-1,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+AP1BH01-1,Aliphatic,Digoxin,2,3,66.66666666666666
+AP1BH01-1,Aliphatic,Epichlorohydrin,4,8,50.0
+AP1BH01-1,Aliphatic,Ethanol,5,12,41.66666666666667
+AP1BH01-1,Aliphatic,Ethyl acrylate,1,1,100.0
+AP1BH01-1,Aliphatic,Ethyl methanesulfonate,2,2,100.0
+AP1BH01-1,Aliphatic,Ethylene glycol,0,1,0.0
+AP1BH01-1,Aliphatic,Ethylene oxide,0,1,0.0
+AP1BH01-1,Aliphatic,Formaldehyde,12,28,42.857142857142854
+AP1BH01-1,Aliphatic,Glu-P-1,0,1,0.0
+AP1BH01-1,Aliphatic,Glycidaldehyde,1,1,100.0
+AP1BH01-1,Aliphatic,Methane,1,3,33.33333333333333
+AP1BH01-1,Aliphatic,Methyl bromide,2,3,66.66666666666666
+AP1BH01-1,Aliphatic,Methyl chloride,0,2,0.0
+AP1BH01-1,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+AP1BH01-1,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+AP1BH01-1,Aliphatic,Methylnitrosourea,0,1,0.0
+AP1BH01-1,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+AP1BH01-1,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+AP1BH01-1,Aliphatic,Propylthiouracil,0,1,0.0
+AP1BH01-1,Aliphatic,Streptozocin,1,10,10.0
+AP1BH01-1,Aliphatic,Thioacetamide,6,14,42.857142857142854
+AP1BH01-1,Aliphatic,Thiouracil,4,11,36.36363636363637
+AP1BH01-1,Aliphatic,Trichloroethene,1,3,33.33333333333333
+AP1BH01-1,Aliphatic,Vinyl acetate,0,4,0.0
+AP1BH01-1,Aliphatic,Vinyl fluoride,1,1,100.0
+AP1BH01-1,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+AP1BH01-1,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+AP1BH01-1,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+AP1BH01-1,Aliphatic,beta-Butyrolactone,1,1,100.0
+AP1BH01-1,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+AP1BH01-1,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD1,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD1,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD1,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD1,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD1,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD1,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD1,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD1,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD1,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD1,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD1,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD1,Aliphatic,2-Nitropropane,1,1,100.0
+BD1,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD1,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD1,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD1,Aliphatic,4-Methylimidazole,2,4,50.0
+BD1,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD1,Aliphatic,Acetamide,1,1,100.0
+BD1,Aliphatic,Acetone,1,4,25.0
+BD1,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD1,Aliphatic,Acrylonitrile,0,3,0.0
+BD1,Aliphatic,Aziridine,2,4,50.0
+BD1,Aliphatic,BHC,0,1,0.0
+BD1,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD1,Aliphatic,Chloral,0,1,0.0
+BD1,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD1,Aliphatic,Chloroform,0,3,0.0
+BD1,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD1,Aliphatic,Digoxin,0,3,0.0
+BD1,Aliphatic,Epichlorohydrin,1,8,12.5
+BD1,Aliphatic,Ethanol,3,12,25.0
+BD1,Aliphatic,Ethyl acrylate,1,1,100.0
+BD1,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD1,Aliphatic,Ethylene glycol,0,1,0.0
+BD1,Aliphatic,Ethylene oxide,0,1,0.0
+BD1,Aliphatic,Formaldehyde,7,28,25.0
+BD1,Aliphatic,Glu-P-1,0,1,0.0
+BD1,Aliphatic,Glycidaldehyde,1,1,100.0
+BD1,Aliphatic,Methane,0,3,0.0
+BD1,Aliphatic,Methyl bromide,1,3,33.33333333333333
+BD1,Aliphatic,Methyl chloride,0,2,0.0
+BD1,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD1,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD1,Aliphatic,Methylnitrosourea,1,1,100.0
+BD1,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD1,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD1,Aliphatic,Propylthiouracil,0,1,0.0
+BD1,Aliphatic,Streptozocin,3,10,30.0
+BD1,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD1,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD1,Aliphatic,Trichloroethene,0,3,0.0
+BD1,Aliphatic,Vinyl acetate,0,4,0.0
+BD1,Aliphatic,Vinyl fluoride,1,1,100.0
+BD1,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD1,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD1,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD1,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD1,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD1,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD101,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD101,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD101,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD101,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD101,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD101,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD101,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD101,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD101,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD101,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD101,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD101,Aliphatic,2-Nitropropane,1,1,100.0
+BD101,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD101,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD101,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD101,Aliphatic,4-Methylimidazole,1,4,25.0
+BD101,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD101,Aliphatic,Acetamide,1,1,100.0
+BD101,Aliphatic,Acetone,1,4,25.0
+BD101,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD101,Aliphatic,Acrylonitrile,0,3,0.0
+BD101,Aliphatic,Aziridine,1,4,25.0
+BD101,Aliphatic,BHC,0,1,0.0
+BD101,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD101,Aliphatic,Chloral,0,1,0.0
+BD101,Aliphatic,Chloral hydrate,3,6,50.0
+BD101,Aliphatic,Chloroform,1,3,33.33333333333333
+BD101,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD101,Aliphatic,Digoxin,1,3,33.33333333333333
+BD101,Aliphatic,Epichlorohydrin,4,8,50.0
+BD101,Aliphatic,Ethanol,5,12,41.66666666666667
+BD101,Aliphatic,Ethyl acrylate,1,1,100.0
+BD101,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD101,Aliphatic,Ethylene glycol,0,1,0.0
+BD101,Aliphatic,Ethylene oxide,0,1,0.0
+BD101,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD101,Aliphatic,Glu-P-1,0,1,0.0
+BD101,Aliphatic,Glycidaldehyde,1,1,100.0
+BD101,Aliphatic,Methane,1,3,33.33333333333333
+BD101,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD101,Aliphatic,Methyl chloride,1,2,50.0
+BD101,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD101,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD101,Aliphatic,Methylnitrosourea,1,1,100.0
+BD101,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD101,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD101,Aliphatic,Propylthiouracil,0,1,0.0
+BD101,Aliphatic,Streptozocin,4,10,40.0
+BD101,Aliphatic,Thioacetamide,7,14,50.0
+BD101,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD101,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD101,Aliphatic,Vinyl acetate,2,4,50.0
+BD101,Aliphatic,Vinyl fluoride,1,1,100.0
+BD101,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD101,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD101,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD101,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD101,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD101,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD105,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD105,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD105,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD105,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD105,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD105,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD105,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD105,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD105,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD105,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD105,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD105,Aliphatic,2-Nitropropane,1,1,100.0
+BD105,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD105,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD105,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD105,Aliphatic,4-Methylimidazole,1,4,25.0
+BD105,Aliphatic,Acetaldehyde,16,34,47.05882352941176
+BD105,Aliphatic,Acetamide,1,1,100.0
+BD105,Aliphatic,Acetone,1,4,25.0
+BD105,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD105,Aliphatic,Acrylonitrile,0,3,0.0
+BD105,Aliphatic,Aziridine,1,4,25.0
+BD105,Aliphatic,BHC,0,1,0.0
+BD105,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD105,Aliphatic,Chloral,0,1,0.0
+BD105,Aliphatic,Chloral hydrate,3,6,50.0
+BD105,Aliphatic,Chloroform,1,3,33.33333333333333
+BD105,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD105,Aliphatic,Digoxin,1,3,33.33333333333333
+BD105,Aliphatic,Epichlorohydrin,5,8,62.5
+BD105,Aliphatic,Ethanol,5,12,41.66666666666667
+BD105,Aliphatic,Ethyl acrylate,1,1,100.0
+BD105,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD105,Aliphatic,Ethylene glycol,0,1,0.0
+BD105,Aliphatic,Ethylene oxide,0,1,0.0
+BD105,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD105,Aliphatic,Glu-P-1,0,1,0.0
+BD105,Aliphatic,Glycidaldehyde,1,1,100.0
+BD105,Aliphatic,Methane,2,3,66.66666666666666
+BD105,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD105,Aliphatic,Methyl chloride,1,2,50.0
+BD105,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD105,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD105,Aliphatic,Methylnitrosourea,1,1,100.0
+BD105,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD105,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD105,Aliphatic,Propylthiouracil,0,1,0.0
+BD105,Aliphatic,Streptozocin,4,10,40.0
+BD105,Aliphatic,Thioacetamide,7,14,50.0
+BD105,Aliphatic,Thiouracil,7,11,63.63636363636363
+BD105,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD105,Aliphatic,Vinyl acetate,2,4,50.0
+BD105,Aliphatic,Vinyl fluoride,1,1,100.0
+BD105,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD105,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD105,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD105,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD105,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD105,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD106,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD106,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD106,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD106,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD106,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD106,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD106,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD106,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD106,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD106,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD106,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD106,Aliphatic,2-Nitropropane,1,1,100.0
+BD106,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD106,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD106,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD106,Aliphatic,4-Methylimidazole,1,4,25.0
+BD106,Aliphatic,Acetaldehyde,16,34,47.05882352941176
+BD106,Aliphatic,Acetamide,1,1,100.0
+BD106,Aliphatic,Acetone,1,4,25.0
+BD106,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD106,Aliphatic,Acrylonitrile,0,3,0.0
+BD106,Aliphatic,Aziridine,1,4,25.0
+BD106,Aliphatic,BHC,0,1,0.0
+BD106,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD106,Aliphatic,Chloral,0,1,0.0
+BD106,Aliphatic,Chloral hydrate,3,6,50.0
+BD106,Aliphatic,Chloroform,1,3,33.33333333333333
+BD106,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD106,Aliphatic,Digoxin,1,3,33.33333333333333
+BD106,Aliphatic,Epichlorohydrin,5,8,62.5
+BD106,Aliphatic,Ethanol,5,12,41.66666666666667
+BD106,Aliphatic,Ethyl acrylate,1,1,100.0
+BD106,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD106,Aliphatic,Ethylene glycol,0,1,0.0
+BD106,Aliphatic,Ethylene oxide,0,1,0.0
+BD106,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD106,Aliphatic,Glu-P-1,0,1,0.0
+BD106,Aliphatic,Glycidaldehyde,1,1,100.0
+BD106,Aliphatic,Methane,2,3,66.66666666666666
+BD106,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD106,Aliphatic,Methyl chloride,1,2,50.0
+BD106,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD106,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD106,Aliphatic,Methylnitrosourea,1,1,100.0
+BD106,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD106,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD106,Aliphatic,Propylthiouracil,0,1,0.0
+BD106,Aliphatic,Streptozocin,4,10,40.0
+BD106,Aliphatic,Thioacetamide,7,14,50.0
+BD106,Aliphatic,Thiouracil,7,11,63.63636363636363
+BD106,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD106,Aliphatic,Vinyl acetate,2,4,50.0
+BD106,Aliphatic,Vinyl fluoride,1,1,100.0
+BD106,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD106,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD106,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD106,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD106,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD106,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD107,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD107,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD107,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD107,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD107,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD107,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD107,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD107,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD107,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD107,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD107,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD107,Aliphatic,2-Nitropropane,1,1,100.0
+BD107,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD107,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD107,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD107,Aliphatic,4-Methylimidazole,1,4,25.0
+BD107,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD107,Aliphatic,Acetamide,1,1,100.0
+BD107,Aliphatic,Acetone,1,4,25.0
+BD107,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD107,Aliphatic,Acrylonitrile,0,3,0.0
+BD107,Aliphatic,Aziridine,1,4,25.0
+BD107,Aliphatic,BHC,0,1,0.0
+BD107,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD107,Aliphatic,Chloral,0,1,0.0
+BD107,Aliphatic,Chloral hydrate,3,6,50.0
+BD107,Aliphatic,Chloroform,1,3,33.33333333333333
+BD107,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD107,Aliphatic,Digoxin,1,3,33.33333333333333
+BD107,Aliphatic,Epichlorohydrin,4,8,50.0
+BD107,Aliphatic,Ethanol,5,12,41.66666666666667
+BD107,Aliphatic,Ethyl acrylate,1,1,100.0
+BD107,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD107,Aliphatic,Ethylene glycol,0,1,0.0
+BD107,Aliphatic,Ethylene oxide,0,1,0.0
+BD107,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD107,Aliphatic,Glu-P-1,0,1,0.0
+BD107,Aliphatic,Glycidaldehyde,1,1,100.0
+BD107,Aliphatic,Methane,1,3,33.33333333333333
+BD107,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD107,Aliphatic,Methyl chloride,1,2,50.0
+BD107,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD107,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD107,Aliphatic,Methylnitrosourea,1,1,100.0
+BD107,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD107,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD107,Aliphatic,Propylthiouracil,0,1,0.0
+BD107,Aliphatic,Streptozocin,4,10,40.0
+BD107,Aliphatic,Thioacetamide,7,14,50.0
+BD107,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD107,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD107,Aliphatic,Vinyl acetate,2,4,50.0
+BD107,Aliphatic,Vinyl fluoride,1,1,100.0
+BD107,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD107,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD107,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD107,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD107,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD107,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD108,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD108,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD108,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD108,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD108,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD108,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD108,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD108,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD108,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD108,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD108,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD108,Aliphatic,2-Nitropropane,1,1,100.0
+BD108,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD108,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD108,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD108,Aliphatic,4-Methylimidazole,1,4,25.0
+BD108,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD108,Aliphatic,Acetamide,1,1,100.0
+BD108,Aliphatic,Acetone,1,4,25.0
+BD108,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD108,Aliphatic,Acrylonitrile,0,3,0.0
+BD108,Aliphatic,Aziridine,1,4,25.0
+BD108,Aliphatic,BHC,0,1,0.0
+BD108,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD108,Aliphatic,Chloral,0,1,0.0
+BD108,Aliphatic,Chloral hydrate,3,6,50.0
+BD108,Aliphatic,Chloroform,1,3,33.33333333333333
+BD108,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD108,Aliphatic,Digoxin,1,3,33.33333333333333
+BD108,Aliphatic,Epichlorohydrin,4,8,50.0
+BD108,Aliphatic,Ethanol,5,12,41.66666666666667
+BD108,Aliphatic,Ethyl acrylate,1,1,100.0
+BD108,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD108,Aliphatic,Ethylene glycol,0,1,0.0
+BD108,Aliphatic,Ethylene oxide,0,1,0.0
+BD108,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD108,Aliphatic,Glu-P-1,0,1,0.0
+BD108,Aliphatic,Glycidaldehyde,1,1,100.0
+BD108,Aliphatic,Methane,1,3,33.33333333333333
+BD108,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD108,Aliphatic,Methyl chloride,1,2,50.0
+BD108,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD108,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD108,Aliphatic,Methylnitrosourea,1,1,100.0
+BD108,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD108,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD108,Aliphatic,Propylthiouracil,0,1,0.0
+BD108,Aliphatic,Streptozocin,4,10,40.0
+BD108,Aliphatic,Thioacetamide,7,14,50.0
+BD108,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD108,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD108,Aliphatic,Vinyl acetate,2,4,50.0
+BD108,Aliphatic,Vinyl fluoride,1,1,100.0
+BD108,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD108,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD108,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD108,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD108,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD108,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD117,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD117,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD117,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD117,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD117,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD117,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD117,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD117,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD117,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD117,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD117,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD117,Aliphatic,2-Nitropropane,1,1,100.0
+BD117,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD117,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD117,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD117,Aliphatic,4-Methylimidazole,1,4,25.0
+BD117,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD117,Aliphatic,Acetamide,1,1,100.0
+BD117,Aliphatic,Acetone,1,4,25.0
+BD117,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD117,Aliphatic,Acrylonitrile,0,3,0.0
+BD117,Aliphatic,Aziridine,2,4,50.0
+BD117,Aliphatic,BHC,0,1,0.0
+BD117,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD117,Aliphatic,Chloral,0,1,0.0
+BD117,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD117,Aliphatic,Chloroform,0,3,0.0
+BD117,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD117,Aliphatic,Digoxin,0,3,0.0
+BD117,Aliphatic,Epichlorohydrin,1,8,12.5
+BD117,Aliphatic,Ethanol,2,12,16.666666666666664
+BD117,Aliphatic,Ethyl acrylate,1,1,100.0
+BD117,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD117,Aliphatic,Ethylene glycol,0,1,0.0
+BD117,Aliphatic,Ethylene oxide,1,1,100.0
+BD117,Aliphatic,Formaldehyde,5,28,17.857142857142858
+BD117,Aliphatic,Glu-P-1,0,1,0.0
+BD117,Aliphatic,Glycidaldehyde,1,1,100.0
+BD117,Aliphatic,Methane,1,3,33.33333333333333
+BD117,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD117,Aliphatic,Methyl chloride,0,2,0.0
+BD117,Aliphatic,Methyl isobutyl ketone,2,5,40.0
+BD117,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD117,Aliphatic,Methylnitrosourea,1,1,100.0
+BD117,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD117,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD117,Aliphatic,Propylthiouracil,0,1,0.0
+BD117,Aliphatic,Streptozocin,4,10,40.0
+BD117,Aliphatic,Thioacetamide,4,14,28.57142857142857
+BD117,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD117,Aliphatic,Trichloroethene,0,3,0.0
+BD117,Aliphatic,Vinyl acetate,1,4,25.0
+BD117,Aliphatic,Vinyl fluoride,0,1,0.0
+BD117,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD117,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD117,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD117,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD117,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD117,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD120,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD120,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD120,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD120,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD120,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD120,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD120,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD120,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD120,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD120,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD120,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD120,Aliphatic,2-Nitropropane,1,1,100.0
+BD120,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD120,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD120,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD120,Aliphatic,4-Methylimidazole,2,4,50.0
+BD120,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD120,Aliphatic,Acetamide,0,1,0.0
+BD120,Aliphatic,Acetone,0,4,0.0
+BD120,Aliphatic,Acrylamide,0,3,0.0
+BD120,Aliphatic,Acrylonitrile,0,3,0.0
+BD120,Aliphatic,Aziridine,1,4,25.0
+BD120,Aliphatic,BHC,0,1,0.0
+BD120,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD120,Aliphatic,Chloral,1,1,100.0
+BD120,Aliphatic,Chloral hydrate,3,6,50.0
+BD120,Aliphatic,Chloroform,1,3,33.33333333333333
+BD120,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD120,Aliphatic,Digoxin,1,3,33.33333333333333
+BD120,Aliphatic,Epichlorohydrin,3,8,37.5
+BD120,Aliphatic,Ethanol,3,12,25.0
+BD120,Aliphatic,Ethyl acrylate,0,1,0.0
+BD120,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD120,Aliphatic,Ethylene glycol,0,1,0.0
+BD120,Aliphatic,Ethylene oxide,0,1,0.0
+BD120,Aliphatic,Formaldehyde,10,28,35.714285714285715
+BD120,Aliphatic,Glu-P-1,1,1,100.0
+BD120,Aliphatic,Glycidaldehyde,1,1,100.0
+BD120,Aliphatic,Methane,0,3,0.0
+BD120,Aliphatic,Methyl bromide,3,3,100.0
+BD120,Aliphatic,Methyl chloride,1,2,50.0
+BD120,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD120,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD120,Aliphatic,Methylnitrosourea,1,1,100.0
+BD120,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD120,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD120,Aliphatic,Propylthiouracil,1,1,100.0
+BD120,Aliphatic,Streptozocin,6,10,60.0
+BD120,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD120,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD120,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD120,Aliphatic,Vinyl acetate,3,4,75.0
+BD120,Aliphatic,Vinyl fluoride,0,1,0.0
+BD120,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD120,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD120,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD120,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD120,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD120,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD121,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD121,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD121,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD121,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD121,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD121,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD121,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD121,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD121,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD121,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD121,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD121,Aliphatic,2-Nitropropane,1,1,100.0
+BD121,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD121,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD121,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD121,Aliphatic,4-Methylimidazole,2,4,50.0
+BD121,Aliphatic,Acetaldehyde,8,34,23.52941176470588
+BD121,Aliphatic,Acetamide,1,1,100.0
+BD121,Aliphatic,Acetone,0,4,0.0
+BD121,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD121,Aliphatic,Acrylonitrile,0,3,0.0
+BD121,Aliphatic,Aziridine,1,4,25.0
+BD121,Aliphatic,BHC,0,1,0.0
+BD121,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD121,Aliphatic,Chloral,1,1,100.0
+BD121,Aliphatic,Chloral hydrate,3,6,50.0
+BD121,Aliphatic,Chloroform,0,3,0.0
+BD121,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD121,Aliphatic,Digoxin,1,3,33.33333333333333
+BD121,Aliphatic,Epichlorohydrin,3,8,37.5
+BD121,Aliphatic,Ethanol,4,12,33.33333333333333
+BD121,Aliphatic,Ethyl acrylate,1,1,100.0
+BD121,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD121,Aliphatic,Ethylene glycol,0,1,0.0
+BD121,Aliphatic,Ethylene oxide,0,1,0.0
+BD121,Aliphatic,Formaldehyde,7,28,25.0
+BD121,Aliphatic,Glu-P-1,1,1,100.0
+BD121,Aliphatic,Glycidaldehyde,1,1,100.0
+BD121,Aliphatic,Methane,0,3,0.0
+BD121,Aliphatic,Methyl bromide,3,3,100.0
+BD121,Aliphatic,Methyl chloride,0,2,0.0
+BD121,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD121,Aliphatic,Methyl tert-butyl ether,0,2,0.0
+BD121,Aliphatic,Methylnitrosourea,1,1,100.0
+BD121,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD121,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD121,Aliphatic,Propylthiouracil,1,1,100.0
+BD121,Aliphatic,Streptozocin,4,10,40.0
+BD121,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD121,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD121,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD121,Aliphatic,Vinyl acetate,3,4,75.0
+BD121,Aliphatic,Vinyl fluoride,0,1,0.0
+BD121,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD121,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD121,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD121,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD121,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD121,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD126,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD126,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD126,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD126,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD126,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD126,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD126,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD126,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD126,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD126,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD126,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD126,Aliphatic,2-Nitropropane,1,1,100.0
+BD126,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD126,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD126,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD126,Aliphatic,4-Methylimidazole,2,4,50.0
+BD126,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD126,Aliphatic,Acetamide,0,1,0.0
+BD126,Aliphatic,Acetone,0,4,0.0
+BD126,Aliphatic,Acrylamide,0,3,0.0
+BD126,Aliphatic,Acrylonitrile,0,3,0.0
+BD126,Aliphatic,Aziridine,1,4,25.0
+BD126,Aliphatic,BHC,0,1,0.0
+BD126,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD126,Aliphatic,Chloral,1,1,100.0
+BD126,Aliphatic,Chloral hydrate,3,6,50.0
+BD126,Aliphatic,Chloroform,1,3,33.33333333333333
+BD126,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD126,Aliphatic,Digoxin,1,3,33.33333333333333
+BD126,Aliphatic,Epichlorohydrin,3,8,37.5
+BD126,Aliphatic,Ethanol,3,12,25.0
+BD126,Aliphatic,Ethyl acrylate,0,1,0.0
+BD126,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD126,Aliphatic,Ethylene glycol,0,1,0.0
+BD126,Aliphatic,Ethylene oxide,0,1,0.0
+BD126,Aliphatic,Formaldehyde,10,28,35.714285714285715
+BD126,Aliphatic,Glu-P-1,1,1,100.0
+BD126,Aliphatic,Glycidaldehyde,1,1,100.0
+BD126,Aliphatic,Methane,0,3,0.0
+BD126,Aliphatic,Methyl bromide,3,3,100.0
+BD126,Aliphatic,Methyl chloride,1,2,50.0
+BD126,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD126,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD126,Aliphatic,Methylnitrosourea,1,1,100.0
+BD126,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD126,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD126,Aliphatic,Propylthiouracil,1,1,100.0
+BD126,Aliphatic,Streptozocin,6,10,60.0
+BD126,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD126,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD126,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD126,Aliphatic,Vinyl acetate,3,4,75.0
+BD126,Aliphatic,Vinyl fluoride,0,1,0.0
+BD126,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD126,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD126,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD126,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD126,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD126,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD127,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD127,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD127,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD127,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD127,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD127,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD127,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD127,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD127,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD127,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD127,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD127,Aliphatic,2-Nitropropane,1,1,100.0
+BD127,Aliphatic,"3-Carboxy-cis,cis-muconate",1,3,33.33333333333333
+BD127,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD127,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD127,Aliphatic,4-Methylimidazole,1,4,25.0
+BD127,Aliphatic,Acetaldehyde,10,34,29.411764705882355
+BD127,Aliphatic,Acetamide,1,1,100.0
+BD127,Aliphatic,Acetone,0,4,0.0
+BD127,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD127,Aliphatic,Acrylonitrile,1,3,33.33333333333333
+BD127,Aliphatic,Aziridine,0,4,0.0
+BD127,Aliphatic,BHC,1,1,100.0
+BD127,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD127,Aliphatic,Chloral,0,1,0.0
+BD127,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD127,Aliphatic,Chloroform,3,3,100.0
+BD127,Aliphatic,Cyclohexyl isocyanide,1,1,100.0
+BD127,Aliphatic,Digoxin,1,3,33.33333333333333
+BD127,Aliphatic,Epichlorohydrin,4,8,50.0
+BD127,Aliphatic,Ethanol,3,12,25.0
+BD127,Aliphatic,Ethyl acrylate,1,1,100.0
+BD127,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD127,Aliphatic,Ethylene glycol,0,1,0.0
+BD127,Aliphatic,Ethylene oxide,0,1,0.0
+BD127,Aliphatic,Formaldehyde,7,28,25.0
+BD127,Aliphatic,Glu-P-1,0,1,0.0
+BD127,Aliphatic,Glycidaldehyde,1,1,100.0
+BD127,Aliphatic,Methane,1,3,33.33333333333333
+BD127,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD127,Aliphatic,Methyl chloride,1,2,50.0
+BD127,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD127,Aliphatic,Methyl tert-butyl ether,0,2,0.0
+BD127,Aliphatic,Methylnitrosourea,1,1,100.0
+BD127,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD127,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD127,Aliphatic,Propylthiouracil,0,1,0.0
+BD127,Aliphatic,Streptozocin,5,10,50.0
+BD127,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD127,Aliphatic,Thiouracil,6,11,54.54545454545454
+BD127,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD127,Aliphatic,Vinyl acetate,2,4,50.0
+BD127,Aliphatic,Vinyl fluoride,1,1,100.0
+BD127,Aliphatic,alpha-Chlorohydrin,4,4,100.0
+BD127,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD127,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD127,Aliphatic,beta-Butyrolactone,1,1,100.0
+BD127,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD127,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD129,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD129,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD129,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD129,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD129,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD129,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD129,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD129,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD129,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD129,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD129,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD129,Aliphatic,2-Nitropropane,1,1,100.0
+BD129,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD129,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD129,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD129,Aliphatic,4-Methylimidazole,2,4,50.0
+BD129,Aliphatic,Acetaldehyde,8,34,23.52941176470588
+BD129,Aliphatic,Acetamide,1,1,100.0
+BD129,Aliphatic,Acetone,0,4,0.0
+BD129,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD129,Aliphatic,Acrylonitrile,0,3,0.0
+BD129,Aliphatic,Aziridine,1,4,25.0
+BD129,Aliphatic,BHC,0,1,0.0
+BD129,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD129,Aliphatic,Chloral,1,1,100.0
+BD129,Aliphatic,Chloral hydrate,3,6,50.0
+BD129,Aliphatic,Chloroform,0,3,0.0
+BD129,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD129,Aliphatic,Digoxin,1,3,33.33333333333333
+BD129,Aliphatic,Epichlorohydrin,3,8,37.5
+BD129,Aliphatic,Ethanol,4,12,33.33333333333333
+BD129,Aliphatic,Ethyl acrylate,1,1,100.0
+BD129,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD129,Aliphatic,Ethylene glycol,0,1,0.0
+BD129,Aliphatic,Ethylene oxide,0,1,0.0
+BD129,Aliphatic,Formaldehyde,7,28,25.0
+BD129,Aliphatic,Glu-P-1,1,1,100.0
+BD129,Aliphatic,Glycidaldehyde,1,1,100.0
+BD129,Aliphatic,Methane,0,3,0.0
+BD129,Aliphatic,Methyl bromide,3,3,100.0
+BD129,Aliphatic,Methyl chloride,0,2,0.0
+BD129,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD129,Aliphatic,Methyl tert-butyl ether,0,2,0.0
+BD129,Aliphatic,Methylnitrosourea,1,1,100.0
+BD129,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD129,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD129,Aliphatic,Propylthiouracil,1,1,100.0
+BD129,Aliphatic,Streptozocin,4,10,40.0
+BD129,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD129,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD129,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD129,Aliphatic,Vinyl acetate,3,4,75.0
+BD129,Aliphatic,Vinyl fluoride,0,1,0.0
+BD129,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD129,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD129,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD129,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD129,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD129,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD132,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD132,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD132,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD132,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD132,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD132,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD132,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD132,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD132,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD132,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD132,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD132,Aliphatic,2-Nitropropane,1,1,100.0
+BD132,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD132,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD132,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD132,Aliphatic,4-Methylimidazole,2,4,50.0
+BD132,Aliphatic,Acetaldehyde,8,34,23.52941176470588
+BD132,Aliphatic,Acetamide,1,1,100.0
+BD132,Aliphatic,Acetone,0,4,0.0
+BD132,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD132,Aliphatic,Acrylonitrile,0,3,0.0
+BD132,Aliphatic,Aziridine,1,4,25.0
+BD132,Aliphatic,BHC,0,1,0.0
+BD132,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD132,Aliphatic,Chloral,1,1,100.0
+BD132,Aliphatic,Chloral hydrate,3,6,50.0
+BD132,Aliphatic,Chloroform,1,3,33.33333333333333
+BD132,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD132,Aliphatic,Digoxin,0,3,0.0
+BD132,Aliphatic,Epichlorohydrin,3,8,37.5
+BD132,Aliphatic,Ethanol,4,12,33.33333333333333
+BD132,Aliphatic,Ethyl acrylate,1,1,100.0
+BD132,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD132,Aliphatic,Ethylene glycol,0,1,0.0
+BD132,Aliphatic,Ethylene oxide,0,1,0.0
+BD132,Aliphatic,Formaldehyde,8,28,28.57142857142857
+BD132,Aliphatic,Glu-P-1,1,1,100.0
+BD132,Aliphatic,Glycidaldehyde,1,1,100.0
+BD132,Aliphatic,Methane,0,3,0.0
+BD132,Aliphatic,Methyl bromide,3,3,100.0
+BD132,Aliphatic,Methyl chloride,1,2,50.0
+BD132,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD132,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD132,Aliphatic,Methylnitrosourea,1,1,100.0
+BD132,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD132,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD132,Aliphatic,Propylthiouracil,1,1,100.0
+BD132,Aliphatic,Streptozocin,4,10,40.0
+BD132,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD132,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD132,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD132,Aliphatic,Vinyl acetate,3,4,75.0
+BD132,Aliphatic,Vinyl fluoride,0,1,0.0
+BD132,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD132,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD132,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD132,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD132,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD132,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD137,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD137,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD137,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD137,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD137,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD137,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD137,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD137,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD137,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD137,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD137,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD137,Aliphatic,2-Nitropropane,1,1,100.0
+BD137,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD137,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD137,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD137,Aliphatic,4-Methylimidazole,1,4,25.0
+BD137,Aliphatic,Acetaldehyde,16,34,47.05882352941176
+BD137,Aliphatic,Acetamide,1,1,100.0
+BD137,Aliphatic,Acetone,0,4,0.0
+BD137,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD137,Aliphatic,Acrylonitrile,0,3,0.0
+BD137,Aliphatic,Aziridine,1,4,25.0
+BD137,Aliphatic,BHC,0,1,0.0
+BD137,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD137,Aliphatic,Chloral,0,1,0.0
+BD137,Aliphatic,Chloral hydrate,3,6,50.0
+BD137,Aliphatic,Chloroform,0,3,0.0
+BD137,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD137,Aliphatic,Digoxin,1,3,33.33333333333333
+BD137,Aliphatic,Epichlorohydrin,3,8,37.5
+BD137,Aliphatic,Ethanol,3,12,25.0
+BD137,Aliphatic,Ethyl acrylate,1,1,100.0
+BD137,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD137,Aliphatic,Ethylene glycol,0,1,0.0
+BD137,Aliphatic,Ethylene oxide,0,1,0.0
+BD137,Aliphatic,Formaldehyde,7,28,25.0
+BD137,Aliphatic,Glu-P-1,1,1,100.0
+BD137,Aliphatic,Glycidaldehyde,1,1,100.0
+BD137,Aliphatic,Methane,0,3,0.0
+BD137,Aliphatic,Methyl bromide,3,3,100.0
+BD137,Aliphatic,Methyl chloride,0,2,0.0
+BD137,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD137,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD137,Aliphatic,Methylnitrosourea,1,1,100.0
+BD137,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD137,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD137,Aliphatic,Propylthiouracil,0,1,0.0
+BD137,Aliphatic,Streptozocin,6,10,60.0
+BD137,Aliphatic,Thioacetamide,8,14,57.14285714285714
+BD137,Aliphatic,Thiouracil,6,11,54.54545454545454
+BD137,Aliphatic,Trichloroethene,0,3,0.0
+BD137,Aliphatic,Vinyl acetate,2,4,50.0
+BD137,Aliphatic,Vinyl fluoride,0,1,0.0
+BD137,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD137,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD137,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD137,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD137,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD137,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD139,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD139,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD139,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD139,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD139,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD139,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD139,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD139,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD139,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD139,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD139,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD139,Aliphatic,2-Nitropropane,1,1,100.0
+BD139,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD139,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD139,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD139,Aliphatic,4-Methylimidazole,1,4,25.0
+BD139,Aliphatic,Acetaldehyde,16,34,47.05882352941176
+BD139,Aliphatic,Acetamide,1,1,100.0
+BD139,Aliphatic,Acetone,0,4,0.0
+BD139,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD139,Aliphatic,Acrylonitrile,0,3,0.0
+BD139,Aliphatic,Aziridine,1,4,25.0
+BD139,Aliphatic,BHC,0,1,0.0
+BD139,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD139,Aliphatic,Chloral,0,1,0.0
+BD139,Aliphatic,Chloral hydrate,3,6,50.0
+BD139,Aliphatic,Chloroform,0,3,0.0
+BD139,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD139,Aliphatic,Digoxin,1,3,33.33333333333333
+BD139,Aliphatic,Epichlorohydrin,3,8,37.5
+BD139,Aliphatic,Ethanol,3,12,25.0
+BD139,Aliphatic,Ethyl acrylate,1,1,100.0
+BD139,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD139,Aliphatic,Ethylene glycol,0,1,0.0
+BD139,Aliphatic,Ethylene oxide,0,1,0.0
+BD139,Aliphatic,Formaldehyde,7,28,25.0
+BD139,Aliphatic,Glu-P-1,1,1,100.0
+BD139,Aliphatic,Glycidaldehyde,1,1,100.0
+BD139,Aliphatic,Methane,0,3,0.0
+BD139,Aliphatic,Methyl bromide,3,3,100.0
+BD139,Aliphatic,Methyl chloride,0,2,0.0
+BD139,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD139,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD139,Aliphatic,Methylnitrosourea,1,1,100.0
+BD139,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD139,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD139,Aliphatic,Propylthiouracil,0,1,0.0
+BD139,Aliphatic,Streptozocin,6,10,60.0
+BD139,Aliphatic,Thioacetamide,8,14,57.14285714285714
+BD139,Aliphatic,Thiouracil,6,11,54.54545454545454
+BD139,Aliphatic,Trichloroethene,0,3,0.0
+BD139,Aliphatic,Vinyl acetate,2,4,50.0
+BD139,Aliphatic,Vinyl fluoride,0,1,0.0
+BD139,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD139,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD139,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD139,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD139,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD139,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD140,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD140,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD140,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD140,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD140,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD140,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD140,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD140,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD140,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD140,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD140,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD140,Aliphatic,2-Nitropropane,1,1,100.0
+BD140,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD140,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD140,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD140,Aliphatic,4-Methylimidazole,1,4,25.0
+BD140,Aliphatic,Acetaldehyde,16,34,47.05882352941176
+BD140,Aliphatic,Acetamide,1,1,100.0
+BD140,Aliphatic,Acetone,0,4,0.0
+BD140,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD140,Aliphatic,Acrylonitrile,0,3,0.0
+BD140,Aliphatic,Aziridine,1,4,25.0
+BD140,Aliphatic,BHC,0,1,0.0
+BD140,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD140,Aliphatic,Chloral,0,1,0.0
+BD140,Aliphatic,Chloral hydrate,3,6,50.0
+BD140,Aliphatic,Chloroform,0,3,0.0
+BD140,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD140,Aliphatic,Digoxin,1,3,33.33333333333333
+BD140,Aliphatic,Epichlorohydrin,3,8,37.5
+BD140,Aliphatic,Ethanol,3,12,25.0
+BD140,Aliphatic,Ethyl acrylate,1,1,100.0
+BD140,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD140,Aliphatic,Ethylene glycol,0,1,0.0
+BD140,Aliphatic,Ethylene oxide,0,1,0.0
+BD140,Aliphatic,Formaldehyde,7,28,25.0
+BD140,Aliphatic,Glu-P-1,1,1,100.0
+BD140,Aliphatic,Glycidaldehyde,1,1,100.0
+BD140,Aliphatic,Methane,0,3,0.0
+BD140,Aliphatic,Methyl bromide,3,3,100.0
+BD140,Aliphatic,Methyl chloride,0,2,0.0
+BD140,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD140,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD140,Aliphatic,Methylnitrosourea,1,1,100.0
+BD140,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD140,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD140,Aliphatic,Propylthiouracil,0,1,0.0
+BD140,Aliphatic,Streptozocin,6,10,60.0
+BD140,Aliphatic,Thioacetamide,8,14,57.14285714285714
+BD140,Aliphatic,Thiouracil,6,11,54.54545454545454
+BD140,Aliphatic,Trichloroethene,0,3,0.0
+BD140,Aliphatic,Vinyl acetate,2,4,50.0
+BD140,Aliphatic,Vinyl fluoride,0,1,0.0
+BD140,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD140,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD140,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD140,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD140,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD140,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD141,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD141,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD141,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD141,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD141,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD141,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD141,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD141,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD141,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD141,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD141,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD141,Aliphatic,2-Nitropropane,1,1,100.0
+BD141,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD141,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD141,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD141,Aliphatic,4-Methylimidazole,1,4,25.0
+BD141,Aliphatic,Acetaldehyde,16,34,47.05882352941176
+BD141,Aliphatic,Acetamide,1,1,100.0
+BD141,Aliphatic,Acetone,0,4,0.0
+BD141,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD141,Aliphatic,Acrylonitrile,0,3,0.0
+BD141,Aliphatic,Aziridine,1,4,25.0
+BD141,Aliphatic,BHC,0,1,0.0
+BD141,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD141,Aliphatic,Chloral,0,1,0.0
+BD141,Aliphatic,Chloral hydrate,3,6,50.0
+BD141,Aliphatic,Chloroform,0,3,0.0
+BD141,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD141,Aliphatic,Digoxin,1,3,33.33333333333333
+BD141,Aliphatic,Epichlorohydrin,3,8,37.5
+BD141,Aliphatic,Ethanol,3,12,25.0
+BD141,Aliphatic,Ethyl acrylate,1,1,100.0
+BD141,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD141,Aliphatic,Ethylene glycol,0,1,0.0
+BD141,Aliphatic,Ethylene oxide,0,1,0.0
+BD141,Aliphatic,Formaldehyde,7,28,25.0
+BD141,Aliphatic,Glu-P-1,1,1,100.0
+BD141,Aliphatic,Glycidaldehyde,1,1,100.0
+BD141,Aliphatic,Methane,0,3,0.0
+BD141,Aliphatic,Methyl bromide,3,3,100.0
+BD141,Aliphatic,Methyl chloride,0,2,0.0
+BD141,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD141,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD141,Aliphatic,Methylnitrosourea,1,1,100.0
+BD141,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD141,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD141,Aliphatic,Propylthiouracil,0,1,0.0
+BD141,Aliphatic,Streptozocin,6,10,60.0
+BD141,Aliphatic,Thioacetamide,8,14,57.14285714285714
+BD141,Aliphatic,Thiouracil,6,11,54.54545454545454
+BD141,Aliphatic,Trichloroethene,0,3,0.0
+BD141,Aliphatic,Vinyl acetate,2,4,50.0
+BD141,Aliphatic,Vinyl fluoride,0,1,0.0
+BD141,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD141,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD141,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD141,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD141,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD141,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD143,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD143,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD143,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD143,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD143,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD143,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD143,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD143,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD143,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD143,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD143,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD143,Aliphatic,2-Nitropropane,1,1,100.0
+BD143,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD143,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD143,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD143,Aliphatic,4-Methylimidazole,2,4,50.0
+BD143,Aliphatic,Acetaldehyde,9,34,26.47058823529412
+BD143,Aliphatic,Acetamide,1,1,100.0
+BD143,Aliphatic,Acetone,0,4,0.0
+BD143,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD143,Aliphatic,Acrylonitrile,0,3,0.0
+BD143,Aliphatic,Aziridine,1,4,25.0
+BD143,Aliphatic,BHC,0,1,0.0
+BD143,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD143,Aliphatic,Chloral,1,1,100.0
+BD143,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD143,Aliphatic,Chloroform,1,3,33.33333333333333
+BD143,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD143,Aliphatic,Digoxin,0,3,0.0
+BD143,Aliphatic,Epichlorohydrin,3,8,37.5
+BD143,Aliphatic,Ethanol,5,12,41.66666666666667
+BD143,Aliphatic,Ethyl acrylate,1,1,100.0
+BD143,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD143,Aliphatic,Ethylene glycol,0,1,0.0
+BD143,Aliphatic,Ethylene oxide,0,1,0.0
+BD143,Aliphatic,Formaldehyde,10,28,35.714285714285715
+BD143,Aliphatic,Glu-P-1,1,1,100.0
+BD143,Aliphatic,Glycidaldehyde,1,1,100.0
+BD143,Aliphatic,Methane,0,3,0.0
+BD143,Aliphatic,Methyl bromide,3,3,100.0
+BD143,Aliphatic,Methyl chloride,1,2,50.0
+BD143,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD143,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD143,Aliphatic,Methylnitrosourea,1,1,100.0
+BD143,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD143,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD143,Aliphatic,Propylthiouracil,1,1,100.0
+BD143,Aliphatic,Streptozocin,4,10,40.0
+BD143,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD143,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD143,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD143,Aliphatic,Vinyl acetate,3,4,75.0
+BD143,Aliphatic,Vinyl fluoride,0,1,0.0
+BD143,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD143,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD143,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD143,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD143,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD143,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD145,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD145,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD145,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD145,Aliphatic,"1,1-Dimethylhydrazine",2,4,50.0
+BD145,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD145,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD145,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD145,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD145,Aliphatic,"1,4-Dioxane",0,3,0.0
+BD145,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD145,Aliphatic,2-Ethoxyethanol,0,2,0.0
+BD145,Aliphatic,2-Nitropropane,1,1,100.0
+BD145,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+BD145,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD145,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD145,Aliphatic,4-Methylimidazole,1,4,25.0
+BD145,Aliphatic,Acetaldehyde,16,34,47.05882352941176
+BD145,Aliphatic,Acetamide,1,1,100.0
+BD145,Aliphatic,Acetone,1,4,25.0
+BD145,Aliphatic,Acrylamide,3,3,100.0
+BD145,Aliphatic,Acrylonitrile,3,3,100.0
+BD145,Aliphatic,Aziridine,1,4,25.0
+BD145,Aliphatic,BHC,1,1,100.0
+BD145,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD145,Aliphatic,Chloral,0,1,0.0
+BD145,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD145,Aliphatic,Chloroform,3,3,100.0
+BD145,Aliphatic,Cyclohexyl isocyanide,1,1,100.0
+BD145,Aliphatic,Digoxin,1,3,33.33333333333333
+BD145,Aliphatic,Epichlorohydrin,4,8,50.0
+BD145,Aliphatic,Ethanol,3,12,25.0
+BD145,Aliphatic,Ethyl acrylate,1,1,100.0
+BD145,Aliphatic,Ethyl methanesulfonate,0,2,0.0
+BD145,Aliphatic,Ethylene glycol,0,1,0.0
+BD145,Aliphatic,Ethylene oxide,0,1,0.0
+BD145,Aliphatic,Formaldehyde,10,28,35.714285714285715
+BD145,Aliphatic,Glu-P-1,0,1,0.0
+BD145,Aliphatic,Glycidaldehyde,1,1,100.0
+BD145,Aliphatic,Methane,1,3,33.33333333333333
+BD145,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD145,Aliphatic,Methyl chloride,1,2,50.0
+BD145,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD145,Aliphatic,Methyl tert-butyl ether,0,2,0.0
+BD145,Aliphatic,Methylnitrosourea,1,1,100.0
+BD145,Aliphatic,"N,N-Dimethylformamide",1,1,100.0
+BD145,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD145,Aliphatic,Propylthiouracil,0,1,0.0
+BD145,Aliphatic,Streptozocin,5,10,50.0
+BD145,Aliphatic,Thioacetamide,9,14,64.28571428571429
+BD145,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD145,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD145,Aliphatic,Vinyl acetate,1,4,25.0
+BD145,Aliphatic,Vinyl fluoride,1,1,100.0
+BD145,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD145,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD145,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD145,Aliphatic,beta-Butyrolactone,1,1,100.0
+BD145,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD145,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD147,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD147,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD147,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD147,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD147,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD147,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD147,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD147,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD147,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD147,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD147,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD147,Aliphatic,2-Nitropropane,0,1,0.0
+BD147,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD147,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD147,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD147,Aliphatic,4-Methylimidazole,0,4,0.0
+BD147,Aliphatic,Acetaldehyde,3,34,8.823529411764707
+BD147,Aliphatic,Acetamide,0,1,0.0
+BD147,Aliphatic,Acetone,1,4,25.0
+BD147,Aliphatic,Acrylamide,0,3,0.0
+BD147,Aliphatic,Acrylonitrile,0,3,0.0
+BD147,Aliphatic,Aziridine,1,4,25.0
+BD147,Aliphatic,BHC,0,1,0.0
+BD147,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD147,Aliphatic,Chloral,0,1,0.0
+BD147,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD147,Aliphatic,Chloroform,0,3,0.0
+BD147,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD147,Aliphatic,Digoxin,0,3,0.0
+BD147,Aliphatic,Epichlorohydrin,2,8,25.0
+BD147,Aliphatic,Ethanol,2,12,16.666666666666664
+BD147,Aliphatic,Ethyl acrylate,0,1,0.0
+BD147,Aliphatic,Ethyl methanesulfonate,0,2,0.0
+BD147,Aliphatic,Ethylene glycol,0,1,0.0
+BD147,Aliphatic,Ethylene oxide,0,1,0.0
+BD147,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD147,Aliphatic,Glu-P-1,0,1,0.0
+BD147,Aliphatic,Glycidaldehyde,1,1,100.0
+BD147,Aliphatic,Methane,0,3,0.0
+BD147,Aliphatic,Methyl bromide,0,3,0.0
+BD147,Aliphatic,Methyl chloride,0,2,0.0
+BD147,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD147,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD147,Aliphatic,Methylnitrosourea,0,1,0.0
+BD147,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD147,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD147,Aliphatic,Propylthiouracil,0,1,0.0
+BD147,Aliphatic,Streptozocin,0,10,0.0
+BD147,Aliphatic,Thioacetamide,2,14,14.285714285714285
+BD147,Aliphatic,Thiouracil,1,11,9.090909090909092
+BD147,Aliphatic,Trichloroethene,0,3,0.0
+BD147,Aliphatic,Vinyl acetate,0,4,0.0
+BD147,Aliphatic,Vinyl fluoride,0,1,0.0
+BD147,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD147,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD147,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD147,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD147,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD147,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD149,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD149,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD149,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD149,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD149,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD149,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD149,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD149,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD149,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD149,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD149,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD149,Aliphatic,2-Nitropropane,1,1,100.0
+BD149,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD149,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD149,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD149,Aliphatic,4-Methylimidazole,2,4,50.0
+BD149,Aliphatic,Acetaldehyde,9,34,26.47058823529412
+BD149,Aliphatic,Acetamide,1,1,100.0
+BD149,Aliphatic,Acetone,0,4,0.0
+BD149,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD149,Aliphatic,Acrylonitrile,0,3,0.0
+BD149,Aliphatic,Aziridine,1,4,25.0
+BD149,Aliphatic,BHC,0,1,0.0
+BD149,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD149,Aliphatic,Chloral,1,1,100.0
+BD149,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD149,Aliphatic,Chloroform,1,3,33.33333333333333
+BD149,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD149,Aliphatic,Digoxin,0,3,0.0
+BD149,Aliphatic,Epichlorohydrin,3,8,37.5
+BD149,Aliphatic,Ethanol,5,12,41.66666666666667
+BD149,Aliphatic,Ethyl acrylate,1,1,100.0
+BD149,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD149,Aliphatic,Ethylene glycol,0,1,0.0
+BD149,Aliphatic,Ethylene oxide,0,1,0.0
+BD149,Aliphatic,Formaldehyde,10,28,35.714285714285715
+BD149,Aliphatic,Glu-P-1,1,1,100.0
+BD149,Aliphatic,Glycidaldehyde,1,1,100.0
+BD149,Aliphatic,Methane,0,3,0.0
+BD149,Aliphatic,Methyl bromide,3,3,100.0
+BD149,Aliphatic,Methyl chloride,1,2,50.0
+BD149,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD149,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD149,Aliphatic,Methylnitrosourea,1,1,100.0
+BD149,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD149,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD149,Aliphatic,Propylthiouracil,1,1,100.0
+BD149,Aliphatic,Streptozocin,4,10,40.0
+BD149,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD149,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD149,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD149,Aliphatic,Vinyl acetate,3,4,75.0
+BD149,Aliphatic,Vinyl fluoride,0,1,0.0
+BD149,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD149,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD149,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD149,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD149,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD149,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD151,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD151,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD151,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD151,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD151,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD151,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD151,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD151,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD151,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD151,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD151,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD151,Aliphatic,2-Nitropropane,0,1,0.0
+BD151,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD151,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD151,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD151,Aliphatic,4-Methylimidazole,1,4,25.0
+BD151,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD151,Aliphatic,Acetamide,1,1,100.0
+BD151,Aliphatic,Acetone,0,4,0.0
+BD151,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD151,Aliphatic,Acrylonitrile,0,3,0.0
+BD151,Aliphatic,Aziridine,1,4,25.0
+BD151,Aliphatic,BHC,0,1,0.0
+BD151,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD151,Aliphatic,Chloral,0,1,0.0
+BD151,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD151,Aliphatic,Chloroform,0,3,0.0
+BD151,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD151,Aliphatic,Digoxin,1,3,33.33333333333333
+BD151,Aliphatic,Epichlorohydrin,3,8,37.5
+BD151,Aliphatic,Ethanol,2,12,16.666666666666664
+BD151,Aliphatic,Ethyl acrylate,1,1,100.0
+BD151,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD151,Aliphatic,Ethylene glycol,0,1,0.0
+BD151,Aliphatic,Ethylene oxide,0,1,0.0
+BD151,Aliphatic,Formaldehyde,7,28,25.0
+BD151,Aliphatic,Glu-P-1,0,1,0.0
+BD151,Aliphatic,Glycidaldehyde,1,1,100.0
+BD151,Aliphatic,Methane,0,3,0.0
+BD151,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD151,Aliphatic,Methyl chloride,0,2,0.0
+BD151,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD151,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD151,Aliphatic,Methylnitrosourea,1,1,100.0
+BD151,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD151,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD151,Aliphatic,Propylthiouracil,0,1,0.0
+BD151,Aliphatic,Streptozocin,5,10,50.0
+BD151,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD151,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD151,Aliphatic,Trichloroethene,0,3,0.0
+BD151,Aliphatic,Vinyl acetate,2,4,50.0
+BD151,Aliphatic,Vinyl fluoride,0,1,0.0
+BD151,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD151,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD151,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD151,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD151,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD151,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD152,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD152,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD152,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD152,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD152,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD152,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD152,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD152,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD152,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD152,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD152,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD152,Aliphatic,2-Nitropropane,0,1,0.0
+BD152,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD152,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD152,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD152,Aliphatic,4-Methylimidazole,1,4,25.0
+BD152,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD152,Aliphatic,Acetamide,1,1,100.0
+BD152,Aliphatic,Acetone,0,4,0.0
+BD152,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD152,Aliphatic,Acrylonitrile,0,3,0.0
+BD152,Aliphatic,Aziridine,1,4,25.0
+BD152,Aliphatic,BHC,0,1,0.0
+BD152,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD152,Aliphatic,Chloral,0,1,0.0
+BD152,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD152,Aliphatic,Chloroform,0,3,0.0
+BD152,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD152,Aliphatic,Digoxin,1,3,33.33333333333333
+BD152,Aliphatic,Epichlorohydrin,3,8,37.5
+BD152,Aliphatic,Ethanol,2,12,16.666666666666664
+BD152,Aliphatic,Ethyl acrylate,1,1,100.0
+BD152,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD152,Aliphatic,Ethylene glycol,0,1,0.0
+BD152,Aliphatic,Ethylene oxide,0,1,0.0
+BD152,Aliphatic,Formaldehyde,7,28,25.0
+BD152,Aliphatic,Glu-P-1,0,1,0.0
+BD152,Aliphatic,Glycidaldehyde,1,1,100.0
+BD152,Aliphatic,Methane,0,3,0.0
+BD152,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD152,Aliphatic,Methyl chloride,0,2,0.0
+BD152,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD152,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD152,Aliphatic,Methylnitrosourea,1,1,100.0
+BD152,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD152,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD152,Aliphatic,Propylthiouracil,0,1,0.0
+BD152,Aliphatic,Streptozocin,5,10,50.0
+BD152,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD152,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD152,Aliphatic,Trichloroethene,0,3,0.0
+BD152,Aliphatic,Vinyl acetate,2,4,50.0
+BD152,Aliphatic,Vinyl fluoride,0,1,0.0
+BD152,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD152,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD152,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD152,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD152,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD152,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD158,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD158,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD158,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD158,Aliphatic,"1,1-Dimethylhydrazine",1,4,25.0
+BD158,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD158,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD158,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD158,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD158,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD158,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD158,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD158,Aliphatic,2-Nitropropane,1,1,100.0
+BD158,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+BD158,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD158,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD158,Aliphatic,4-Methylimidazole,1,4,25.0
+BD158,Aliphatic,Acetaldehyde,10,34,29.411764705882355
+BD158,Aliphatic,Acetamide,1,1,100.0
+BD158,Aliphatic,Acetone,0,4,0.0
+BD158,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD158,Aliphatic,Acrylonitrile,0,3,0.0
+BD158,Aliphatic,Aziridine,0,4,0.0
+BD158,Aliphatic,BHC,1,1,100.0
+BD158,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD158,Aliphatic,Chloral,0,1,0.0
+BD158,Aliphatic,Chloral hydrate,3,6,50.0
+BD158,Aliphatic,Chloroform,0,3,0.0
+BD158,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD158,Aliphatic,Digoxin,1,3,33.33333333333333
+BD158,Aliphatic,Epichlorohydrin,3,8,37.5
+BD158,Aliphatic,Ethanol,4,12,33.33333333333333
+BD158,Aliphatic,Ethyl acrylate,1,1,100.0
+BD158,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD158,Aliphatic,Ethylene glycol,0,1,0.0
+BD158,Aliphatic,Ethylene oxide,0,1,0.0
+BD158,Aliphatic,Formaldehyde,15,28,53.57142857142857
+BD158,Aliphatic,Glu-P-1,0,1,0.0
+BD158,Aliphatic,Glycidaldehyde,1,1,100.0
+BD158,Aliphatic,Methane,0,3,0.0
+BD158,Aliphatic,Methyl bromide,1,3,33.33333333333333
+BD158,Aliphatic,Methyl chloride,0,2,0.0
+BD158,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD158,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD158,Aliphatic,Methylnitrosourea,1,1,100.0
+BD158,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD158,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD158,Aliphatic,Propylthiouracil,0,1,0.0
+BD158,Aliphatic,Streptozocin,6,10,60.0
+BD158,Aliphatic,Thioacetamide,7,14,50.0
+BD158,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD158,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD158,Aliphatic,Vinyl acetate,0,4,0.0
+BD158,Aliphatic,Vinyl fluoride,1,1,100.0
+BD158,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD158,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD158,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD158,Aliphatic,beta-Butyrolactone,1,1,100.0
+BD158,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD158,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD160,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD160,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD160,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD160,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD160,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD160,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD160,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD160,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD160,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD160,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD160,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD160,Aliphatic,2-Nitropropane,1,1,100.0
+BD160,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD160,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD160,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD160,Aliphatic,4-Methylimidazole,2,4,50.0
+BD160,Aliphatic,Acetaldehyde,9,34,26.47058823529412
+BD160,Aliphatic,Acetamide,1,1,100.0
+BD160,Aliphatic,Acetone,0,4,0.0
+BD160,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD160,Aliphatic,Acrylonitrile,0,3,0.0
+BD160,Aliphatic,Aziridine,1,4,25.0
+BD160,Aliphatic,BHC,0,1,0.0
+BD160,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD160,Aliphatic,Chloral,1,1,100.0
+BD160,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD160,Aliphatic,Chloroform,1,3,33.33333333333333
+BD160,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD160,Aliphatic,Digoxin,0,3,0.0
+BD160,Aliphatic,Epichlorohydrin,3,8,37.5
+BD160,Aliphatic,Ethanol,5,12,41.66666666666667
+BD160,Aliphatic,Ethyl acrylate,1,1,100.0
+BD160,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD160,Aliphatic,Ethylene glycol,0,1,0.0
+BD160,Aliphatic,Ethylene oxide,0,1,0.0
+BD160,Aliphatic,Formaldehyde,10,28,35.714285714285715
+BD160,Aliphatic,Glu-P-1,1,1,100.0
+BD160,Aliphatic,Glycidaldehyde,1,1,100.0
+BD160,Aliphatic,Methane,0,3,0.0
+BD160,Aliphatic,Methyl bromide,3,3,100.0
+BD160,Aliphatic,Methyl chloride,1,2,50.0
+BD160,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD160,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD160,Aliphatic,Methylnitrosourea,1,1,100.0
+BD160,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD160,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD160,Aliphatic,Propylthiouracil,1,1,100.0
+BD160,Aliphatic,Streptozocin,4,10,40.0
+BD160,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD160,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD160,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD160,Aliphatic,Vinyl acetate,3,4,75.0
+BD160,Aliphatic,Vinyl fluoride,0,1,0.0
+BD160,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD160,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD160,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD160,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD160,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD160,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD161,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD161,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD161,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD161,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD161,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD161,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD161,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD161,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD161,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD161,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD161,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD161,Aliphatic,2-Nitropropane,1,1,100.0
+BD161,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD161,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD161,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD161,Aliphatic,4-Methylimidazole,3,4,75.0
+BD161,Aliphatic,Acetaldehyde,8,34,23.52941176470588
+BD161,Aliphatic,Acetamide,0,1,0.0
+BD161,Aliphatic,Acetone,1,4,25.0
+BD161,Aliphatic,Acrylamide,0,3,0.0
+BD161,Aliphatic,Acrylonitrile,0,3,0.0
+BD161,Aliphatic,Aziridine,1,4,25.0
+BD161,Aliphatic,BHC,0,1,0.0
+BD161,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD161,Aliphatic,Chloral,1,1,100.0
+BD161,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD161,Aliphatic,Chloroform,2,3,66.66666666666666
+BD161,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD161,Aliphatic,Digoxin,1,3,33.33333333333333
+BD161,Aliphatic,Epichlorohydrin,4,8,50.0
+BD161,Aliphatic,Ethanol,3,12,25.0
+BD161,Aliphatic,Ethyl acrylate,0,1,0.0
+BD161,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD161,Aliphatic,Ethylene glycol,0,1,0.0
+BD161,Aliphatic,Ethylene oxide,0,1,0.0
+BD161,Aliphatic,Formaldehyde,7,28,25.0
+BD161,Aliphatic,Glu-P-1,1,1,100.0
+BD161,Aliphatic,Glycidaldehyde,1,1,100.0
+BD161,Aliphatic,Methane,0,3,0.0
+BD161,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD161,Aliphatic,Methyl chloride,1,2,50.0
+BD161,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD161,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD161,Aliphatic,Methylnitrosourea,0,1,0.0
+BD161,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD161,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD161,Aliphatic,Propylthiouracil,1,1,100.0
+BD161,Aliphatic,Streptozocin,5,10,50.0
+BD161,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD161,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD161,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD161,Aliphatic,Vinyl acetate,3,4,75.0
+BD161,Aliphatic,Vinyl fluoride,0,1,0.0
+BD161,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD161,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD161,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD161,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD161,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD161,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD162,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD162,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD162,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD162,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD162,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD162,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD162,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD162,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD162,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD162,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD162,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD162,Aliphatic,2-Nitropropane,1,1,100.0
+BD162,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD162,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD162,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD162,Aliphatic,4-Methylimidazole,2,4,50.0
+BD162,Aliphatic,Acetaldehyde,9,34,26.47058823529412
+BD162,Aliphatic,Acetamide,0,1,0.0
+BD162,Aliphatic,Acetone,1,4,25.0
+BD162,Aliphatic,Acrylamide,0,3,0.0
+BD162,Aliphatic,Acrylonitrile,0,3,0.0
+BD162,Aliphatic,Aziridine,1,4,25.0
+BD162,Aliphatic,BHC,0,1,0.0
+BD162,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD162,Aliphatic,Chloral,1,1,100.0
+BD162,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD162,Aliphatic,Chloroform,0,3,0.0
+BD162,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD162,Aliphatic,Digoxin,1,3,33.33333333333333
+BD162,Aliphatic,Epichlorohydrin,2,8,25.0
+BD162,Aliphatic,Ethanol,5,12,41.66666666666667
+BD162,Aliphatic,Ethyl acrylate,0,1,0.0
+BD162,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD162,Aliphatic,Ethylene glycol,0,1,0.0
+BD162,Aliphatic,Ethylene oxide,0,1,0.0
+BD162,Aliphatic,Formaldehyde,8,28,28.57142857142857
+BD162,Aliphatic,Glu-P-1,1,1,100.0
+BD162,Aliphatic,Glycidaldehyde,1,1,100.0
+BD162,Aliphatic,Methane,0,3,0.0
+BD162,Aliphatic,Methyl bromide,3,3,100.0
+BD162,Aliphatic,Methyl chloride,0,2,0.0
+BD162,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD162,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD162,Aliphatic,Methylnitrosourea,1,1,100.0
+BD162,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD162,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD162,Aliphatic,Propylthiouracil,1,1,100.0
+BD162,Aliphatic,Streptozocin,5,10,50.0
+BD162,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD162,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD162,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD162,Aliphatic,Vinyl acetate,3,4,75.0
+BD162,Aliphatic,Vinyl fluoride,0,1,0.0
+BD162,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD162,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD162,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD162,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD162,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD162,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD163,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD163,Aliphatic,"1,1,2,2-Tetrachloroethane",2,3,66.66666666666666
+BD163,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD163,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD163,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD163,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD163,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD163,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD163,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD163,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD163,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD163,Aliphatic,2-Nitropropane,1,1,100.0
+BD163,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD163,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD163,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD163,Aliphatic,4-Methylimidazole,3,4,75.0
+BD163,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD163,Aliphatic,Acetamide,1,1,100.0
+BD163,Aliphatic,Acetone,0,4,0.0
+BD163,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD163,Aliphatic,Acrylonitrile,0,3,0.0
+BD163,Aliphatic,Aziridine,1,4,25.0
+BD163,Aliphatic,BHC,0,1,0.0
+BD163,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD163,Aliphatic,Chloral,1,1,100.0
+BD163,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD163,Aliphatic,Chloroform,1,3,33.33333333333333
+BD163,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD163,Aliphatic,Digoxin,1,3,33.33333333333333
+BD163,Aliphatic,Epichlorohydrin,2,8,25.0
+BD163,Aliphatic,Ethanol,5,12,41.66666666666667
+BD163,Aliphatic,Ethyl acrylate,1,1,100.0
+BD163,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD163,Aliphatic,Ethylene glycol,0,1,0.0
+BD163,Aliphatic,Ethylene oxide,0,1,0.0
+BD163,Aliphatic,Formaldehyde,13,28,46.42857142857143
+BD163,Aliphatic,Glu-P-1,1,1,100.0
+BD163,Aliphatic,Glycidaldehyde,1,1,100.0
+BD163,Aliphatic,Methane,0,3,0.0
+BD163,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD163,Aliphatic,Methyl chloride,1,2,50.0
+BD163,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD163,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD163,Aliphatic,Methylnitrosourea,1,1,100.0
+BD163,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD163,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD163,Aliphatic,Propylthiouracil,1,1,100.0
+BD163,Aliphatic,Streptozocin,6,10,60.0
+BD163,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD163,Aliphatic,Thiouracil,7,11,63.63636363636363
+BD163,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD163,Aliphatic,Vinyl acetate,3,4,75.0
+BD163,Aliphatic,Vinyl fluoride,0,1,0.0
+BD163,Aliphatic,alpha-Chlorohydrin,4,4,100.0
+BD163,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD163,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD163,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD163,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD163,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD165,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD165,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD165,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD165,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD165,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD165,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD165,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD165,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD165,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD165,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD165,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD165,Aliphatic,2-Nitropropane,1,1,100.0
+BD165,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD165,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD165,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD165,Aliphatic,4-Methylimidazole,2,4,50.0
+BD165,Aliphatic,Acetaldehyde,8,34,23.52941176470588
+BD165,Aliphatic,Acetamide,1,1,100.0
+BD165,Aliphatic,Acetone,0,4,0.0
+BD165,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD165,Aliphatic,Acrylonitrile,0,3,0.0
+BD165,Aliphatic,Aziridine,1,4,25.0
+BD165,Aliphatic,BHC,0,1,0.0
+BD165,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD165,Aliphatic,Chloral,1,1,100.0
+BD165,Aliphatic,Chloral hydrate,3,6,50.0
+BD165,Aliphatic,Chloroform,0,3,0.0
+BD165,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD165,Aliphatic,Digoxin,1,3,33.33333333333333
+BD165,Aliphatic,Epichlorohydrin,3,8,37.5
+BD165,Aliphatic,Ethanol,4,12,33.33333333333333
+BD165,Aliphatic,Ethyl acrylate,1,1,100.0
+BD165,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD165,Aliphatic,Ethylene glycol,0,1,0.0
+BD165,Aliphatic,Ethylene oxide,0,1,0.0
+BD165,Aliphatic,Formaldehyde,7,28,25.0
+BD165,Aliphatic,Glu-P-1,1,1,100.0
+BD165,Aliphatic,Glycidaldehyde,1,1,100.0
+BD165,Aliphatic,Methane,0,3,0.0
+BD165,Aliphatic,Methyl bromide,3,3,100.0
+BD165,Aliphatic,Methyl chloride,0,2,0.0
+BD165,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD165,Aliphatic,Methyl tert-butyl ether,0,2,0.0
+BD165,Aliphatic,Methylnitrosourea,1,1,100.0
+BD165,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD165,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD165,Aliphatic,Propylthiouracil,1,1,100.0
+BD165,Aliphatic,Streptozocin,4,10,40.0
+BD165,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD165,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD165,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD165,Aliphatic,Vinyl acetate,3,4,75.0
+BD165,Aliphatic,Vinyl fluoride,0,1,0.0
+BD165,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD165,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD165,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD165,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD165,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD165,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD166,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD166,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD166,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD166,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD166,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD166,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD166,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD166,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD166,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD166,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD166,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD166,Aliphatic,2-Nitropropane,1,1,100.0
+BD166,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD166,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD166,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD166,Aliphatic,4-Methylimidazole,3,4,75.0
+BD166,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD166,Aliphatic,Acetamide,1,1,100.0
+BD166,Aliphatic,Acetone,0,4,0.0
+BD166,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD166,Aliphatic,Acrylonitrile,0,3,0.0
+BD166,Aliphatic,Aziridine,1,4,25.0
+BD166,Aliphatic,BHC,0,1,0.0
+BD166,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD166,Aliphatic,Chloral,1,1,100.0
+BD166,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD166,Aliphatic,Chloroform,1,3,33.33333333333333
+BD166,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD166,Aliphatic,Digoxin,1,3,33.33333333333333
+BD166,Aliphatic,Epichlorohydrin,3,8,37.5
+BD166,Aliphatic,Ethanol,5,12,41.66666666666667
+BD166,Aliphatic,Ethyl acrylate,1,1,100.0
+BD166,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD166,Aliphatic,Ethylene glycol,0,1,0.0
+BD166,Aliphatic,Ethylene oxide,0,1,0.0
+BD166,Aliphatic,Formaldehyde,12,28,42.857142857142854
+BD166,Aliphatic,Glu-P-1,1,1,100.0
+BD166,Aliphatic,Glycidaldehyde,1,1,100.0
+BD166,Aliphatic,Methane,0,3,0.0
+BD166,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD166,Aliphatic,Methyl chloride,1,2,50.0
+BD166,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD166,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD166,Aliphatic,Methylnitrosourea,1,1,100.0
+BD166,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD166,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD166,Aliphatic,Propylthiouracil,1,1,100.0
+BD166,Aliphatic,Streptozocin,6,10,60.0
+BD166,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD166,Aliphatic,Thiouracil,7,11,63.63636363636363
+BD166,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD166,Aliphatic,Vinyl acetate,3,4,75.0
+BD166,Aliphatic,Vinyl fluoride,0,1,0.0
+BD166,Aliphatic,alpha-Chlorohydrin,4,4,100.0
+BD166,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD166,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD166,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD166,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD166,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD2,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD2,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD2,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD2,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD2,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD2,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD2,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD2,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD2,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD2,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD2,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD2,Aliphatic,2-Nitropropane,0,1,0.0
+BD2,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD2,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD2,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD2,Aliphatic,4-Methylimidazole,0,4,0.0
+BD2,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD2,Aliphatic,Acetamide,0,1,0.0
+BD2,Aliphatic,Acetone,1,4,25.0
+BD2,Aliphatic,Acrylamide,0,3,0.0
+BD2,Aliphatic,Acrylonitrile,0,3,0.0
+BD2,Aliphatic,Aziridine,0,4,0.0
+BD2,Aliphatic,BHC,0,1,0.0
+BD2,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD2,Aliphatic,Chloral,0,1,0.0
+BD2,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD2,Aliphatic,Chloroform,0,3,0.0
+BD2,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD2,Aliphatic,Digoxin,2,3,66.66666666666666
+BD2,Aliphatic,Epichlorohydrin,2,8,25.0
+BD2,Aliphatic,Ethanol,3,12,25.0
+BD2,Aliphatic,Ethyl acrylate,0,1,0.0
+BD2,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD2,Aliphatic,Ethylene glycol,0,1,0.0
+BD2,Aliphatic,Ethylene oxide,0,1,0.0
+BD2,Aliphatic,Formaldehyde,5,28,17.857142857142858
+BD2,Aliphatic,Glu-P-1,1,1,100.0
+BD2,Aliphatic,Glycidaldehyde,1,1,100.0
+BD2,Aliphatic,Methane,0,3,0.0
+BD2,Aliphatic,Methyl bromide,1,3,33.33333333333333
+BD2,Aliphatic,Methyl chloride,0,2,0.0
+BD2,Aliphatic,Methyl isobutyl ketone,2,5,40.0
+BD2,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD2,Aliphatic,Methylnitrosourea,1,1,100.0
+BD2,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD2,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD2,Aliphatic,Propylthiouracil,0,1,0.0
+BD2,Aliphatic,Streptozocin,2,10,20.0
+BD2,Aliphatic,Thioacetamide,4,14,28.57142857142857
+BD2,Aliphatic,Thiouracil,3,11,27.27272727272727
+BD2,Aliphatic,Trichloroethene,0,3,0.0
+BD2,Aliphatic,Vinyl acetate,2,4,50.0
+BD2,Aliphatic,Vinyl fluoride,0,1,0.0
+BD2,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD2,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD2,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD2,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD2,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD2,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD48,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD48,Aliphatic,"1,1,2,2-Tetrachloroethane",3,3,100.0
+BD48,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD48,Aliphatic,"1,1-Dimethylhydrazine",2,4,50.0
+BD48,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD48,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD48,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD48,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD48,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD48,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD48,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD48,Aliphatic,2-Nitropropane,1,1,100.0
+BD48,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+BD48,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD48,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD48,Aliphatic,4-Methylimidazole,1,4,25.0
+BD48,Aliphatic,Acetaldehyde,13,34,38.23529411764706
+BD48,Aliphatic,Acetamide,1,1,100.0
+BD48,Aliphatic,Acetone,0,4,0.0
+BD48,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD48,Aliphatic,Acrylonitrile,0,3,0.0
+BD48,Aliphatic,Aziridine,1,4,25.0
+BD48,Aliphatic,BHC,0,1,0.0
+BD48,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD48,Aliphatic,Chloral,0,1,0.0
+BD48,Aliphatic,Chloral hydrate,3,6,50.0
+BD48,Aliphatic,Chloroform,1,3,33.33333333333333
+BD48,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD48,Aliphatic,Digoxin,0,3,0.0
+BD48,Aliphatic,Epichlorohydrin,5,8,62.5
+BD48,Aliphatic,Ethanol,5,12,41.66666666666667
+BD48,Aliphatic,Ethyl acrylate,1,1,100.0
+BD48,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD48,Aliphatic,Ethylene glycol,1,1,100.0
+BD48,Aliphatic,Ethylene oxide,0,1,0.0
+BD48,Aliphatic,Formaldehyde,9,28,32.142857142857146
+BD48,Aliphatic,Glu-P-1,0,1,0.0
+BD48,Aliphatic,Glycidaldehyde,1,1,100.0
+BD48,Aliphatic,Methane,1,3,33.33333333333333
+BD48,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD48,Aliphatic,Methyl chloride,1,2,50.0
+BD48,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD48,Aliphatic,Methyl tert-butyl ether,2,2,100.0
+BD48,Aliphatic,Methylnitrosourea,1,1,100.0
+BD48,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD48,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD48,Aliphatic,Propylthiouracil,0,1,0.0
+BD48,Aliphatic,Streptozocin,5,10,50.0
+BD48,Aliphatic,Thioacetamide,9,14,64.28571428571429
+BD48,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD48,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD48,Aliphatic,Vinyl acetate,2,4,50.0
+BD48,Aliphatic,Vinyl fluoride,0,1,0.0
+BD48,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD48,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD48,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD48,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD48,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD48,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD5,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD5,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD5,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD5,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD5,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD5,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD5,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD5,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD5,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD5,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD5,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD5,Aliphatic,2-Nitropropane,1,1,100.0
+BD5,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD5,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD5,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD5,Aliphatic,4-Methylimidazole,2,4,50.0
+BD5,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD5,Aliphatic,Acetamide,1,1,100.0
+BD5,Aliphatic,Acetone,1,4,25.0
+BD5,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD5,Aliphatic,Acrylonitrile,0,3,0.0
+BD5,Aliphatic,Aziridine,2,4,50.0
+BD5,Aliphatic,BHC,0,1,0.0
+BD5,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD5,Aliphatic,Chloral,0,1,0.0
+BD5,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD5,Aliphatic,Chloroform,0,3,0.0
+BD5,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD5,Aliphatic,Digoxin,0,3,0.0
+BD5,Aliphatic,Epichlorohydrin,1,8,12.5
+BD5,Aliphatic,Ethanol,3,12,25.0
+BD5,Aliphatic,Ethyl acrylate,1,1,100.0
+BD5,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD5,Aliphatic,Ethylene glycol,0,1,0.0
+BD5,Aliphatic,Ethylene oxide,0,1,0.0
+BD5,Aliphatic,Formaldehyde,7,28,25.0
+BD5,Aliphatic,Glu-P-1,0,1,0.0
+BD5,Aliphatic,Glycidaldehyde,1,1,100.0
+BD5,Aliphatic,Methane,0,3,0.0
+BD5,Aliphatic,Methyl bromide,1,3,33.33333333333333
+BD5,Aliphatic,Methyl chloride,0,2,0.0
+BD5,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD5,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD5,Aliphatic,Methylnitrosourea,1,1,100.0
+BD5,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD5,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD5,Aliphatic,Propylthiouracil,0,1,0.0
+BD5,Aliphatic,Streptozocin,3,10,30.0
+BD5,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD5,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD5,Aliphatic,Trichloroethene,0,3,0.0
+BD5,Aliphatic,Vinyl acetate,0,4,0.0
+BD5,Aliphatic,Vinyl fluoride,1,1,100.0
+BD5,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD5,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD5,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD5,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD5,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD5,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD50,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD50,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD50,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD50,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD50,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD50,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD50,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD50,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD50,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD50,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD50,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD50,Aliphatic,2-Nitropropane,1,1,100.0
+BD50,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD50,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD50,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD50,Aliphatic,4-Methylimidazole,2,4,50.0
+BD50,Aliphatic,Acetaldehyde,8,34,23.52941176470588
+BD50,Aliphatic,Acetamide,1,1,100.0
+BD50,Aliphatic,Acetone,0,4,0.0
+BD50,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD50,Aliphatic,Acrylonitrile,0,3,0.0
+BD50,Aliphatic,Aziridine,1,4,25.0
+BD50,Aliphatic,BHC,0,1,0.0
+BD50,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD50,Aliphatic,Chloral,1,1,100.0
+BD50,Aliphatic,Chloral hydrate,3,6,50.0
+BD50,Aliphatic,Chloroform,1,3,33.33333333333333
+BD50,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD50,Aliphatic,Digoxin,0,3,0.0
+BD50,Aliphatic,Epichlorohydrin,3,8,37.5
+BD50,Aliphatic,Ethanol,4,12,33.33333333333333
+BD50,Aliphatic,Ethyl acrylate,1,1,100.0
+BD50,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD50,Aliphatic,Ethylene glycol,0,1,0.0
+BD50,Aliphatic,Ethylene oxide,0,1,0.0
+BD50,Aliphatic,Formaldehyde,8,28,28.57142857142857
+BD50,Aliphatic,Glu-P-1,1,1,100.0
+BD50,Aliphatic,Glycidaldehyde,1,1,100.0
+BD50,Aliphatic,Methane,0,3,0.0
+BD50,Aliphatic,Methyl bromide,3,3,100.0
+BD50,Aliphatic,Methyl chloride,1,2,50.0
+BD50,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD50,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD50,Aliphatic,Methylnitrosourea,1,1,100.0
+BD50,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD50,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD50,Aliphatic,Propylthiouracil,1,1,100.0
+BD50,Aliphatic,Streptozocin,4,10,40.0
+BD50,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD50,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD50,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD50,Aliphatic,Vinyl acetate,3,4,75.0
+BD50,Aliphatic,Vinyl fluoride,0,1,0.0
+BD50,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD50,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD50,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD50,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD50,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD50,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD54,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD54,Aliphatic,"1,1,2,2-Tetrachloroethane",3,3,100.0
+BD54,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD54,Aliphatic,"1,1-Dimethylhydrazine",2,4,50.0
+BD54,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD54,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD54,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD54,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD54,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD54,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD54,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD54,Aliphatic,2-Nitropropane,1,1,100.0
+BD54,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+BD54,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD54,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD54,Aliphatic,4-Methylimidazole,1,4,25.0
+BD54,Aliphatic,Acetaldehyde,13,34,38.23529411764706
+BD54,Aliphatic,Acetamide,1,1,100.0
+BD54,Aliphatic,Acetone,0,4,0.0
+BD54,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD54,Aliphatic,Acrylonitrile,0,3,0.0
+BD54,Aliphatic,Aziridine,1,4,25.0
+BD54,Aliphatic,BHC,0,1,0.0
+BD54,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD54,Aliphatic,Chloral,0,1,0.0
+BD54,Aliphatic,Chloral hydrate,3,6,50.0
+BD54,Aliphatic,Chloroform,1,3,33.33333333333333
+BD54,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD54,Aliphatic,Digoxin,0,3,0.0
+BD54,Aliphatic,Epichlorohydrin,5,8,62.5
+BD54,Aliphatic,Ethanol,5,12,41.66666666666667
+BD54,Aliphatic,Ethyl acrylate,1,1,100.0
+BD54,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD54,Aliphatic,Ethylene glycol,1,1,100.0
+BD54,Aliphatic,Ethylene oxide,0,1,0.0
+BD54,Aliphatic,Formaldehyde,9,28,32.142857142857146
+BD54,Aliphatic,Glu-P-1,0,1,0.0
+BD54,Aliphatic,Glycidaldehyde,1,1,100.0
+BD54,Aliphatic,Methane,1,3,33.33333333333333
+BD54,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD54,Aliphatic,Methyl chloride,1,2,50.0
+BD54,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD54,Aliphatic,Methyl tert-butyl ether,2,2,100.0
+BD54,Aliphatic,Methylnitrosourea,1,1,100.0
+BD54,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD54,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD54,Aliphatic,Propylthiouracil,0,1,0.0
+BD54,Aliphatic,Streptozocin,5,10,50.0
+BD54,Aliphatic,Thioacetamide,9,14,64.28571428571429
+BD54,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD54,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD54,Aliphatic,Vinyl acetate,2,4,50.0
+BD54,Aliphatic,Vinyl fluoride,0,1,0.0
+BD54,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD54,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD54,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD54,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD54,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD54,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD61,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD61,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD61,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD61,Aliphatic,"1,1-Dimethylhydrazine",1,4,25.0
+BD61,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD61,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD61,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD61,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD61,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD61,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD61,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD61,Aliphatic,2-Nitropropane,1,1,100.0
+BD61,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+BD61,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD61,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD61,Aliphatic,4-Methylimidazole,1,4,25.0
+BD61,Aliphatic,Acetaldehyde,13,34,38.23529411764706
+BD61,Aliphatic,Acetamide,1,1,100.0
+BD61,Aliphatic,Acetone,0,4,0.0
+BD61,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD61,Aliphatic,Acrylonitrile,0,3,0.0
+BD61,Aliphatic,Aziridine,2,4,50.0
+BD61,Aliphatic,BHC,1,1,100.0
+BD61,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD61,Aliphatic,Chloral,0,1,0.0
+BD61,Aliphatic,Chloral hydrate,3,6,50.0
+BD61,Aliphatic,Chloroform,0,3,0.0
+BD61,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD61,Aliphatic,Digoxin,2,3,66.66666666666666
+BD61,Aliphatic,Epichlorohydrin,4,8,50.0
+BD61,Aliphatic,Ethanol,5,12,41.66666666666667
+BD61,Aliphatic,Ethyl acrylate,1,1,100.0
+BD61,Aliphatic,Ethyl methanesulfonate,2,2,100.0
+BD61,Aliphatic,Ethylene glycol,0,1,0.0
+BD61,Aliphatic,Ethylene oxide,0,1,0.0
+BD61,Aliphatic,Formaldehyde,12,28,42.857142857142854
+BD61,Aliphatic,Glu-P-1,0,1,0.0
+BD61,Aliphatic,Glycidaldehyde,1,1,100.0
+BD61,Aliphatic,Methane,1,3,33.33333333333333
+BD61,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD61,Aliphatic,Methyl chloride,0,2,0.0
+BD61,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD61,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD61,Aliphatic,Methylnitrosourea,0,1,0.0
+BD61,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD61,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD61,Aliphatic,Propylthiouracil,0,1,0.0
+BD61,Aliphatic,Streptozocin,1,10,10.0
+BD61,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD61,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD61,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD61,Aliphatic,Vinyl acetate,0,4,0.0
+BD61,Aliphatic,Vinyl fluoride,1,1,100.0
+BD61,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD61,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD61,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD61,Aliphatic,beta-Butyrolactone,1,1,100.0
+BD61,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD61,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD67,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD67,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD67,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD67,Aliphatic,"1,1-Dimethylhydrazine",1,4,25.0
+BD67,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD67,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD67,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD67,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD67,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD67,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD67,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD67,Aliphatic,2-Nitropropane,1,1,100.0
+BD67,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD67,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD67,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD67,Aliphatic,4-Methylimidazole,1,4,25.0
+BD67,Aliphatic,Acetaldehyde,12,34,35.294117647058826
+BD67,Aliphatic,Acetamide,1,1,100.0
+BD67,Aliphatic,Acetone,0,4,0.0
+BD67,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD67,Aliphatic,Acrylonitrile,0,3,0.0
+BD67,Aliphatic,Aziridine,2,4,50.0
+BD67,Aliphatic,BHC,1,1,100.0
+BD67,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD67,Aliphatic,Chloral,0,1,0.0
+BD67,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD67,Aliphatic,Chloroform,1,3,33.33333333333333
+BD67,Aliphatic,Cyclohexyl isocyanide,1,1,100.0
+BD67,Aliphatic,Digoxin,1,3,33.33333333333333
+BD67,Aliphatic,Epichlorohydrin,3,8,37.5
+BD67,Aliphatic,Ethanol,4,12,33.33333333333333
+BD67,Aliphatic,Ethyl acrylate,1,1,100.0
+BD67,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD67,Aliphatic,Ethylene glycol,0,1,0.0
+BD67,Aliphatic,Ethylene oxide,0,1,0.0
+BD67,Aliphatic,Formaldehyde,9,28,32.142857142857146
+BD67,Aliphatic,Glu-P-1,0,1,0.0
+BD67,Aliphatic,Glycidaldehyde,1,1,100.0
+BD67,Aliphatic,Methane,1,3,33.33333333333333
+BD67,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD67,Aliphatic,Methyl chloride,0,2,0.0
+BD67,Aliphatic,Methyl isobutyl ketone,2,5,40.0
+BD67,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD67,Aliphatic,Methylnitrosourea,0,1,0.0
+BD67,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD67,Aliphatic,N-Nitrosomorpholine,1,1,100.0
+BD67,Aliphatic,Propylthiouracil,0,1,0.0
+BD67,Aliphatic,Streptozocin,1,10,10.0
+BD67,Aliphatic,Thioacetamide,6,14,42.857142857142854
+BD67,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD67,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD67,Aliphatic,Vinyl acetate,1,4,25.0
+BD67,Aliphatic,Vinyl fluoride,1,1,100.0
+BD67,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD67,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD67,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD67,Aliphatic,beta-Butyrolactone,1,1,100.0
+BD67,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD67,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD69,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD69,Aliphatic,"1,1,2,2-Tetrachloroethane",2,3,66.66666666666666
+BD69,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD69,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD69,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD69,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD69,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD69,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD69,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD69,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD69,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD69,Aliphatic,2-Nitropropane,0,1,0.0
+BD69,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+BD69,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD69,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD69,Aliphatic,4-Methylimidazole,3,4,75.0
+BD69,Aliphatic,Acetaldehyde,17,34,50.0
+BD69,Aliphatic,Acetamide,0,1,0.0
+BD69,Aliphatic,Acetone,0,4,0.0
+BD69,Aliphatic,Acrylamide,0,3,0.0
+BD69,Aliphatic,Acrylonitrile,0,3,0.0
+BD69,Aliphatic,Aziridine,1,4,25.0
+BD69,Aliphatic,BHC,0,1,0.0
+BD69,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD69,Aliphatic,Chloral,0,1,0.0
+BD69,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD69,Aliphatic,Chloroform,0,3,0.0
+BD69,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD69,Aliphatic,Digoxin,2,3,66.66666666666666
+BD69,Aliphatic,Epichlorohydrin,4,8,50.0
+BD69,Aliphatic,Ethanol,6,12,50.0
+BD69,Aliphatic,Ethyl acrylate,0,1,0.0
+BD69,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD69,Aliphatic,Ethylene glycol,0,1,0.0
+BD69,Aliphatic,Ethylene oxide,0,1,0.0
+BD69,Aliphatic,Formaldehyde,6,28,21.428571428571427
+BD69,Aliphatic,Glu-P-1,1,1,100.0
+BD69,Aliphatic,Glycidaldehyde,1,1,100.0
+BD69,Aliphatic,Methane,2,3,66.66666666666666
+BD69,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD69,Aliphatic,Methyl chloride,1,2,50.0
+BD69,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+BD69,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD69,Aliphatic,Methylnitrosourea,1,1,100.0
+BD69,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD69,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD69,Aliphatic,Propylthiouracil,0,1,0.0
+BD69,Aliphatic,Streptozocin,3,10,30.0
+BD69,Aliphatic,Thioacetamide,8,14,57.14285714285714
+BD69,Aliphatic,Thiouracil,7,11,63.63636363636363
+BD69,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD69,Aliphatic,Vinyl acetate,0,4,0.0
+BD69,Aliphatic,Vinyl fluoride,1,1,100.0
+BD69,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD69,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD69,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD69,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD69,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD69,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD72,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD72,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD72,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD72,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD72,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD72,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD72,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD72,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD72,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD72,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD72,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD72,Aliphatic,2-Nitropropane,1,1,100.0
+BD72,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD72,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD72,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD72,Aliphatic,4-Methylimidazole,2,4,50.0
+BD72,Aliphatic,Acetaldehyde,11,34,32.35294117647059
+BD72,Aliphatic,Acetamide,1,1,100.0
+BD72,Aliphatic,Acetone,0,4,0.0
+BD72,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD72,Aliphatic,Acrylonitrile,0,3,0.0
+BD72,Aliphatic,Aziridine,1,4,25.0
+BD72,Aliphatic,BHC,0,1,0.0
+BD72,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD72,Aliphatic,Chloral,1,1,100.0
+BD72,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD72,Aliphatic,Chloroform,1,3,33.33333333333333
+BD72,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD72,Aliphatic,Digoxin,1,3,33.33333333333333
+BD72,Aliphatic,Epichlorohydrin,4,8,50.0
+BD72,Aliphatic,Ethanol,4,12,33.33333333333333
+BD72,Aliphatic,Ethyl acrylate,1,1,100.0
+BD72,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD72,Aliphatic,Ethylene glycol,0,1,0.0
+BD72,Aliphatic,Ethylene oxide,0,1,0.0
+BD72,Aliphatic,Formaldehyde,8,28,28.57142857142857
+BD72,Aliphatic,Glu-P-1,1,1,100.0
+BD72,Aliphatic,Glycidaldehyde,1,1,100.0
+BD72,Aliphatic,Methane,0,3,0.0
+BD72,Aliphatic,Methyl bromide,3,3,100.0
+BD72,Aliphatic,Methyl chloride,0,2,0.0
+BD72,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD72,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD72,Aliphatic,Methylnitrosourea,1,1,100.0
+BD72,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD72,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD72,Aliphatic,Propylthiouracil,1,1,100.0
+BD72,Aliphatic,Streptozocin,3,10,30.0
+BD72,Aliphatic,Thioacetamide,7,14,50.0
+BD72,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD72,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD72,Aliphatic,Vinyl acetate,4,4,100.0
+BD72,Aliphatic,Vinyl fluoride,1,1,100.0
+BD72,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD72,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD72,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD72,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD72,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD72,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD73,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD73,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD73,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD73,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD73,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD73,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD73,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD73,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD73,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD73,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD73,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD73,Aliphatic,2-Nitropropane,1,1,100.0
+BD73,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD73,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD73,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD73,Aliphatic,4-Methylimidazole,2,4,50.0
+BD73,Aliphatic,Acetaldehyde,11,34,32.35294117647059
+BD73,Aliphatic,Acetamide,1,1,100.0
+BD73,Aliphatic,Acetone,0,4,0.0
+BD73,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD73,Aliphatic,Acrylonitrile,0,3,0.0
+BD73,Aliphatic,Aziridine,1,4,25.0
+BD73,Aliphatic,BHC,0,1,0.0
+BD73,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD73,Aliphatic,Chloral,1,1,100.0
+BD73,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD73,Aliphatic,Chloroform,1,3,33.33333333333333
+BD73,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD73,Aliphatic,Digoxin,1,3,33.33333333333333
+BD73,Aliphatic,Epichlorohydrin,4,8,50.0
+BD73,Aliphatic,Ethanol,4,12,33.33333333333333
+BD73,Aliphatic,Ethyl acrylate,1,1,100.0
+BD73,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD73,Aliphatic,Ethylene glycol,0,1,0.0
+BD73,Aliphatic,Ethylene oxide,0,1,0.0
+BD73,Aliphatic,Formaldehyde,8,28,28.57142857142857
+BD73,Aliphatic,Glu-P-1,1,1,100.0
+BD73,Aliphatic,Glycidaldehyde,1,1,100.0
+BD73,Aliphatic,Methane,0,3,0.0
+BD73,Aliphatic,Methyl bromide,3,3,100.0
+BD73,Aliphatic,Methyl chloride,0,2,0.0
+BD73,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD73,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD73,Aliphatic,Methylnitrosourea,1,1,100.0
+BD73,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD73,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD73,Aliphatic,Propylthiouracil,1,1,100.0
+BD73,Aliphatic,Streptozocin,3,10,30.0
+BD73,Aliphatic,Thioacetamide,7,14,50.0
+BD73,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD73,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD73,Aliphatic,Vinyl acetate,4,4,100.0
+BD73,Aliphatic,Vinyl fluoride,1,1,100.0
+BD73,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD73,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD73,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD73,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD73,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD73,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD77,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD77,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD77,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD77,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD77,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD77,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD77,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD77,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD77,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD77,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD77,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD77,Aliphatic,2-Nitropropane,1,1,100.0
+BD77,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD77,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD77,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD77,Aliphatic,4-Methylimidazole,1,4,25.0
+BD77,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD77,Aliphatic,Acetamide,1,1,100.0
+BD77,Aliphatic,Acetone,1,4,25.0
+BD77,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD77,Aliphatic,Acrylonitrile,0,3,0.0
+BD77,Aliphatic,Aziridine,1,4,25.0
+BD77,Aliphatic,BHC,0,1,0.0
+BD77,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD77,Aliphatic,Chloral,0,1,0.0
+BD77,Aliphatic,Chloral hydrate,3,6,50.0
+BD77,Aliphatic,Chloroform,1,3,33.33333333333333
+BD77,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD77,Aliphatic,Digoxin,1,3,33.33333333333333
+BD77,Aliphatic,Epichlorohydrin,4,8,50.0
+BD77,Aliphatic,Ethanol,5,12,41.66666666666667
+BD77,Aliphatic,Ethyl acrylate,1,1,100.0
+BD77,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD77,Aliphatic,Ethylene glycol,0,1,0.0
+BD77,Aliphatic,Ethylene oxide,0,1,0.0
+BD77,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD77,Aliphatic,Glu-P-1,0,1,0.0
+BD77,Aliphatic,Glycidaldehyde,1,1,100.0
+BD77,Aliphatic,Methane,1,3,33.33333333333333
+BD77,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD77,Aliphatic,Methyl chloride,1,2,50.0
+BD77,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD77,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD77,Aliphatic,Methylnitrosourea,1,1,100.0
+BD77,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD77,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD77,Aliphatic,Propylthiouracil,0,1,0.0
+BD77,Aliphatic,Streptozocin,4,10,40.0
+BD77,Aliphatic,Thioacetamide,7,14,50.0
+BD77,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD77,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD77,Aliphatic,Vinyl acetate,2,4,50.0
+BD77,Aliphatic,Vinyl fluoride,1,1,100.0
+BD77,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD77,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD77,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD77,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD77,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD77,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD8,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD8,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD8,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD8,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD8,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD8,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD8,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD8,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD8,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD8,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD8,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD8,Aliphatic,2-Nitropropane,1,1,100.0
+BD8,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+BD8,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD8,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD8,Aliphatic,4-Methylimidazole,2,4,50.0
+BD8,Aliphatic,Acetaldehyde,6,34,17.647058823529413
+BD8,Aliphatic,Acetamide,1,1,100.0
+BD8,Aliphatic,Acetone,1,4,25.0
+BD8,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD8,Aliphatic,Acrylonitrile,0,3,0.0
+BD8,Aliphatic,Aziridine,2,4,50.0
+BD8,Aliphatic,BHC,0,1,0.0
+BD8,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD8,Aliphatic,Chloral,0,1,0.0
+BD8,Aliphatic,Chloral hydrate,2,6,33.33333333333333
+BD8,Aliphatic,Chloroform,0,3,0.0
+BD8,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD8,Aliphatic,Digoxin,0,3,0.0
+BD8,Aliphatic,Epichlorohydrin,1,8,12.5
+BD8,Aliphatic,Ethanol,3,12,25.0
+BD8,Aliphatic,Ethyl acrylate,1,1,100.0
+BD8,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD8,Aliphatic,Ethylene glycol,0,1,0.0
+BD8,Aliphatic,Ethylene oxide,0,1,0.0
+BD8,Aliphatic,Formaldehyde,4,28,14.285714285714285
+BD8,Aliphatic,Glu-P-1,0,1,0.0
+BD8,Aliphatic,Glycidaldehyde,1,1,100.0
+BD8,Aliphatic,Methane,0,3,0.0
+BD8,Aliphatic,Methyl bromide,1,3,33.33333333333333
+BD8,Aliphatic,Methyl chloride,0,2,0.0
+BD8,Aliphatic,Methyl isobutyl ketone,2,5,40.0
+BD8,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD8,Aliphatic,Methylnitrosourea,0,1,0.0
+BD8,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD8,Aliphatic,N-Nitrosomorpholine,1,1,100.0
+BD8,Aliphatic,Propylthiouracil,0,1,0.0
+BD8,Aliphatic,Streptozocin,3,10,30.0
+BD8,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD8,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD8,Aliphatic,Trichloroethene,0,3,0.0
+BD8,Aliphatic,Vinyl acetate,2,4,50.0
+BD8,Aliphatic,Vinyl fluoride,0,1,0.0
+BD8,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD8,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD8,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD8,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD8,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD8,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD81,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD81,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD81,Aliphatic,"1,1,2-Trichloroethane",1,1,100.0
+BD81,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD81,Aliphatic,"1,2,3-Trichloropropane",1,1,100.0
+BD81,Aliphatic,"1,2-Dichloroethane",1,1,100.0
+BD81,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD81,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD81,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+BD81,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD81,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD81,Aliphatic,2-Nitropropane,1,1,100.0
+BD81,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD81,Aliphatic,3-Chloro-2-methylpropene,1,1,100.0
+BD81,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD81,Aliphatic,4-Methylimidazole,2,4,50.0
+BD81,Aliphatic,Acetaldehyde,7,34,20.588235294117645
+BD81,Aliphatic,Acetamide,0,1,0.0
+BD81,Aliphatic,Acetone,0,4,0.0
+BD81,Aliphatic,Acrylamide,0,3,0.0
+BD81,Aliphatic,Acrylonitrile,0,3,0.0
+BD81,Aliphatic,Aziridine,1,4,25.0
+BD81,Aliphatic,BHC,0,1,0.0
+BD81,Aliphatic,Bis(2-chloroethyl)ether,1,1,100.0
+BD81,Aliphatic,Chloral,1,1,100.0
+BD81,Aliphatic,Chloral hydrate,3,6,50.0
+BD81,Aliphatic,Chloroform,1,3,33.33333333333333
+BD81,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD81,Aliphatic,Digoxin,1,3,33.33333333333333
+BD81,Aliphatic,Epichlorohydrin,3,8,37.5
+BD81,Aliphatic,Ethanol,3,12,25.0
+BD81,Aliphatic,Ethyl acrylate,0,1,0.0
+BD81,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD81,Aliphatic,Ethylene glycol,0,1,0.0
+BD81,Aliphatic,Ethylene oxide,0,1,0.0
+BD81,Aliphatic,Formaldehyde,10,28,35.714285714285715
+BD81,Aliphatic,Glu-P-1,1,1,100.0
+BD81,Aliphatic,Glycidaldehyde,1,1,100.0
+BD81,Aliphatic,Methane,0,3,0.0
+BD81,Aliphatic,Methyl bromide,3,3,100.0
+BD81,Aliphatic,Methyl chloride,1,2,50.0
+BD81,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD81,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD81,Aliphatic,Methylnitrosourea,1,1,100.0
+BD81,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD81,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD81,Aliphatic,Propylthiouracil,1,1,100.0
+BD81,Aliphatic,Streptozocin,6,10,60.0
+BD81,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD81,Aliphatic,Thiouracil,5,11,45.45454545454545
+BD81,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD81,Aliphatic,Vinyl acetate,3,4,75.0
+BD81,Aliphatic,Vinyl fluoride,0,1,0.0
+BD81,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD81,Aliphatic,alpha-Hexachlorocyclohexane,1,1,100.0
+BD81,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",1,1,100.0
+BD81,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD81,Aliphatic,"cis-1,3-Dichloropropene",1,1,100.0
+BD81,Aliphatic,"trans-1,3-Dichloropropene",1,1,100.0
+BD83,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD83,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD83,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD83,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD83,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD83,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD83,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD83,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD83,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD83,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD83,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD83,Aliphatic,2-Nitropropane,1,1,100.0
+BD83,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD83,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD83,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD83,Aliphatic,4-Methylimidazole,1,4,25.0
+BD83,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD83,Aliphatic,Acetamide,1,1,100.0
+BD83,Aliphatic,Acetone,1,4,25.0
+BD83,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD83,Aliphatic,Acrylonitrile,0,3,0.0
+BD83,Aliphatic,Aziridine,1,4,25.0
+BD83,Aliphatic,BHC,0,1,0.0
+BD83,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD83,Aliphatic,Chloral,0,1,0.0
+BD83,Aliphatic,Chloral hydrate,3,6,50.0
+BD83,Aliphatic,Chloroform,1,3,33.33333333333333
+BD83,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD83,Aliphatic,Digoxin,1,3,33.33333333333333
+BD83,Aliphatic,Epichlorohydrin,4,8,50.0
+BD83,Aliphatic,Ethanol,5,12,41.66666666666667
+BD83,Aliphatic,Ethyl acrylate,1,1,100.0
+BD83,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD83,Aliphatic,Ethylene glycol,0,1,0.0
+BD83,Aliphatic,Ethylene oxide,0,1,0.0
+BD83,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD83,Aliphatic,Glu-P-1,0,1,0.0
+BD83,Aliphatic,Glycidaldehyde,1,1,100.0
+BD83,Aliphatic,Methane,1,3,33.33333333333333
+BD83,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD83,Aliphatic,Methyl chloride,1,2,50.0
+BD83,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD83,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD83,Aliphatic,Methylnitrosourea,1,1,100.0
+BD83,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD83,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD83,Aliphatic,Propylthiouracil,0,1,0.0
+BD83,Aliphatic,Streptozocin,4,10,40.0
+BD83,Aliphatic,Thioacetamide,7,14,50.0
+BD83,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD83,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD83,Aliphatic,Vinyl acetate,2,4,50.0
+BD83,Aliphatic,Vinyl fluoride,1,1,100.0
+BD83,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD83,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD83,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD83,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD83,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD83,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD9,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BD9,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BD9,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD9,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD9,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD9,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD9,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BD9,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BD9,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD9,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD9,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BD9,Aliphatic,2-Nitropropane,1,1,100.0
+BD9,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD9,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD9,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BD9,Aliphatic,4-Methylimidazole,2,4,50.0
+BD9,Aliphatic,Acetaldehyde,9,34,26.47058823529412
+BD9,Aliphatic,Acetamide,0,1,0.0
+BD9,Aliphatic,Acetone,1,4,25.0
+BD9,Aliphatic,Acrylamide,0,3,0.0
+BD9,Aliphatic,Acrylonitrile,0,3,0.0
+BD9,Aliphatic,Aziridine,1,4,25.0
+BD9,Aliphatic,BHC,0,1,0.0
+BD9,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD9,Aliphatic,Chloral,1,1,100.0
+BD9,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BD9,Aliphatic,Chloroform,0,3,0.0
+BD9,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD9,Aliphatic,Digoxin,1,3,33.33333333333333
+BD9,Aliphatic,Epichlorohydrin,2,8,25.0
+BD9,Aliphatic,Ethanol,5,12,41.66666666666667
+BD9,Aliphatic,Ethyl acrylate,0,1,0.0
+BD9,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD9,Aliphatic,Ethylene glycol,0,1,0.0
+BD9,Aliphatic,Ethylene oxide,0,1,0.0
+BD9,Aliphatic,Formaldehyde,8,28,28.57142857142857
+BD9,Aliphatic,Glu-P-1,1,1,100.0
+BD9,Aliphatic,Glycidaldehyde,1,1,100.0
+BD9,Aliphatic,Methane,0,3,0.0
+BD9,Aliphatic,Methyl bromide,3,3,100.0
+BD9,Aliphatic,Methyl chloride,0,2,0.0
+BD9,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BD9,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD9,Aliphatic,Methylnitrosourea,1,1,100.0
+BD9,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD9,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD9,Aliphatic,Propylthiouracil,1,1,100.0
+BD9,Aliphatic,Streptozocin,5,10,50.0
+BD9,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BD9,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD9,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BD9,Aliphatic,Vinyl acetate,3,4,75.0
+BD9,Aliphatic,Vinyl fluoride,0,1,0.0
+BD9,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BD9,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD9,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD9,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD9,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD9,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD95,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD95,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD95,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD95,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD95,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD95,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD95,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD95,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD95,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD95,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD95,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD95,Aliphatic,2-Nitropropane,1,1,100.0
+BD95,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD95,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD95,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD95,Aliphatic,4-Methylimidazole,1,4,25.0
+BD95,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD95,Aliphatic,Acetamide,1,1,100.0
+BD95,Aliphatic,Acetone,1,4,25.0
+BD95,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD95,Aliphatic,Acrylonitrile,0,3,0.0
+BD95,Aliphatic,Aziridine,1,4,25.0
+BD95,Aliphatic,BHC,0,1,0.0
+BD95,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD95,Aliphatic,Chloral,0,1,0.0
+BD95,Aliphatic,Chloral hydrate,3,6,50.0
+BD95,Aliphatic,Chloroform,1,3,33.33333333333333
+BD95,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD95,Aliphatic,Digoxin,1,3,33.33333333333333
+BD95,Aliphatic,Epichlorohydrin,4,8,50.0
+BD95,Aliphatic,Ethanol,5,12,41.66666666666667
+BD95,Aliphatic,Ethyl acrylate,1,1,100.0
+BD95,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD95,Aliphatic,Ethylene glycol,0,1,0.0
+BD95,Aliphatic,Ethylene oxide,0,1,0.0
+BD95,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD95,Aliphatic,Glu-P-1,0,1,0.0
+BD95,Aliphatic,Glycidaldehyde,1,1,100.0
+BD95,Aliphatic,Methane,1,3,33.33333333333333
+BD95,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD95,Aliphatic,Methyl chloride,1,2,50.0
+BD95,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD95,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD95,Aliphatic,Methylnitrosourea,1,1,100.0
+BD95,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD95,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD95,Aliphatic,Propylthiouracil,0,1,0.0
+BD95,Aliphatic,Streptozocin,4,10,40.0
+BD95,Aliphatic,Thioacetamide,7,14,50.0
+BD95,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD95,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD95,Aliphatic,Vinyl acetate,2,4,50.0
+BD95,Aliphatic,Vinyl fluoride,1,1,100.0
+BD95,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD95,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD95,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD95,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD95,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD95,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BD96,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+BD96,Aliphatic,"1,1,2,2-Tetrachloroethane",0,3,0.0
+BD96,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BD96,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BD96,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BD96,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BD96,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+BD96,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+BD96,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BD96,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BD96,Aliphatic,2-Ethoxyethanol,1,2,50.0
+BD96,Aliphatic,2-Nitropropane,1,1,100.0
+BD96,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BD96,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BD96,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+BD96,Aliphatic,4-Methylimidazole,1,4,25.0
+BD96,Aliphatic,Acetaldehyde,14,34,41.17647058823529
+BD96,Aliphatic,Acetamide,1,1,100.0
+BD96,Aliphatic,Acetone,1,4,25.0
+BD96,Aliphatic,Acrylamide,1,3,33.33333333333333
+BD96,Aliphatic,Acrylonitrile,0,3,0.0
+BD96,Aliphatic,Aziridine,1,4,25.0
+BD96,Aliphatic,BHC,0,1,0.0
+BD96,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BD96,Aliphatic,Chloral,0,1,0.0
+BD96,Aliphatic,Chloral hydrate,3,6,50.0
+BD96,Aliphatic,Chloroform,1,3,33.33333333333333
+BD96,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BD96,Aliphatic,Digoxin,1,3,33.33333333333333
+BD96,Aliphatic,Epichlorohydrin,4,8,50.0
+BD96,Aliphatic,Ethanol,5,12,41.66666666666667
+BD96,Aliphatic,Ethyl acrylate,1,1,100.0
+BD96,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BD96,Aliphatic,Ethylene glycol,0,1,0.0
+BD96,Aliphatic,Ethylene oxide,0,1,0.0
+BD96,Aliphatic,Formaldehyde,3,28,10.714285714285714
+BD96,Aliphatic,Glu-P-1,0,1,0.0
+BD96,Aliphatic,Glycidaldehyde,1,1,100.0
+BD96,Aliphatic,Methane,1,3,33.33333333333333
+BD96,Aliphatic,Methyl bromide,2,3,66.66666666666666
+BD96,Aliphatic,Methyl chloride,1,2,50.0
+BD96,Aliphatic,Methyl isobutyl ketone,3,5,60.0
+BD96,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BD96,Aliphatic,Methylnitrosourea,1,1,100.0
+BD96,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BD96,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BD96,Aliphatic,Propylthiouracil,0,1,0.0
+BD96,Aliphatic,Streptozocin,4,10,40.0
+BD96,Aliphatic,Thioacetamide,7,14,50.0
+BD96,Aliphatic,Thiouracil,4,11,36.36363636363637
+BD96,Aliphatic,Trichloroethene,2,3,66.66666666666666
+BD96,Aliphatic,Vinyl acetate,2,4,50.0
+BD96,Aliphatic,Vinyl fluoride,1,1,100.0
+BD96,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+BD96,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BD96,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BD96,Aliphatic,beta-Butyrolactone,0,1,0.0
+BD96,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BD96,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+BG1,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+BG1,Aliphatic,"1,1,2,2-Tetrachloroethane",1,3,33.33333333333333
+BG1,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+BG1,Aliphatic,"1,1-Dimethylhydrazine",0,4,0.0
+BG1,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+BG1,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+BG1,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+BG1,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+BG1,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+BG1,Aliphatic,"2,4-Hexadienal",0,1,0.0
+BG1,Aliphatic,2-Ethoxyethanol,2,2,100.0
+BG1,Aliphatic,2-Nitropropane,1,1,100.0
+BG1,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+BG1,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+BG1,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,1,1,100.0
+BG1,Aliphatic,4-Methylimidazole,2,4,50.0
+BG1,Aliphatic,Acetaldehyde,9,34,26.47058823529412
+BG1,Aliphatic,Acetamide,0,1,0.0
+BG1,Aliphatic,Acetone,1,4,25.0
+BG1,Aliphatic,Acrylamide,0,3,0.0
+BG1,Aliphatic,Acrylonitrile,0,3,0.0
+BG1,Aliphatic,Aziridine,1,4,25.0
+BG1,Aliphatic,BHC,0,1,0.0
+BG1,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+BG1,Aliphatic,Chloral,1,1,100.0
+BG1,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+BG1,Aliphatic,Chloroform,0,3,0.0
+BG1,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+BG1,Aliphatic,Digoxin,1,3,33.33333333333333
+BG1,Aliphatic,Epichlorohydrin,2,8,25.0
+BG1,Aliphatic,Ethanol,5,12,41.66666666666667
+BG1,Aliphatic,Ethyl acrylate,0,1,0.0
+BG1,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+BG1,Aliphatic,Ethylene glycol,0,1,0.0
+BG1,Aliphatic,Ethylene oxide,0,1,0.0
+BG1,Aliphatic,Formaldehyde,8,28,28.57142857142857
+BG1,Aliphatic,Glu-P-1,1,1,100.0
+BG1,Aliphatic,Glycidaldehyde,1,1,100.0
+BG1,Aliphatic,Methane,0,3,0.0
+BG1,Aliphatic,Methyl bromide,3,3,100.0
+BG1,Aliphatic,Methyl chloride,0,2,0.0
+BG1,Aliphatic,Methyl isobutyl ketone,4,5,80.0
+BG1,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+BG1,Aliphatic,Methylnitrosourea,1,1,100.0
+BG1,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+BG1,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+BG1,Aliphatic,Propylthiouracil,1,1,100.0
+BG1,Aliphatic,Streptozocin,5,10,50.0
+BG1,Aliphatic,Thioacetamide,5,14,35.714285714285715
+BG1,Aliphatic,Thiouracil,4,11,36.36363636363637
+BG1,Aliphatic,Trichloroethene,1,3,33.33333333333333
+BG1,Aliphatic,Vinyl acetate,3,4,75.0
+BG1,Aliphatic,Vinyl fluoride,0,1,0.0
+BG1,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+BG1,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+BG1,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+BG1,Aliphatic,beta-Butyrolactone,0,1,0.0
+BG1,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+BG1,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+CB13,Aliphatic,"1,1,1-Trichloroethane",0,1,0.0
+CB13,Aliphatic,"1,1,2,2-Tetrachloroethane",2,3,66.66666666666666
+CB13,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+CB13,Aliphatic,"1,1-Dimethylhydrazine",1,4,25.0
+CB13,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+CB13,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+CB13,Aliphatic,"1,2-Epoxybutane",0,1,0.0
+CB13,Aliphatic,"1,3-Dichloro-2-propanol",1,1,100.0
+CB13,Aliphatic,"1,4-Dioxane",2,3,66.66666666666666
+CB13,Aliphatic,"2,4-Hexadienal",1,1,100.0
+CB13,Aliphatic,2-Ethoxyethanol,1,2,50.0
+CB13,Aliphatic,2-Nitropropane,0,1,0.0
+CB13,Aliphatic,"3-Carboxy-cis,cis-muconate",0,3,0.0
+CB13,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+CB13,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+CB13,Aliphatic,4-Methylimidazole,3,4,75.0
+CB13,Aliphatic,Acetaldehyde,13,34,38.23529411764706
+CB13,Aliphatic,Acetamide,0,1,0.0
+CB13,Aliphatic,Acetone,0,4,0.0
+CB13,Aliphatic,Acrylamide,0,3,0.0
+CB13,Aliphatic,Acrylonitrile,0,3,0.0
+CB13,Aliphatic,Aziridine,1,4,25.0
+CB13,Aliphatic,BHC,0,1,0.0
+CB13,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+CB13,Aliphatic,Chloral,0,1,0.0
+CB13,Aliphatic,Chloral hydrate,4,6,66.66666666666666
+CB13,Aliphatic,Chloroform,0,3,0.0
+CB13,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+CB13,Aliphatic,Digoxin,2,3,66.66666666666666
+CB13,Aliphatic,Epichlorohydrin,3,8,37.5
+CB13,Aliphatic,Ethanol,7,12,58.333333333333336
+CB13,Aliphatic,Ethyl acrylate,0,1,0.0
+CB13,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+CB13,Aliphatic,Ethylene glycol,0,1,0.0
+CB13,Aliphatic,Ethylene oxide,0,1,0.0
+CB13,Aliphatic,Formaldehyde,9,28,32.142857142857146
+CB13,Aliphatic,Glu-P-1,1,1,100.0
+CB13,Aliphatic,Glycidaldehyde,1,1,100.0
+CB13,Aliphatic,Methane,1,3,33.33333333333333
+CB13,Aliphatic,Methyl bromide,2,3,66.66666666666666
+CB13,Aliphatic,Methyl chloride,0,2,0.0
+CB13,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+CB13,Aliphatic,Methyl tert-butyl ether,1,2,50.0
+CB13,Aliphatic,Methylnitrosourea,1,1,100.0
+CB13,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+CB13,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+CB13,Aliphatic,Propylthiouracil,0,1,0.0
+CB13,Aliphatic,Streptozocin,5,10,50.0
+CB13,Aliphatic,Thioacetamide,7,14,50.0
+CB13,Aliphatic,Thiouracil,5,11,45.45454545454545
+CB13,Aliphatic,Trichloroethene,1,3,33.33333333333333
+CB13,Aliphatic,Vinyl acetate,0,4,0.0
+CB13,Aliphatic,Vinyl fluoride,1,1,100.0
+CB13,Aliphatic,alpha-Chlorohydrin,3,4,75.0
+CB13,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+CB13,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+CB13,Aliphatic,beta-Butyrolactone,0,1,0.0
+CB13,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+CB13,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0
+E7,Aliphatic,"1,1,1-Trichloroethane",1,1,100.0
+E7,Aliphatic,"1,1,2,2-Tetrachloroethane",3,3,100.0
+E7,Aliphatic,"1,1,2-Trichloroethane",0,1,0.0
+E7,Aliphatic,"1,1-Dimethylhydrazine",2,4,50.0
+E7,Aliphatic,"1,2,3-Trichloropropane",0,1,0.0
+E7,Aliphatic,"1,2-Dichloroethane",0,1,0.0
+E7,Aliphatic,"1,2-Epoxybutane",1,1,100.0
+E7,Aliphatic,"1,3-Dichloro-2-propanol",0,1,0.0
+E7,Aliphatic,"1,4-Dioxane",1,3,33.33333333333333
+E7,Aliphatic,"2,4-Hexadienal",0,1,0.0
+E7,Aliphatic,2-Ethoxyethanol,1,2,50.0
+E7,Aliphatic,2-Nitropropane,1,1,100.0
+E7,Aliphatic,"3-Carboxy-cis,cis-muconate",3,3,100.0
+E7,Aliphatic,3-Chloro-2-methylpropene,0,1,0.0
+E7,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,0,1,0.0
+E7,Aliphatic,4-Methylimidazole,1,4,25.0
+E7,Aliphatic,Acetaldehyde,13,34,38.23529411764706
+E7,Aliphatic,Acetamide,1,1,100.0
+E7,Aliphatic,Acetone,0,4,0.0
+E7,Aliphatic,Acrylamide,1,3,33.33333333333333
+E7,Aliphatic,Acrylonitrile,0,3,0.0
+E7,Aliphatic,Aziridine,1,4,25.0
+E7,Aliphatic,BHC,0,1,0.0
+E7,Aliphatic,Bis(2-chloroethyl)ether,0,1,0.0
+E7,Aliphatic,Chloral,0,1,0.0
+E7,Aliphatic,Chloral hydrate,3,6,50.0
+E7,Aliphatic,Chloroform,1,3,33.33333333333333
+E7,Aliphatic,Cyclohexyl isocyanide,0,1,0.0
+E7,Aliphatic,Digoxin,0,3,0.0
+E7,Aliphatic,Epichlorohydrin,5,8,62.5
+E7,Aliphatic,Ethanol,5,12,41.66666666666667
+E7,Aliphatic,Ethyl acrylate,1,1,100.0
+E7,Aliphatic,Ethyl methanesulfonate,1,2,50.0
+E7,Aliphatic,Ethylene glycol,1,1,100.0
+E7,Aliphatic,Ethylene oxide,0,1,0.0
+E7,Aliphatic,Formaldehyde,9,28,32.142857142857146
+E7,Aliphatic,Glu-P-1,0,1,0.0
+E7,Aliphatic,Glycidaldehyde,1,1,100.0
+E7,Aliphatic,Methane,1,3,33.33333333333333
+E7,Aliphatic,Methyl bromide,2,3,66.66666666666666
+E7,Aliphatic,Methyl chloride,1,2,50.0
+E7,Aliphatic,Methyl isobutyl ketone,1,5,20.0
+E7,Aliphatic,Methyl tert-butyl ether,2,2,100.0
+E7,Aliphatic,Methylnitrosourea,1,1,100.0
+E7,Aliphatic,"N,N-Dimethylformamide",0,1,0.0
+E7,Aliphatic,N-Nitrosomorpholine,0,1,0.0
+E7,Aliphatic,Propylthiouracil,0,1,0.0
+E7,Aliphatic,Streptozocin,5,10,50.0
+E7,Aliphatic,Thioacetamide,9,14,64.28571428571429
+E7,Aliphatic,Thiouracil,4,11,36.36363636363637
+E7,Aliphatic,Trichloroethene,2,3,66.66666666666666
+E7,Aliphatic,Vinyl acetate,2,4,50.0
+E7,Aliphatic,Vinyl fluoride,0,1,0.0
+E7,Aliphatic,alpha-Chlorohydrin,2,4,50.0
+E7,Aliphatic,alpha-Hexachlorocyclohexane,0,1,0.0
+E7,Aliphatic,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",0,1,0.0
+E7,Aliphatic,beta-Butyrolactone,0,1,0.0
+E7,Aliphatic,"cis-1,3-Dichloropropene",0,1,0.0
+E7,Aliphatic,"trans-1,3-Dichloropropene",0,1,0.0

@@ -1,0 +1,27 @@
+target_group,sample,ko,genesymbol,compound_classes,compound_names,cpds,enzyme_activities,reference_sources,n_compounds,n_cpds,n_enzyme_activities
+Polyaromatic,BD120,K00688,PYG,Polyaromatic,Cypermethrin,C10984,phosphorylase,EPC,1,1,1
+Polyaromatic,BD120,K01090,E3.1.3.16,Polyaromatic,Cypermethrin,C10984,phosphatase,EPC,1,1,1
+Polyaromatic,BD120,K01179,E3.2.1.4,Polyaromatic,Arylmercury,C01783,endoglucanase,EPC; WFD,1,1,1
+Polyaromatic,BD120,K01585,speA,Polyaromatic,Arylmercury,C01783,decarboxylase,EPC; WFD,1,1,1
+Polyaromatic,BD120,K01732,E4.2.2.10,Polyaromatic,Mitomycin,C06681,lyase,IARC2B,1,1,1
+Polyaromatic,BD120,K02277,coxD,Polyaromatic,"3,3'-Dimethoxybenzidine",C19231,oxidase,IARC2B,1,1,1
+Polyaromatic,BD120,K03169,topB,Polyaromatic,Amsacrine,C01553,topoisomerase,IARC2B,1,1,1
+Polyaromatic,BD120,K03206,azr,Polyaromatic,"3,3'-Dimethylbenzidine; para-(Dimethylamino)azobenzene; para-Aminoazobenzene",C03764; C14443; C19187,reductase,IARC2B,3,3,1
+Polyaromatic,BD120,K14338,cypD_E,Polyaromatic,Acenaphthene; Benzo[a]pyrene; Mitoxantrone; Naphthalene; Phenolphthalein; Tamoxifen,C00829; C07108; C07535; C11195; C14286; C19312,cytochrome P450,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2B; PSL; WFD,6,6,1
+Polyaromatic,BD120,K16216,yueD,Polyaromatic,Benzophenone,C06354,reductase,IARC2B,1,1,1
+Polyaromatic,BD120,K18104,abcA,Polyaromatic,Acenaphthene; Cypermethrin; Etoposide; Mitoxantrone; Ochratoxin A,C01576; C09955; C10984; C11195; C19312,ATP-binding,ATSDR; EPA; EPC; IARC1; IARC2B,5,5,1
+Polyaromatic,BD120,K18967,dge1,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+Polyaromatic,BD120,K19551,pelC,Polyaromatic,Mitomycin,C06681,lyase,IARC2B,1,1,1
+Polyaromatic,BD120,K19701,ywaD,Polyaromatic,2-Naphthylamine,C02227,aminopeptidase,IARC1,1,1,1
+Polyaromatic,BD54,K00799,GST,Polyaromatic,Cypermethrin,C10984,S-transferase,EPC,1,1,1
+Polyaromatic,BD54,K01058,pldA,Polyaromatic,Aristolochic acid,C08469,phospholipase,IARC1,1,1,1
+Polyaromatic,BD54,K03594,bfr,Polyaromatic,"N,N'-Diacetylbenzidine",C19217,bacterioferritin,IARC2B,1,1,1
+Polyaromatic,BD54,K03981,dsbC,Polyaromatic,"2,3,3',4,5-Pentachlorobiphenyl; 4,4'-Methylenebis(N,N-dimethylaniline)",C14135; C14365,thiol:disulfide,ATSDR; IARC1; IARC2B,2,2,1
+Polyaromatic,BD54,K11444,wspR,Polyaromatic,Sulfasalazine,C07316,chemotaxis,IARC2B,1,1,1
+Polyaromatic,BD54,K14581,nahAa,Polyaromatic,"(+)-(3S,4R)-cis-3,4-Dihydroxy-3,4-dihydrofluorene; Anthracene; Anthracene-cis-1,2-dihydrodiol; Benzo[a]pyrene; Benzo[a]pyrene-cis-9,10-dihydrodiol; Fluoren-9-ol; Fluorene; Naphthalene",C00829; C06711; C07535; C07715; C07721; C14315; C16203; C18276,dioxygenase,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2B; PSL; WFD,8,8,1
+Polyaromatic,BD54,K20956,cdgA,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+Polyaromatic,BD54,K21020,siaD,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+Polyaromatic,BD54,K21021,tpbB,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+Polyaromatic,BD117,K00758,deoA,Polyaromatic,Mitomycin,C06681,phosphorylase,IARC2B,1,1,1
+Polyaromatic,BD117,K15733,E1.11.1.19,Polyaromatic,Auramine; Disperse Blue 1,C19193; C19236,peroxidase,IARC2B,2,2,1
+Polyaromatic,BD117,K16045,hsd,Polyaromatic,Methoxychlor,C11043,dehydrogenase,ATSDR,1,1,1

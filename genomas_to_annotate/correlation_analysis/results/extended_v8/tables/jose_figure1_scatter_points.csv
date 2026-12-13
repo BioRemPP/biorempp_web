@@ -1,0 +1,493 @@
+source,source_sheet,source_block,isolate,treatment,dcpip_mean_pct,valid_replicates,feature,ko_count,feature_label
+jose,José,sheet_jose_01,BD140,PL1,54.663867996666674,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD140,PP1,41.29134398,2,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD143,PL1,55.08782413666666,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD143,PP1,47.117836708,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD145,PL1,42.105645186,3,total_ko_count,259,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD145,PP1,31.819755646999997,3,total_ko_count,259,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD147,PL1,64.13399288333333,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD147,PP1,54.834046183333335,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD149,PL1,76.26268087666666,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD149,PP1,54.268705383333334,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD151,PL1,73.24098869,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD151,PP1,54.58486534666667,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD158,PL1,51.66465026333333,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD158,PP1,52.48528646666667,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD160,PL1,78.01065025000001,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD160,PP1,63.30326762000001,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD161,PL1,20.95846366,2,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD161,PP1,27.536131355,2,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD163,PL1,44.57417018,3,total_ko_count,223,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD163,PP1,50.49258694,3,total_ko_count,223,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD140,PL2,63.82401291,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD140,PP2,47.265624998,2,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD143,PL2,71.20770054333333,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD143,PP2,80.54491369666667,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD145,PL2,66.23689653,3,total_ko_count,259,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD145,PP2,79.98943127,3,total_ko_count,259,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD147,PL2,78.86097744666667,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD147,PP2,71.25150549333334,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD149,PL2,86.46778329333334,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD149,PP2,90.53374352333333,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD151,PL2,75.25804501333333,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD151,PP2,81.45904825333334,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD158,PL2,82.18407636333333,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD158,PP2,78.17780582,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD160,PL2,80.01481006,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD160,PP2,87.87385839333332,3,total_ko_count,189,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD161,PL2,44.369112136666665,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD161,PP2,67.60217321,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD163,PL2,66.64544796,3,total_ko_count,223,Total BioRemPP KOs
+jose,José,sheet_jose_02,BD163,PP2,76.37505069,3,total_ko_count,223,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD1,PL1,76.15259900666666,3,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD1,PP1,64.60996569999999,3,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD107,PL1,54.329275130000006,3,total_ko_count,236,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD107,PP1,62.06898598,3,total_ko_count,236,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD117,PL1,58.41002332666667,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD117,PP1,48.264625439999996,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD120,PL1,76.41685242666667,3,total_ko_count,217,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD120,PP1,75.26426765666666,3,total_ko_count,217,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD132,PL1,81.01217021333333,3,total_ko_count,183,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD132,PP1,73.19480689,3,total_ko_count,183,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD152,PL1,71.91880545666668,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD152,PP1,34.036648166,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD162,PL1,54.78431891,3,total_ko_count,210,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD162,PP1,72.52968666,3,total_ko_count,210,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD165,PL1,78.22156894,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD165,PP1,58.3814899,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD166,PL1,67.44854519,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_03,BD166,PP1,55.83347322333333,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_03,CB13,PL1,66.42702741,3,total_ko_count,256,Total BioRemPP KOs
+jose,José,sheet_jose_03,CB13,PP1,71.53444382,2,total_ko_count,256,Total BioRemPP KOs
+jose,José,sheet_jose_03,E7,PL1,33.65269843666667,3,total_ko_count,221,Total BioRemPP KOs
+jose,José,sheet_jose_03,E7,PP1,68.48640000666667,3,total_ko_count,221,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD1,PL2,81.897654585,2,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD1,PP2,74.04765437333333,3,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD107,PL2,80.36483845333333,3,total_ko_count,236,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD107,PP2,61.82978793666666,3,total_ko_count,236,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD117,PL2,81.74853891666667,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD117,PP2,65.31607778333334,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD120,PL2,80.37482712,3,total_ko_count,217,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD120,PP2,76.08007145333333,3,total_ko_count,217,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD132,PL2,62.276135409999995,3,total_ko_count,183,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD132,PP2,81.44114261,3,total_ko_count,183,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD152,PL2,79.35919361666667,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD152,PP2,50.76836585666667,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD162,PL2,72.20107734666668,3,total_ko_count,210,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD162,PP2,76.44828491333334,3,total_ko_count,210,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD165,PL2,71.18993193666667,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD165,PP2,63.668508403333334,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD166,PL2,74.20638021999999,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_04,BD166,PP2,67.55268349333333,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_04,CB13,PP2,49.69703262433333,3,total_ko_count,256,Total BioRemPP KOs
+jose,José,sheet_jose_04,E7,PL2,81.37402094333333,3,total_ko_count,221,Total BioRemPP KOs
+jose,José,sheet_jose_04,E7,PP2,72.40817028,3,total_ko_count,221,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD1,PL1,73.90348863999999,3,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD1,PP1,79.32973156666667,3,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD117,PL1,77.76080059333334,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD117,PP1,74.60469588666666,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD137,PL1,73.06949243999999,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD137,PP1,79.63785857333333,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD139,PL1,71.94826304666667,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD139,PP1,76.06427862,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD147,PL1,76.18320990666666,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD147,PP1,72.30893461333334,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD151,PL1,76.70188460333334,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD151,PP1,74.22909343666667,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD152,PL1,77.56351942333333,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD152,PP1,79.17411698,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD158,PL1,67.62036054666667,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD158,PP1,80.78139914666667,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD165,PL1,56.89234314,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD165,PP1,74.14631058666667,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD166,PL1,42.96628138,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_05,BD166,PP1,73.58560827666668,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD1,PL2,83.78097438666667,3,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD1,PP2,77.910536,3,total_ko_count,175,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD117,PL2,80.60105738666667,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD117,PP2,78.70283323333332,3,total_ko_count,153,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD137,PL2,82.09882452,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD137,PP2,61.192376893333325,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD139,PL2,79.74810973,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD139,PP2,74.63256112,3,total_ko_count,232,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD147,PL2,85.13306257333333,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD147,PP2,75.67267556333333,3,total_ko_count,77,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD151,PL2,80.17330589,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD151,PP2,59.95758447,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD152,PL2,87.20649486666666,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD152,PP2,71.81164777333333,3,total_ko_count,187,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD158,PL2,57.40456931333333,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD158,PP2,71.86677159333333,3,total_ko_count,227,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD165,PL2,44.52797632333333,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD165,PP2,57.46232377333333,3,total_ko_count,214,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD166,PL2,77.91569312666667,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_06,BD166,PP2,76.10767321666667,3,total_ko_count,216,Total BioRemPP KOs
+jose,José,sheet_jose_01,BD140,PL1,54.663867996666674,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_01,BD140,PP1,41.29134398,2,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_01,BD143,PL1,55.08782413666666,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_01,BD143,PP1,47.117836708,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_01,BD145,PL1,42.105645186,3,Aliphatic_ko_count,71,Aliphatic KOs
+jose,José,sheet_jose_01,BD145,PP1,31.819755646999997,3,Aliphatic_ko_count,71,Aliphatic KOs
+jose,José,sheet_jose_01,BD147,PL1,64.13399288333333,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_01,BD147,PP1,54.834046183333335,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_01,BD149,PL1,76.26268087666666,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_01,BD149,PP1,54.268705383333334,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_01,BD151,PL1,73.24098869,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_01,BD151,PP1,54.58486534666667,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_01,BD158,PL1,51.66465026333333,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_01,BD158,PP1,52.48528646666667,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_01,BD160,PL1,78.01065025000001,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_01,BD160,PP1,63.30326762000001,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_01,BD161,PL1,20.95846366,2,Aliphatic_ko_count,50,Aliphatic KOs
+jose,José,sheet_jose_01,BD161,PP1,27.536131355,2,Aliphatic_ko_count,50,Aliphatic KOs
+jose,José,sheet_jose_01,BD163,PL1,44.57417018,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_01,BD163,PP1,50.49258694,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_02,BD140,PL2,63.82401291,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_02,BD140,PP2,47.265624998,2,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_02,BD143,PL2,71.20770054333333,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_02,BD143,PP2,80.54491369666667,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_02,BD145,PL2,66.23689653,3,Aliphatic_ko_count,71,Aliphatic KOs
+jose,José,sheet_jose_02,BD145,PP2,79.98943127,3,Aliphatic_ko_count,71,Aliphatic KOs
+jose,José,sheet_jose_02,BD147,PL2,78.86097744666667,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_02,BD147,PP2,71.25150549333334,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_02,BD149,PL2,86.46778329333334,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_02,BD149,PP2,90.53374352333333,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_02,BD151,PL2,75.25804501333333,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_02,BD151,PP2,81.45904825333334,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_02,BD158,PL2,82.18407636333333,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_02,BD158,PP2,78.17780582,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_02,BD160,PL2,80.01481006,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_02,BD160,PP2,87.87385839333332,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_02,BD161,PL2,44.369112136666665,3,Aliphatic_ko_count,50,Aliphatic KOs
+jose,José,sheet_jose_02,BD161,PP2,67.60217321,3,Aliphatic_ko_count,50,Aliphatic KOs
+jose,José,sheet_jose_02,BD163,PL2,66.64544796,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_02,BD163,PP2,76.37505069,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_03,BD1,PL1,76.15259900666666,3,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_03,BD1,PP1,64.60996569999999,3,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_03,BD107,PL1,54.329275130000006,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_03,BD107,PP1,62.06898598,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_03,BD117,PL1,58.41002332666667,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_03,BD117,PP1,48.264625439999996,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_03,BD120,PL1,76.41685242666667,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_03,BD120,PP1,75.26426765666666,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_03,BD132,PL1,81.01217021333333,3,Aliphatic_ko_count,48,Aliphatic KOs
+jose,José,sheet_jose_03,BD132,PP1,73.19480689,3,Aliphatic_ko_count,48,Aliphatic KOs
+jose,José,sheet_jose_03,BD152,PL1,71.91880545666668,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_03,BD152,PP1,34.036648166,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_03,BD162,PL1,54.78431891,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_03,BD162,PP1,72.52968666,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_03,BD165,PL1,78.22156894,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_03,BD165,PP1,58.3814899,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_03,BD166,PL1,67.44854519,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_03,BD166,PP1,55.83347322333333,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_03,CB13,PL1,66.42702741,3,Aliphatic_ko_count,59,Aliphatic KOs
+jose,José,sheet_jose_03,CB13,PP1,71.53444382,2,Aliphatic_ko_count,59,Aliphatic KOs
+jose,José,sheet_jose_03,E7,PL1,33.65269843666667,3,Aliphatic_ko_count,60,Aliphatic KOs
+jose,José,sheet_jose_03,E7,PP1,68.48640000666667,3,Aliphatic_ko_count,60,Aliphatic KOs
+jose,José,sheet_jose_04,BD1,PL2,81.897654585,2,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_04,BD1,PP2,74.04765437333333,3,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_04,BD107,PL2,80.36483845333333,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_04,BD107,PP2,61.82978793666666,3,Aliphatic_ko_count,51,Aliphatic KOs
+jose,José,sheet_jose_04,BD117,PL2,81.74853891666667,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_04,BD117,PP2,65.31607778333334,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_04,BD120,PL2,80.37482712,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_04,BD120,PP2,76.08007145333333,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_04,BD132,PL2,62.276135409999995,3,Aliphatic_ko_count,48,Aliphatic KOs
+jose,José,sheet_jose_04,BD132,PP2,81.44114261,3,Aliphatic_ko_count,48,Aliphatic KOs
+jose,José,sheet_jose_04,BD152,PL2,79.35919361666667,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_04,BD152,PP2,50.76836585666667,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_04,BD162,PL2,72.20107734666668,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_04,BD162,PP2,76.44828491333334,3,Aliphatic_ko_count,53,Aliphatic KOs
+jose,José,sheet_jose_04,BD165,PL2,71.18993193666667,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_04,BD165,PP2,63.668508403333334,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_04,BD166,PL2,74.20638021999999,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_04,BD166,PP2,67.55268349333333,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_04,CB13,PP2,49.69703262433333,3,Aliphatic_ko_count,59,Aliphatic KOs
+jose,José,sheet_jose_04,E7,PL2,81.37402094333333,3,Aliphatic_ko_count,60,Aliphatic KOs
+jose,José,sheet_jose_04,E7,PP2,72.40817028,3,Aliphatic_ko_count,60,Aliphatic KOs
+jose,José,sheet_jose_05,BD1,PL1,73.90348863999999,3,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_05,BD1,PP1,79.32973156666667,3,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_05,BD117,PL1,77.76080059333334,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_05,BD117,PP1,74.60469588666666,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_05,BD137,PL1,73.06949243999999,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_05,BD137,PP1,79.63785857333333,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_05,BD139,PL1,71.94826304666667,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_05,BD139,PP1,76.06427862,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_05,BD147,PL1,76.18320990666666,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_05,BD147,PP1,72.30893461333334,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_05,BD151,PL1,76.70188460333334,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_05,BD151,PP1,74.22909343666667,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_05,BD152,PL1,77.56351942333333,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_05,BD152,PP1,79.17411698,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_05,BD158,PL1,67.62036054666667,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_05,BD158,PP1,80.78139914666667,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_05,BD165,PL1,56.89234314,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_05,BD165,PP1,74.14631058666667,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_05,BD166,PL1,42.96628138,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_05,BD166,PP1,73.58560827666668,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_06,BD1,PL2,83.78097438666667,3,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_06,BD1,PP2,77.910536,3,Aliphatic_ko_count,38,Aliphatic KOs
+jose,José,sheet_jose_06,BD117,PL2,80.60105738666667,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_06,BD117,PP2,78.70283323333332,3,Aliphatic_ko_count,39,Aliphatic KOs
+jose,José,sheet_jose_06,BD137,PL2,82.09882452,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_06,BD137,PP2,61.192376893333325,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_06,BD139,PL2,79.74810973,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_06,BD139,PP2,74.63256112,3,Aliphatic_ko_count,62,Aliphatic KOs
+jose,José,sheet_jose_06,BD147,PL2,85.13306257333333,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_06,BD147,PP2,75.67267556333333,3,Aliphatic_ko_count,16,Aliphatic KOs
+jose,José,sheet_jose_06,BD151,PL2,80.17330589,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_06,BD151,PP2,59.95758447,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_06,BD152,PL2,87.20649486666666,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_06,BD152,PP2,71.81164777333333,3,Aliphatic_ko_count,45,Aliphatic KOs
+jose,José,sheet_jose_06,BD158,PL2,57.40456931333333,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_06,BD158,PP2,71.86677159333333,3,Aliphatic_ko_count,58,Aliphatic KOs
+jose,José,sheet_jose_06,BD165,PL2,44.52797632333333,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_06,BD165,PP2,57.46232377333333,3,Aliphatic_ko_count,52,Aliphatic KOs
+jose,José,sheet_jose_06,BD166,PL2,77.91569312666667,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_06,BD166,PP2,76.10767321666667,3,Aliphatic_ko_count,64,Aliphatic KOs
+jose,José,sheet_jose_01,BD140,PL1,54.663867996666674,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_01,BD140,PP1,41.29134398,2,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_01,BD143,PL1,55.08782413666666,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_01,BD143,PP1,47.117836708,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_01,BD145,PL1,42.105645186,3,Aromatic_ko_count,42,Aromatic KOs
+jose,José,sheet_jose_01,BD145,PP1,31.819755646999997,3,Aromatic_ko_count,42,Aromatic KOs
+jose,José,sheet_jose_01,BD147,PL1,64.13399288333333,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_01,BD147,PP1,54.834046183333335,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_01,BD149,PL1,76.26268087666666,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_01,BD149,PP1,54.268705383333334,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_01,BD151,PL1,73.24098869,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_01,BD151,PP1,54.58486534666667,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_01,BD158,PL1,51.66465026333333,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_01,BD158,PP1,52.48528646666667,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_01,BD160,PL1,78.01065025000001,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_01,BD160,PP1,63.30326762000001,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_01,BD161,PL1,20.95846366,2,Aromatic_ko_count,33,Aromatic KOs
+jose,José,sheet_jose_01,BD161,PP1,27.536131355,2,Aromatic_ko_count,33,Aromatic KOs
+jose,José,sheet_jose_01,BD163,PL1,44.57417018,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_01,BD163,PP1,50.49258694,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_02,BD140,PL2,63.82401291,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_02,BD140,PP2,47.265624998,2,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_02,BD143,PL2,71.20770054333333,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_02,BD143,PP2,80.54491369666667,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_02,BD145,PL2,66.23689653,3,Aromatic_ko_count,42,Aromatic KOs
+jose,José,sheet_jose_02,BD145,PP2,79.98943127,3,Aromatic_ko_count,42,Aromatic KOs
+jose,José,sheet_jose_02,BD147,PL2,78.86097744666667,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_02,BD147,PP2,71.25150549333334,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_02,BD149,PL2,86.46778329333334,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_02,BD149,PP2,90.53374352333333,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_02,BD151,PL2,75.25804501333333,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_02,BD151,PP2,81.45904825333334,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_02,BD158,PL2,82.18407636333333,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_02,BD158,PP2,78.17780582,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_02,BD160,PL2,80.01481006,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_02,BD160,PP2,87.87385839333332,3,Aromatic_ko_count,38,Aromatic KOs
+jose,José,sheet_jose_02,BD161,PL2,44.369112136666665,3,Aromatic_ko_count,33,Aromatic KOs
+jose,José,sheet_jose_02,BD161,PP2,67.60217321,3,Aromatic_ko_count,33,Aromatic KOs
+jose,José,sheet_jose_02,BD163,PL2,66.64544796,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_02,BD163,PP2,76.37505069,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_03,BD1,PL1,76.15259900666666,3,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_03,BD1,PP1,64.60996569999999,3,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_03,BD107,PL1,54.329275130000006,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_03,BD107,PP1,62.06898598,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_03,BD117,PL1,58.41002332666667,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_03,BD117,PP1,48.264625439999996,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_03,BD120,PL1,76.41685242666667,3,Aromatic_ko_count,41,Aromatic KOs
+jose,José,sheet_jose_03,BD120,PP1,75.26426765666666,3,Aromatic_ko_count,41,Aromatic KOs
+jose,José,sheet_jose_03,BD132,PL1,81.01217021333333,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_03,BD132,PP1,73.19480689,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_03,BD152,PL1,71.91880545666668,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_03,BD152,PP1,34.036648166,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_03,BD162,PL1,54.78431891,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_03,BD162,PP1,72.52968666,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_03,BD165,PL1,78.22156894,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_03,BD165,PP1,58.3814899,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_03,BD166,PL1,67.44854519,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_03,BD166,PP1,55.83347322333333,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_03,CB13,PL1,66.42702741,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_03,CB13,PP1,71.53444382,2,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_03,E7,PL1,33.65269843666667,3,Aromatic_ko_count,45,Aromatic KOs
+jose,José,sheet_jose_03,E7,PP1,68.48640000666667,3,Aromatic_ko_count,45,Aromatic KOs
+jose,José,sheet_jose_04,BD1,PL2,81.897654585,2,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_04,BD1,PP2,74.04765437333333,3,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_04,BD107,PL2,80.36483845333333,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_04,BD107,PP2,61.82978793666666,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_04,BD117,PL2,81.74853891666667,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_04,BD117,PP2,65.31607778333334,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_04,BD120,PL2,80.37482712,3,Aromatic_ko_count,41,Aromatic KOs
+jose,José,sheet_jose_04,BD120,PP2,76.08007145333333,3,Aromatic_ko_count,41,Aromatic KOs
+jose,José,sheet_jose_04,BD132,PL2,62.276135409999995,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_04,BD132,PP2,81.44114261,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_04,BD152,PL2,79.35919361666667,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_04,BD152,PP2,50.76836585666667,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_04,BD162,PL2,72.20107734666668,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_04,BD162,PP2,76.44828491333334,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_04,BD165,PL2,71.18993193666667,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_04,BD165,PP2,63.668508403333334,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_04,BD166,PL2,74.20638021999999,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_04,BD166,PP2,67.55268349333333,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_04,CB13,PP2,49.69703262433333,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_04,E7,PL2,81.37402094333333,3,Aromatic_ko_count,45,Aromatic KOs
+jose,José,sheet_jose_04,E7,PP2,72.40817028,3,Aromatic_ko_count,45,Aromatic KOs
+jose,José,sheet_jose_05,BD1,PL1,73.90348863999999,3,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_05,BD1,PP1,79.32973156666667,3,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_05,BD117,PL1,77.76080059333334,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_05,BD117,PP1,74.60469588666666,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_05,BD137,PL1,73.06949243999999,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_05,BD137,PP1,79.63785857333333,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_05,BD139,PL1,71.94826304666667,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_05,BD139,PP1,76.06427862,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_05,BD147,PL1,76.18320990666666,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_05,BD147,PP1,72.30893461333334,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_05,BD151,PL1,76.70188460333334,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_05,BD151,PP1,74.22909343666667,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_05,BD152,PL1,77.56351942333333,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_05,BD152,PP1,79.17411698,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_05,BD158,PL1,67.62036054666667,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_05,BD158,PP1,80.78139914666667,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_05,BD165,PL1,56.89234314,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_05,BD165,PP1,74.14631058666667,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_05,BD166,PL1,42.96628138,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_05,BD166,PP1,73.58560827666668,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_06,BD1,PL2,83.78097438666667,3,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_06,BD1,PP2,77.910536,3,Aromatic_ko_count,26,Aromatic KOs
+jose,José,sheet_jose_06,BD117,PL2,80.60105738666667,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_06,BD117,PP2,78.70283323333332,3,Aromatic_ko_count,24,Aromatic KOs
+jose,José,sheet_jose_06,BD137,PL2,82.09882452,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_06,BD137,PP2,61.192376893333325,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_06,BD139,PL2,79.74810973,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_06,BD139,PP2,74.63256112,3,Aromatic_ko_count,39,Aromatic KOs
+jose,José,sheet_jose_06,BD147,PL2,85.13306257333333,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_06,BD147,PP2,75.67267556333333,3,Aromatic_ko_count,13,Aromatic KOs
+jose,José,sheet_jose_06,BD151,PL2,80.17330589,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_06,BD151,PP2,59.95758447,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_06,BD152,PL2,87.20649486666666,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_06,BD152,PP2,71.81164777333333,3,Aromatic_ko_count,31,Aromatic KOs
+jose,José,sheet_jose_06,BD158,PL2,57.40456931333333,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_06,BD158,PP2,71.86677159333333,3,Aromatic_ko_count,35,Aromatic KOs
+jose,José,sheet_jose_06,BD165,PL2,44.52797632333333,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_06,BD165,PP2,57.46232377333333,3,Aromatic_ko_count,44,Aromatic KOs
+jose,José,sheet_jose_06,BD166,PL2,77.91569312666667,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_06,BD166,PP2,76.10767321666667,3,Aromatic_ko_count,43,Aromatic KOs
+jose,José,sheet_jose_01,BD140,PL1,54.663867996666674,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_01,BD140,PP1,41.29134398,2,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_01,BD143,PL1,55.08782413666666,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_01,BD143,PP1,47.117836708,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_01,BD145,PL1,42.105645186,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_01,BD145,PP1,31.819755646999997,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_01,BD147,PL1,64.13399288333333,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_01,BD147,PP1,54.834046183333335,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_01,BD149,PL1,76.26268087666666,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_01,BD149,PP1,54.268705383333334,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_01,BD151,PL1,73.24098869,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_01,BD151,PP1,54.58486534666667,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_01,BD158,PL1,51.66465026333333,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_01,BD158,PP1,52.48528646666667,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_01,BD160,PL1,78.01065025000001,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_01,BD160,PP1,63.30326762000001,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_01,BD161,PL1,20.95846366,2,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_01,BD161,PP1,27.536131355,2,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_01,BD163,PL1,44.57417018,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_01,BD163,PP1,50.49258694,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD140,PL2,63.82401291,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD140,PP2,47.265624998,2,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD143,PL2,71.20770054333333,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_02,BD143,PP2,80.54491369666667,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_02,BD145,PL2,66.23689653,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD145,PP2,79.98943127,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD147,PL2,78.86097744666667,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_02,BD147,PP2,71.25150549333334,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_02,BD149,PL2,86.46778329333334,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_02,BD149,PP2,90.53374352333333,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_02,BD151,PL2,75.25804501333333,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_02,BD151,PP2,81.45904825333334,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_02,BD158,PL2,82.18407636333333,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_02,BD158,PP2,78.17780582,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_02,BD160,PL2,80.01481006,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_02,BD160,PP2,87.87385839333332,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_02,BD161,PL2,44.369112136666665,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD161,PP2,67.60217321,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD163,PL2,66.64544796,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_02,BD163,PP2,76.37505069,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_03,BD1,PL1,76.15259900666666,3,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_03,BD1,PP1,64.60996569999999,3,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_03,BD107,PL1,54.329275130000006,3,Polyaromatic_ko_count,45,Polyaromatic KOs
+jose,José,sheet_jose_03,BD107,PP1,62.06898598,3,Polyaromatic_ko_count,45,Polyaromatic KOs
+jose,José,sheet_jose_03,BD117,PL1,58.41002332666667,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_03,BD117,PP1,48.264625439999996,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_03,BD120,PL1,76.41685242666667,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_03,BD120,PP1,75.26426765666666,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_03,BD132,PL1,81.01217021333333,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_03,BD132,PP1,73.19480689,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_03,BD152,PL1,71.91880545666668,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_03,BD152,PP1,34.036648166,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_03,BD162,PL1,54.78431891,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_03,BD162,PP1,72.52968666,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_03,BD165,PL1,78.22156894,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_03,BD165,PP1,58.3814899,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_03,BD166,PL1,67.44854519,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_03,BD166,PP1,55.83347322333333,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_03,CB13,PL1,66.42702741,3,Polyaromatic_ko_count,46,Polyaromatic KOs
+jose,José,sheet_jose_03,CB13,PP1,71.53444382,2,Polyaromatic_ko_count,46,Polyaromatic KOs
+jose,José,sheet_jose_03,E7,PL1,33.65269843666667,3,Polyaromatic_ko_count,29,Polyaromatic KOs
+jose,José,sheet_jose_03,E7,PP1,68.48640000666667,3,Polyaromatic_ko_count,29,Polyaromatic KOs
+jose,José,sheet_jose_04,BD1,PL2,81.897654585,2,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_04,BD1,PP2,74.04765437333333,3,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_04,BD107,PL2,80.36483845333333,3,Polyaromatic_ko_count,45,Polyaromatic KOs
+jose,José,sheet_jose_04,BD107,PP2,61.82978793666666,3,Polyaromatic_ko_count,45,Polyaromatic KOs
+jose,José,sheet_jose_04,BD117,PL2,81.74853891666667,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_04,BD117,PP2,65.31607778333334,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_04,BD120,PL2,80.37482712,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_04,BD120,PP2,76.08007145333333,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_04,BD132,PL2,62.276135409999995,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_04,BD132,PP2,81.44114261,3,Polyaromatic_ko_count,33,Polyaromatic KOs
+jose,José,sheet_jose_04,BD152,PL2,79.35919361666667,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_04,BD152,PP2,50.76836585666667,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_04,BD162,PL2,72.20107734666668,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_04,BD162,PP2,76.44828491333334,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_04,BD165,PL2,71.18993193666667,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_04,BD165,PP2,63.668508403333334,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_04,BD166,PL2,74.20638021999999,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_04,BD166,PP2,67.55268349333333,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_04,CB13,PP2,49.69703262433333,3,Polyaromatic_ko_count,46,Polyaromatic KOs
+jose,José,sheet_jose_04,E7,PL2,81.37402094333333,3,Polyaromatic_ko_count,29,Polyaromatic KOs
+jose,José,sheet_jose_04,E7,PP2,72.40817028,3,Polyaromatic_ko_count,29,Polyaromatic KOs
+jose,José,sheet_jose_05,BD1,PL1,73.90348863999999,3,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_05,BD1,PP1,79.32973156666667,3,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_05,BD117,PL1,77.76080059333334,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_05,BD117,PP1,74.60469588666666,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_05,BD137,PL1,73.06949243999999,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_05,BD137,PP1,79.63785857333333,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_05,BD139,PL1,71.94826304666667,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_05,BD139,PP1,76.06427862,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_05,BD147,PL1,76.18320990666666,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_05,BD147,PP1,72.30893461333334,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_05,BD151,PL1,76.70188460333334,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_05,BD151,PP1,74.22909343666667,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_05,BD152,PL1,77.56351942333333,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_05,BD152,PP1,79.17411698,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_05,BD158,PL1,67.62036054666667,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_05,BD158,PP1,80.78139914666667,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_05,BD165,PL1,56.89234314,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_05,BD165,PP1,74.14631058666667,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_05,BD166,PL1,42.96628138,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_05,BD166,PP1,73.58560827666668,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_06,BD1,PL2,83.78097438666667,3,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_06,BD1,PP2,77.910536,3,Polyaromatic_ko_count,18,Polyaromatic KOs
+jose,José,sheet_jose_06,BD117,PL2,80.60105738666667,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_06,BD117,PP2,78.70283323333332,3,Polyaromatic_ko_count,19,Polyaromatic KOs
+jose,José,sheet_jose_06,BD137,PL2,82.09882452,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_06,BD137,PP2,61.192376893333325,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_06,BD139,PL2,79.74810973,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_06,BD139,PP2,74.63256112,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_06,BD147,PL2,85.13306257333333,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_06,BD147,PP2,75.67267556333333,3,Polyaromatic_ko_count,9,Polyaromatic KOs
+jose,José,sheet_jose_06,BD151,PL2,80.17330589,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_06,BD151,PP2,59.95758447,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_06,BD152,PL2,87.20649486666666,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_06,BD152,PP2,71.81164777333333,3,Polyaromatic_ko_count,35,Polyaromatic KOs
+jose,José,sheet_jose_06,BD158,PL2,57.40456931333333,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_06,BD158,PP2,71.86677159333333,3,Polyaromatic_ko_count,31,Polyaromatic KOs
+jose,José,sheet_jose_06,BD165,PL2,44.52797632333333,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_06,BD165,PP2,57.46232377333333,3,Polyaromatic_ko_count,40,Polyaromatic KOs
+jose,José,sheet_jose_06,BD166,PL2,77.91569312666667,3,Polyaromatic_ko_count,34,Polyaromatic KOs
+jose,José,sheet_jose_06,BD166,PP2,76.10767321666667,3,Polyaromatic_ko_count,34,Polyaromatic KOs

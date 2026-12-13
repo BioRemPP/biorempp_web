@@ -1,0 +1,2 @@
+model_id,n_observations,n_isolates,converged,gee_scale,residual_rmse,residual_mae,max_abs_residual,spearman_fitted_residual,max_vif_non_intercept,fit_warnings
+global_ko_repeat,92,23,True,92.10764260113703,9.17051156560806,6.5347462187539875,35.653550976777204,0.019345192404922676,4.155067329435108,

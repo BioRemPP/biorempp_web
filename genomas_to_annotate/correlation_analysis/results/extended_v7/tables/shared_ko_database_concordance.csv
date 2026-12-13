@@ -1,0 +1,13 @@
+database_a,database_b,treatment,n_shared_tested_kos,sign_concordance_fraction,n_identical_sample_presence_profiles,identical_sample_presence_fraction,spearman_effect_correlation,interpretation
+BioRemPP,KEGG,PL1,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations
+BioRemPP,KEGG,PL2,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations
+BioRemPP,KEGG,PP1,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations
+BioRemPP,KEGG,PP2,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations
+BioRemPP,HADEG,PL1,37,1.0,37,1.0,0.9999999999999999,descriptive only; same isolates and overlapping annotations
+BioRemPP,HADEG,PL2,37,1.0,37,1.0,0.9999999999999999,descriptive only; same isolates and overlapping annotations
+BioRemPP,HADEG,PP1,37,1.0,37,1.0,0.9999999999999999,descriptive only; same isolates and overlapping annotations
+BioRemPP,HADEG,PP2,37,1.0,37,1.0,0.9999999999999999,descriptive only; same isolates and overlapping annotations
+KEGG,HADEG,PL1,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations
+KEGG,HADEG,PL2,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations
+KEGG,HADEG,PP1,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations
+KEGG,HADEG,PP2,52,1.0,52,1.0,1.0,descriptive only; same isolates and overlapping annotations

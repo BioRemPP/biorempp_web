@@ -1,0 +1,15 @@
+{
+  "rows": 201,
+  "isolates": 51,
+  "treatment_n": {
+    "PL1": 51,
+    "PL2": 51,
+    "PP1": 51,
+    "PP2": 48
+  },
+  "cutoff_applied": false,
+  "feature_tests": 28,
+  "bootstrap_replicates_target": 1000,
+  "figures": 3,
+  "passed": true
+}

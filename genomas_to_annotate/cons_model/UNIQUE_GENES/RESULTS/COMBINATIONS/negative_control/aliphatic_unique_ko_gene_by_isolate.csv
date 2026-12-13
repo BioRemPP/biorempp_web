@@ -1,0 +1,38 @@
+target_group,sample,ko,genesymbol,compound_classes,compound_names,cpds,enzyme_activities,reference_sources,n_compounds,n_cpds,n_enzyme_activities
+Aliphatic,BD161,K00263,E1.4.1.9,Aliphatic,Methyl isobutyl ketone,C19263,dehydrogenase,IARC2B,1,1,1
+Aliphatic,BD161,K00274,MAO,Aliphatic,Methyl isobutyl ketone,C19263,oxidase,IARC2B,1,1,1
+Aliphatic,BD161,K00433,cpo,Aliphatic,Thiouracil,C19304,chloroperoxidase,IARC2B,1,1,1
+Aliphatic,BD161,K00457,HPD,Aliphatic,Epichlorohydrin,C14449,dioxygenase,IARC2A,1,1,1
+Aliphatic,BD161,K00459,ncd2,Aliphatic,2-Nitropropane; Acetaldehyde,C00084; C02116,monooxygenase,IARC1; IARC2B; PSL,2,2,1
+Aliphatic,BD161,K00929,buk,Aliphatic,Vinyl acetate,C19309,kinase,IARC2B,1,1,1
+Aliphatic,BD161,K00965,galT,Aliphatic,4-Methylimidazole,C19262,uridylyltransferase,IARC2B,1,1,1
+Aliphatic,BD161,K01028,scoA,Aliphatic,Streptozocin,C07313,transferase,IARC2B,1,1,1
+Aliphatic,BD161,K01029,scoB,Aliphatic,Streptozocin,C07313,transferase,IARC2B,1,1,1
+Aliphatic,BD161,K01434,pac,Aliphatic,Chloroform; Vinyl acetate,C13827; C19309,amidase,ATSDR; CONAMA; EPA; EPC; IARC2B; PSL; WFD,2,2,1
+Aliphatic,BD161,K01495,GCH1,Aliphatic,Streptozocin,C07313,cyclohydrolase,IARC2B,1,1,1
+Aliphatic,BD161,K01563,dhaA,Aliphatic,"1,1,2-Trichloroethane; 1,2,3-Trichloropropane; 1,2-Dichloroethane; 3-Chloro-2-methylpropene; Bis(2-chloroethyl)ether; Chloroform; Epichlorohydrin; Formaldehyde; Methyl chloride; alpha-Chlorohydrin; alpha-Hexachlorocyclohexane; beta-1,2,3,4,5,6-Hexachlorocyclohexane; cis-1,3-Dichloropropene; trans-1,3-Dichloropropene",C00067; C06609; C06610; C06752; C06988; C13827; C14400; C14449; C14688; C15214; C18676; C19363; C19446; C19536,dehalogenase,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2A; IARC2B; PSL; WFD,14,14,1
+Aliphatic,BD161,K01574,adc,Aliphatic,Acetone,C00207,decarboxylase,ATSDR,1,1,1
+Aliphatic,BD161,K01580,E4.1.1.15,Aliphatic,4-Methylimidazole,C19262,decarboxylase,IARC2B,1,1,1
+Aliphatic,BD161,K01673,cynT,Aliphatic,4-Methylimidazole,C19262,carbonic anhydrase,IARC2B,1,1,1
+Aliphatic,BD161,K03782,katG,Aliphatic,Formaldehyde,C00067,catalase,ATSDR; IARC1; PSL,1,1,1
+Aliphatic,BD161,K04486,E3.1.3.15B,Aliphatic,Aziridine,C11687,phosphatase,IARC2B,1,1,1
+Aliphatic,BD161,K11751,ushA,Aliphatic,Thioacetamide,C19302,nucleotidase,IARC2B,1,1,1
+Aliphatic,BD161,K13531,adaB,Aliphatic,Methyl bromide,C18447,methyltransferase,EPA,1,1,1
+Aliphatic,BD161,K14338,cypD_E,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone; Chloral; Formaldehyde; Propylthiouracil; Trichloroethene,C00067; C06790; C07569; C14866; C16453,cytochrome P450,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2A; IARC2B; PSL,5,5,1
+Aliphatic,BD161,K16329,psuG,Aliphatic,Thiouracil,C19304,synthase,IARC2B,1,1,1
+Aliphatic,BD161,K22278,pgdA,Aliphatic,Streptozocin,C07313,deacetylase,IARC2B,1,1,1
+Aliphatic,BD2,K00383,GSR,Aliphatic,Digoxin,C06956,reductase,IARC2B,1,1,1
+Aliphatic,BD2,K00823,puuE,Aliphatic,Thiouracil,C19304,aminotransferase,IARC2B,1,1,1
+Aliphatic,BD2,K01046,lip,Aliphatic,Vinyl acetate,C19309,lipase,IARC2B,1,1,1
+Aliphatic,BD2,K01620,ltaE,Aliphatic,Acetaldehyde,C00084,aldolase,IARC1; IARC2B; PSL,1,1,1
+Aliphatic,BD2,K07145,isdG,Aliphatic,Formaldehyde,C00067,oxygenase,ATSDR; IARC1; PSL,1,1,1
+Aliphatic,BD2,K09007,folE2,Aliphatic,Streptozocin,C07313,cyclohydrolase,IARC2B,1,1,1
+Aliphatic,BD2,K12410,cobB,Aliphatic,Methylnitrosourea,C14595,deacetylase,IARC2A,1,1,1
+Aliphatic,BD2,K18369,adh2,Aliphatic,Acetone,C00207,dehydrogenase,ATSDR,1,1,1
+Aliphatic,BD147,K00005,gldA,Aliphatic,"1,3-Dichloro-2-propanol; 1,4-Dioxane; alpha-Chlorohydrin",C14399; C14440; C18676,dehydrogenase,ATSDR; IARC2B,3,3,1
+Aliphatic,BD147,K01464,DPYS,Aliphatic,Thiouracil,C19304,dihydropyrimidinase,IARC2B,1,1,1
+Aliphatic,BD147,K04072,adhE,Aliphatic,Acetaldehyde; Chloral hydrate; Ethanol,C00084; C00469; C06899,dehydrogenase,IARC1; IARC2A; IARC2B; PSL,3,3,1
+Aliphatic,BD147,K04091,ssuD,Aliphatic,"1,1,2,2-Tetrachloroethane; Formaldehyde",C00067; C19534,monooxygenase,ATSDR; EPA; IARC1; IARC2B; PSL,2,2,1
+Aliphatic,BD147,K05349,bglX,Aliphatic,Epichlorohydrin,C14449,beta-glucosidase,IARC2A,1,1,1
+Aliphatic,BD147,K05602,hisN,Aliphatic,Aziridine,C11687,phosphatase,IARC2B,1,1,1
+Aliphatic,BD147,K18370,adh3,Aliphatic,Acetone,C00207,dehydrogenase,ATSDR,1,1,1

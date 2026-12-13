@@ -1,0 +1,13 @@
+combination,combination_label,target_group,compound_classes,sample,total_ko_gene_features,unique_ko_gene_features,total_unique_kos,sample_compounds,unique_feature_compounds,total_target_features_all_samples
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,Aliphatic,BD127,56,16,56,43,27,90
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,Aliphatic,E7,60,21,60,34,19,90
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,Aliphatic,BD117,39,10,39,27,9,90
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,Polyaromatic,BD120,40,14,40,27,19,53
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,Polyaromatic,BD54,29,9,29,28,14,53
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,Polyaromatic,BD117,19,3,19,17,4,53
+negative_control,BD161 + BD2 + BD147,Aliphatic,Aliphatic,BD161,50,22,50,38,29,65
+negative_control,BD161 + BD2 + BD147,Aliphatic,Aliphatic,BD2,35,8,35,21,8,65
+negative_control,BD161 + BD2 + BD147,Aliphatic,Aliphatic,BD147,16,7,16,17,12,65
+negative_control,BD161 + BD2 + BD147,Polyaromatic,Polyaromatic,BD161,34,10,34,28,15,37
+negative_control,BD161 + BD2 + BD147,Polyaromatic,Polyaromatic,BD2,22,2,22,18,1,37
+negative_control,BD161 + BD2 + BD147,Polyaromatic,Polyaromatic,BD147,9,1,9,4,1,37

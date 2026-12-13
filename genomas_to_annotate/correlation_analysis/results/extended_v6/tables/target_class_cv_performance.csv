@@ -1,0 +1,13 @@
+treatment,feature_set,n_isolates,n_features,cv_rmse,cv_mae,cv_r2,mean_selected_alpha,validation
+PL1,global_richness,51,1,16.161163762865904,13.49133331710864,-0.02903816331313913,4047.9168646508842,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PL1,functional_counts,51,3,16.02129138859664,13.38304461137401,-0.011302912323761793,8393.683889457323,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PL1,KO_profiles,51,299,16.67931117166014,13.846801219497701,-0.09608047475762538,4329.652237294815,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PL2,global_richness,51,1,13.627917258525342,10.99752825832189,-0.026821185823795446,8015.253971718046,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PL2,functional_counts,51,3,13.59870976493044,11.077498198367373,-0.022424514745670532,10000.0,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PL2,KO_profiles,51,299,14.080836877465998,11.294605066444865,-0.09620752533546173,5358.514858062169,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PP1,global_richness,51,1,19.741263432360288,16.786026243688493,-0.17710090822001523,6016.586140976209,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PP1,functional_counts,51,3,18.66897985922439,16.078798265270557,-0.05270086882319469,10000.0,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PP1,KO_profiles,51,299,18.239873408487927,15.884226419082706,-0.004864368171723754,2024.035710063507,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PP2,global_richness,48,1,20.284272466416105,16.778007271247784,0.0943115806821968,13.342655089427229,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PP2,functional_counts,48,3,21.039894271203963,17.51781579398686,0.0255780694136164,61.45228526459739,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV
+PP2,KO_profiles,48,298,21.84435062271894,17.66079605661045,-0.05036011263185225,379.28765305003265,5-fold isolate-level CV; Ridge alpha selected by inner generalized CV

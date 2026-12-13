@@ -1,0 +1,41 @@
+{
+  "isolates": 51,
+  "isolates_by_genus": {
+    "Bacillus": 22,
+    "Stutzerimonas": 8,
+    "Brevibacillus": 4,
+    "Ochrobactrum": 3,
+    "Micococcus": 2,
+    "Acinetobacter": 2,
+    "Tistrella": 1,
+    "Achromobacter": 1,
+    "Cellulomonas": 1,
+    "Salinicola": 1,
+    "Staphylococcus": 1,
+    "Rossellomorea": 1,
+    "Dermacoccus": 1,
+    "Citrobacter": 1,
+    "Rothia": 1,
+    "Enterobacter": 1
+  },
+  "treatment_observations": {
+    "PL1": 51,
+    "PL2": 51,
+    "PP1": 51,
+    "PP2": 48
+  },
+  "long_rows": 201,
+  "cutoff_applied": false,
+  "databases": [
+    "BioRemPP",
+    "KEGG",
+    "HADEG"
+  ],
+  "figures": 10,
+  "tables": 12,
+  "enzyme_activities_tested": 115,
+  "uc83_compound_treatment_tests": 408,
+  "passed": true,
+  "shared_ko_source_effect_rows": 2444,
+  "database_concordance_rows": 12
+}

@@ -1,0 +1,13 @@
+source,feature_a,feature_b,n_isolates,spearman_rho,spearman_p_unadjusted
+julia,total_ko_count,Aliphatic_ko_count,35,0.3276741940556716,0.054659637721459486
+julia,total_ko_count,Aromatic_ko_count,35,0.2902388756377203,0.09077124434757154
+julia,total_ko_count,Polyaromatic_ko_count,35,0.690675427649425,4.38761832431371e-06
+julia,Aliphatic_ko_count,Aromatic_ko_count,35,0.46614084950873363,0.00476746859732171
+julia,Aliphatic_ko_count,Polyaromatic_ko_count,35,0.0012827879583467618,0.9941647615608983
+julia,Aromatic_ko_count,Polyaromatic_ko_count,35,0.1069923907097366,0.5407047297753035
+jose,total_ko_count,Aliphatic_ko_count,23,0.8519538815054741,2.4983153294709857e-07
+jose,total_ko_count,Aromatic_ko_count,23,0.6560485164247125,0.0006759008484707455
+jose,total_ko_count,Polyaromatic_ko_count,23,0.5102682645165834,0.012857393473019552
+jose,Aliphatic_ko_count,Aromatic_ko_count,23,0.8235734120640879,1.380401368962657e-06
+jose,Aliphatic_ko_count,Polyaromatic_ko_count,23,0.312388247120556,0.14671740241429365
+jose,Aromatic_ko_count,Polyaromatic_ko_count,23,0.3757729024541781,0.07721772506044818

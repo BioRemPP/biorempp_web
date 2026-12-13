@@ -1,0 +1,422 @@
+Sample,ko,cpd,compoundname,genesymbol,referenceAG,compoundclass,enzyme_activity
+E7,K00128,C00084,Acetaldehyde,ALDH,IARC1,Aliphatic,dehydrogenase
+E7,K00128,C00084,Acetaldehyde,ALDH,IARC2B,Aliphatic,dehydrogenase
+E7,K00128,C00084,Acetaldehyde,ALDH,PSL,Aliphatic,dehydrogenase
+E7,K01027,C07313,Streptozocin,OXCT,IARC2B,Aliphatic,transferase
+E7,K01028,C07313,Streptozocin,scoA,IARC2B,Aliphatic,transferase
+E7,K01089,C11687,Aziridine,hisB,IARC2B,Aliphatic,dehydratase
+E7,K01568,C00084,Acetaldehyde,PDC,IARC2B,Aliphatic,decarboxylase
+E7,K01568,C00084,Acetaldehyde,PDC,IARC1,Aliphatic,decarboxylase
+E7,K01568,C00084,Acetaldehyde,PDC,PSL,Aliphatic,decarboxylase
+E7,K00823,C19304,Thiouracil,puuE,IARC2B,Aliphatic,aminotransferase
+E7,K00567,C18447,Methyl bromide,ogt,EPA,Aliphatic,methyltransferase
+E7,K00799,C14449,Epichlorohydrin,GST,IARC2A,Aliphatic,S-transferase
+E7,K00799,C06790,Trichloroethene,GST,PSL,Aliphatic,S-transferase
+E7,K00799,C06790,Trichloroethene,GST,ATSDR,Aliphatic,S-transferase
+E7,K00799,C06790,Trichloroethene,GST,CONAMA,Aliphatic,S-transferase
+E7,K00799,C06790,Trichloroethene,GST,EPC,Aliphatic,S-transferase
+E7,K00799,C06790,Trichloroethene,GST,IARC1,Aliphatic,S-transferase
+E7,K00799,C06790,Trichloroethene,GST,EPA,Aliphatic,S-transferase
+E7,K01081,C19302,Thioacetamide,E3.1.3.5,IARC2B,Aliphatic,nucleotidase
+E7,K03863,C19233,"1,1-Dimethylhydrazine",vanB,IARC2B,Aliphatic,monooxygenase
+E7,K03863,C00067,Formaldehyde,vanB,ATSDR,Aliphatic,monooxygenase
+E7,K03863,C00067,Formaldehyde,vanB,PSL,Aliphatic,monooxygenase
+E7,K03863,C00067,Formaldehyde,vanB,IARC1,Aliphatic,monooxygenase
+E7,K00001,C11344,Methyl tert-butyl ether,E1.1.1.1,PSL,Aliphatic,dehydrogenase
+E7,K00001,C14440,"1,4-Dioxane",E1.1.1.1,ATSDR,Aliphatic,dehydrogenase
+E7,K00001,C14440,"1,4-Dioxane",E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+E7,K00001,C14687,2-Ethoxyethanol,E1.1.1.1,PSL,Aliphatic,dehydrogenase
+E7,K00001,C19263,Methyl isobutyl ketone,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+E7,K00001,C19302,Thioacetamide,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+E7,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+E7,K00001,C00084,Acetaldehyde,E1.1.1.1,PSL,Aliphatic,dehydrogenase
+E7,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC1,Aliphatic,dehydrogenase
+E7,K00001,C00469,Ethanol,E1.1.1.1,IARC1,Aliphatic,dehydrogenase
+E7,K00001,C06899,Chloral hydrate,E1.1.1.1,IARC2A,Aliphatic,dehydrogenase
+E7,K00121,C00084,Acetaldehyde,frmA,IARC2B,Aliphatic,dehydrogenase
+E7,K00121,C00084,Acetaldehyde,frmA,IARC1,Aliphatic,dehydrogenase
+E7,K00121,C00084,Acetaldehyde,frmA,PSL,Aliphatic,dehydrogenase
+E7,K00121,C00469,Ethanol,frmA,IARC1,Aliphatic,dehydrogenase
+E7,K00121,C06899,Chloral hydrate,frmA,IARC2A,Aliphatic,dehydrogenase
+E7,K00134,C18676,alpha-Chlorohydrin,GAPDH,IARC2B,Aliphatic,dehydrogenase
+E7,K00138,C00084,Acetaldehyde,aldB,IARC1,Aliphatic,dehydrogenase
+E7,K00138,C00084,Acetaldehyde,aldB,IARC2B,Aliphatic,dehydrogenase
+E7,K00138,C00084,Acetaldehyde,aldB,PSL,Aliphatic,dehydrogenase
+E7,K00276,C00067,Formaldehyde,AOC3,ATSDR,Aliphatic,oxidase
+E7,K00276,C00067,Formaldehyde,AOC3,PSL,Aliphatic,oxidase
+E7,K00276,C00067,Formaldehyde,AOC3,IARC1,Aliphatic,oxidase
+E7,K00299,C00067,Formaldehyde,ssuE,ATSDR,Aliphatic,reductase
+E7,K00299,C00067,Formaldehyde,ssuE,PSL,Aliphatic,reductase
+E7,K00299,C00067,Formaldehyde,ssuE,IARC1,Aliphatic,reductase
+E7,K00384,C19302,Thioacetamide,trxB,IARC2B,Aliphatic,reductase
+E7,K00433,C19304,Thiouracil,cpo,IARC2B,Aliphatic,chloroperoxidase
+E7,K00448,C01163,"3-Carboxy-cis,cis-muconate",pcaG,WFD,Aliphatic,dioxygenase
+E7,K00448,C01163,"3-Carboxy-cis,cis-muconate",pcaG,PSL,Aliphatic,dioxygenase
+E7,K00448,C01163,"3-Carboxy-cis,cis-muconate",pcaG,ATSDR,Aliphatic,dioxygenase
+E7,K00448,C01163,"3-Carboxy-cis,cis-muconate",pcaG,EPC,Aliphatic,dioxygenase
+E7,K00449,C01163,"3-Carboxy-cis,cis-muconate",pcaH,ATSDR,Aliphatic,dioxygenase
+E7,K00449,C01163,"3-Carboxy-cis,cis-muconate",pcaH,PSL,Aliphatic,dioxygenase
+E7,K00449,C01163,"3-Carboxy-cis,cis-muconate",pcaH,WFD,Aliphatic,dioxygenase
+E7,K00449,C01163,"3-Carboxy-cis,cis-muconate",pcaH,EPC,Aliphatic,dioxygenase
+E7,K00457,C14449,Epichlorohydrin,HPD,IARC2A,Aliphatic,dioxygenase
+E7,K00459,C02116,2-Nitropropane,ncd2,IARC2B,Aliphatic,monooxygenase
+E7,K00459,C00084,Acetaldehyde,ncd2,IARC1,Aliphatic,monooxygenase
+E7,K00459,C00084,Acetaldehyde,ncd2,IARC2B,Aliphatic,monooxygenase
+E7,K00459,C00084,Acetaldehyde,ncd2,PSL,Aliphatic,monooxygenase
+E7,K00496,C11344,Methyl tert-butyl ether,alkB1_2,PSL,Aliphatic,monooxygenase
+E7,K00560,C19239,Ethyl methanesulfonate,thyA,IARC2B,Aliphatic,synthase
+E7,K00600,C19246,Glycidaldehyde,glyA,IARC2B,Aliphatic,hydroxymethyltransferase
+E7,K00606,C00067,Formaldehyde,panB,ATSDR,Aliphatic,hydroxymethyltransferase
+E7,K00606,C00067,Formaldehyde,panB,PSL,Aliphatic,hydroxymethyltransferase
+E7,K00606,C00067,Formaldehyde,panB,IARC1,Aliphatic,hydroxymethyltransferase
+E7,K00761,C19304,Thiouracil,upp,IARC2B,Aliphatic,phosphoribosyltransferase
+E7,K00864,C18676,alpha-Chlorohydrin,glpK,IARC2B,Aliphatic,kinase
+E7,K01029,C07313,Streptozocin,scoB,IARC2B,Aliphatic,transferase
+E7,K01046,C19309,Vinyl acetate,lip,IARC2B,Aliphatic,lipase
+E7,K01114,C14449,Epichlorohydrin,plc,IARC2A,Aliphatic,phospholipase
+E7,K01426,C19238,Ethyl acrylate,E3.5.1.4,IARC2B,Aliphatic,amidase
+E7,K01426,C19302,Thioacetamide,E3.5.1.4,IARC2B,Aliphatic,amidase
+E7,K01426,C01659,Acrylamide,E3.5.1.4,IARC2A,Aliphatic,amidase
+E7,K01426,C06244,Acetamide,E3.5.1.4,IARC2B,Aliphatic,amidase
+E7,K01434,C13827,Chloroform,pac,CONAMA,Aliphatic,amidase
+E7,K01434,C13827,Chloroform,pac,EPC,Aliphatic,amidase
+E7,K01434,C13827,Chloroform,pac,ATSDR,Aliphatic,amidase
+E7,K01434,C13827,Chloroform,pac,PSL,Aliphatic,amidase
+E7,K01434,C13827,Chloroform,pac,EPA,Aliphatic,amidase
+E7,K01434,C13827,Chloroform,pac,WFD,Aliphatic,amidase
+E7,K01434,C13827,Chloroform,pac,IARC2B,Aliphatic,amidase
+E7,K01434,C19309,Vinyl acetate,pac,IARC2B,Aliphatic,amidase
+E7,K01495,C07313,Streptozocin,GCH1,IARC2B,Aliphatic,cyclohydrolase
+E7,K01673,C19262,4-Methylimidazole,cynT,IARC2B,Aliphatic,carbonic anhydrase
+E7,K01737,C00084,Acetaldehyde,queD,IARC2B,Aliphatic,synthase
+E7,K01737,C00084,Acetaldehyde,queD,PSL,Aliphatic,synthase
+E7,K01737,C00084,Acetaldehyde,queD,IARC1,Aliphatic,synthase
+E7,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,ATSDR,Aliphatic,cycloisomerase
+E7,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,PSL,Aliphatic,cycloisomerase
+E7,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,WFD,Aliphatic,cycloisomerase
+E7,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,EPC,Aliphatic,cycloisomerase
+E7,K01919,C19302,Thioacetamide,gshA,IARC2B,Aliphatic,ligase
+E7,K01920,C19302,Thioacetamide,gshB,IARC2B,Aliphatic,synthase
+E7,K03153,C14449,Epichlorohydrin,thiO,IARC2A,Aliphatic,oxidase
+E7,K03735,C00084,Acetaldehyde,eutB,IARC1,Aliphatic,ammonia-lyase
+E7,K03735,C00084,Acetaldehyde,eutB,PSL,Aliphatic,ammonia-lyase
+E7,K03735,C00084,Acetaldehyde,eutB,IARC2B,Aliphatic,ammonia-lyase
+E7,K03736,C00084,Acetaldehyde,eutC,IARC2B,Aliphatic,ammonia-lyase
+E7,K03736,C00084,Acetaldehyde,eutC,IARC1,Aliphatic,ammonia-lyase
+E7,K03736,C00084,Acetaldehyde,eutC,PSL,Aliphatic,ammonia-lyase
+E7,K03781,C00067,Formaldehyde,katE,PSL,Aliphatic,catalase
+E7,K03781,C00067,Formaldehyde,katE,IARC1,Aliphatic,catalase
+E7,K03781,C00067,Formaldehyde,katE,ATSDR,Aliphatic,catalase
+E7,K03782,C00067,Formaldehyde,katG,PSL,Aliphatic,catalase
+E7,K03782,C00067,Formaldehyde,katG,IARC1,Aliphatic,catalase
+E7,K03782,C00067,Formaldehyde,katG,ATSDR,Aliphatic,catalase
+E7,K03787,C19302,Thioacetamide,surE,IARC2B,Aliphatic,nucleotidase
+E7,K03862,C19233,"1,1-Dimethylhydrazine",vanA,IARC2B,Aliphatic,monooxygenase
+E7,K03862,C00067,Formaldehyde,vanA,ATSDR,Aliphatic,monooxygenase
+E7,K03862,C00067,Formaldehyde,vanA,PSL,Aliphatic,monooxygenase
+E7,K03862,C00067,Formaldehyde,vanA,IARC1,Aliphatic,monooxygenase
+E7,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,IARC2B,Aliphatic,monooxygenase
+E7,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,PSL,Aliphatic,monooxygenase
+E7,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,EPA,Aliphatic,monooxygenase
+E7,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,ATSDR,Aliphatic,monooxygenase
+E7,K04091,C00067,Formaldehyde,ssuD,ATSDR,Aliphatic,monooxygenase
+E7,K04091,C00067,Formaldehyde,ssuD,PSL,Aliphatic,monooxygenase
+E7,K04091,C00067,Formaldehyde,ssuD,IARC1,Aliphatic,monooxygenase
+E7,K05306,C00084,Acetaldehyde,phnX,IARC2B,Aliphatic,hydrolase
+E7,K05306,C00084,Acetaldehyde,phnX,IARC1,Aliphatic,hydrolase
+E7,K05306,C00084,Acetaldehyde,phnX,PSL,Aliphatic,hydrolase
+E7,K12410,C14595,Methylnitrosourea,cobB,IARC2A,Aliphatic,deacetylase
+E7,K12957,C00084,Acetaldehyde,ahr,IARC1,Aliphatic,dehydrogenase
+E7,K12957,C00084,Acetaldehyde,ahr,PSL,Aliphatic,dehydrogenase
+E7,K12957,C00084,Acetaldehyde,ahr,IARC2B,Aliphatic,dehydrogenase
+E7,K12957,C00469,Ethanol,ahr,IARC1,Aliphatic,dehydrogenase
+E7,K13954,C00084,Acetaldehyde,yiaY,IARC1,Aliphatic,dehydrogenase
+E7,K13954,C00084,Acetaldehyde,yiaY,PSL,Aliphatic,dehydrogenase
+E7,K13954,C00084,Acetaldehyde,yiaY,IARC2B,Aliphatic,dehydrogenase
+E7,K13954,C00469,Ethanol,yiaY,IARC1,Aliphatic,dehydrogenase
+E7,K13954,C06899,Chloral hydrate,yiaY,IARC2A,Aliphatic,dehydrogenase
+E7,K13979,C00084,Acetaldehyde,yahK,IARC1,Aliphatic,dehydrogenase
+E7,K13979,C00084,Acetaldehyde,yahK,PSL,Aliphatic,dehydrogenase
+E7,K13979,C00084,Acetaldehyde,yahK,IARC2B,Aliphatic,dehydrogenase
+E7,K13979,C00469,Ethanol,yahK,IARC1,Aliphatic,dehydrogenase
+E7,K17228,C19534,"1,1,2,2-Tetrachloroethane",sfnG,PSL,Aliphatic,monooxygenase
+E7,K17228,C19534,"1,1,2,2-Tetrachloroethane",sfnG,IARC2B,Aliphatic,monooxygenase
+E7,K17228,C19534,"1,1,2,2-Tetrachloroethane",sfnG,ATSDR,Aliphatic,monooxygenase
+E7,K17228,C19534,"1,1,2,2-Tetrachloroethane",sfnG,EPA,Aliphatic,monooxygenase
+E7,K17228,C00067,Formaldehyde,sfnG,ATSDR,Aliphatic,monooxygenase
+E7,K17228,C00067,Formaldehyde,sfnG,PSL,Aliphatic,monooxygenase
+E7,K17228,C00067,Formaldehyde,sfnG,IARC1,Aliphatic,monooxygenase
+E7,K21105,C01380,Ethylene glycol,E3.1.1.102,PSL,Aliphatic,hydrolase
+E7,K16161,C14449,Epichlorohydrin,mmoC,IARC2A,Aliphatic,monooxygenase
+E7,K16161,C19237,"1,2-Epoxybutane",mmoC,IARC2B,Aliphatic,monooxygenase
+E7,K16161,C19302,Thioacetamide,mmoC,IARC2B,Aliphatic,monooxygenase
+E7,K16161,C19446,Methyl chloride,mmoC,ATSDR,Aliphatic,monooxygenase
+E7,K16161,C19446,Methyl chloride,mmoC,EPA,Aliphatic,monooxygenase
+E7,K16161,C01438,Methane,mmoC,ATSDR,Aliphatic,monooxygenase
+E7,K16161,C06790,Trichloroethene,mmoC,EPC,Aliphatic,monooxygenase
+E7,K16161,C06790,Trichloroethene,mmoC,ATSDR,Aliphatic,monooxygenase
+E7,K16161,C06790,Trichloroethene,mmoC,PSL,Aliphatic,monooxygenase
+E7,K16161,C06790,Trichloroethene,mmoC,CONAMA,Aliphatic,monooxygenase
+E7,K16161,C06790,Trichloroethene,mmoC,IARC1,Aliphatic,monooxygenase
+E7,K16161,C06790,Trichloroethene,mmoC,EPA,Aliphatic,monooxygenase
+E7,K16161,C18246,"1,1,1-Trichloroethane",mmoC,ATSDR,Aliphatic,monooxygenase
+E7,K16161,C18246,"1,1,1-Trichloroethane",mmoC,CONAMA,Aliphatic,monooxygenase
+E7,K16161,C18246,"1,1,1-Trichloroethane",mmoC,EPA,Aliphatic,monooxygenase
+E7,K16161,C18246,"1,1,1-Trichloroethane",mmoC,PSL,Aliphatic,monooxygenase
+E7,K22278,C07313,Streptozocin,pgdA,IARC2B,Aliphatic,deacetylase
+E7,K07250,C19304,Thiouracil,gabT,IARC2B,Aliphatic,aminotransferase
+E7,K10778,C18447,Methyl bromide,ada,EPA,Aliphatic,regulator
+E7,K11751,C19302,Thioacetamide,ushA,IARC2B,Aliphatic,nucleotidase
+E7,K15852,C19534,"1,1,2,2-Tetrachloroethane",luxR,EPA,Aliphatic,regulator
+E7,K15852,C19534,"1,1,2,2-Tetrachloroethane",luxR,IARC2B,Aliphatic,regulator
+E7,K15852,C19534,"1,1,2,2-Tetrachloroethane",luxR,PSL,Aliphatic,regulator
+E7,K15852,C19534,"1,1,2,2-Tetrachloroethane",luxR,ATSDR,Aliphatic,regulator
+BD127,K00005,C14399,"1,3-Dichloro-2-propanol",gldA,IARC2B,Aliphatic,dehydrogenase
+BD127,K00005,C14440,"1,4-Dioxane",gldA,ATSDR,Aliphatic,dehydrogenase
+BD127,K00005,C14440,"1,4-Dioxane",gldA,IARC2B,Aliphatic,dehydrogenase
+BD127,K00005,C18676,alpha-Chlorohydrin,gldA,IARC2B,Aliphatic,dehydrogenase
+BD127,K00121,C00084,Acetaldehyde,frmA,IARC2B,Aliphatic,dehydrogenase
+BD127,K00121,C00084,Acetaldehyde,frmA,IARC1,Aliphatic,dehydrogenase
+BD127,K00121,C00084,Acetaldehyde,frmA,PSL,Aliphatic,dehydrogenase
+BD127,K00121,C00469,Ethanol,frmA,IARC1,Aliphatic,dehydrogenase
+BD127,K00121,C06899,Chloral hydrate,frmA,IARC2A,Aliphatic,dehydrogenase
+BD127,K00128,C00084,Acetaldehyde,ALDH,IARC1,Aliphatic,dehydrogenase
+BD127,K00128,C00084,Acetaldehyde,ALDH,IARC2B,Aliphatic,dehydrogenase
+BD127,K00128,C00084,Acetaldehyde,ALDH,PSL,Aliphatic,dehydrogenase
+BD127,K00134,C18676,alpha-Chlorohydrin,GAPDH,IARC2B,Aliphatic,dehydrogenase
+BD127,K00138,C00084,Acetaldehyde,aldB,IARC1,Aliphatic,dehydrogenase
+BD127,K00138,C00084,Acetaldehyde,aldB,IARC2B,Aliphatic,dehydrogenase
+BD127,K00138,C00084,Acetaldehyde,aldB,PSL,Aliphatic,dehydrogenase
+BD127,K00299,C00067,Formaldehyde,ssuE,ATSDR,Aliphatic,reductase
+BD127,K00299,C00067,Formaldehyde,ssuE,PSL,Aliphatic,reductase
+BD127,K00299,C00067,Formaldehyde,ssuE,IARC1,Aliphatic,reductase
+BD127,K00303,C00067,Formaldehyde,soxB,ATSDR,Aliphatic,oxidase
+BD127,K00303,C00067,Formaldehyde,soxB,PSL,Aliphatic,oxidase
+BD127,K00303,C00067,Formaldehyde,soxB,IARC1,Aliphatic,oxidase
+BD127,K00383,C06956,Digoxin,GSR,IARC2B,Aliphatic,reductase
+BD127,K00384,C19302,Thioacetamide,trxB,IARC2B,Aliphatic,reductase
+BD127,K00457,C14449,Epichlorohydrin,HPD,IARC2A,Aliphatic,dioxygenase
+BD127,K00459,C02116,2-Nitropropane,ncd2,IARC2B,Aliphatic,monooxygenase
+BD127,K00459,C00084,Acetaldehyde,ncd2,IARC1,Aliphatic,monooxygenase
+BD127,K00459,C00084,Acetaldehyde,ncd2,IARC2B,Aliphatic,monooxygenase
+BD127,K00459,C00084,Acetaldehyde,ncd2,PSL,Aliphatic,monooxygenase
+BD127,K00560,C19239,Ethyl methanesulfonate,thyA,IARC2B,Aliphatic,synthase
+BD127,K00567,C18447,Methyl bromide,ogt,EPA,Aliphatic,methyltransferase
+BD127,K10778,C18447,Methyl bromide,ada,EPA,Aliphatic,regulator
+BD127,K00569,C19304,Thiouracil,TPMT,IARC2B,Aliphatic,methyltransferase
+BD127,K00574,C19185,Vinyl fluoride,cfa,IARC2A,Aliphatic,synthase
+BD127,K00574,C19185,Vinyl fluoride,cfa,PSL,Aliphatic,synthase
+BD127,K00600,C19246,Glycidaldehyde,glyA,IARC2B,Aliphatic,hydroxymethyltransferase
+BD127,K00606,C00067,Formaldehyde,panB,ATSDR,Aliphatic,hydroxymethyltransferase
+BD127,K00606,C00067,Formaldehyde,panB,PSL,Aliphatic,hydroxymethyltransferase
+BD127,K00606,C00067,Formaldehyde,panB,IARC1,Aliphatic,hydroxymethyltransferase
+BD127,K00761,C19304,Thiouracil,upp,IARC2B,Aliphatic,phosphoribosyltransferase
+BD127,K00799,C14449,Epichlorohydrin,GST,IARC2A,Aliphatic,S-transferase
+BD127,K00799,C06790,Trichloroethene,GST,PSL,Aliphatic,S-transferase
+BD127,K00799,C06790,Trichloroethene,GST,ATSDR,Aliphatic,S-transferase
+BD127,K00799,C06790,Trichloroethene,GST,CONAMA,Aliphatic,S-transferase
+BD127,K00799,C06790,Trichloroethene,GST,EPC,Aliphatic,S-transferase
+BD127,K00799,C06790,Trichloroethene,GST,IARC1,Aliphatic,S-transferase
+BD127,K00799,C06790,Trichloroethene,GST,EPA,Aliphatic,S-transferase
+BD127,K00823,C19304,Thiouracil,puuE,IARC2B,Aliphatic,aminotransferase
+BD127,K07250,C19304,Thiouracil,gabT,IARC2B,Aliphatic,aminotransferase
+BD127,K00824,C19263,Methyl isobutyl ketone,dat,IARC2B,Aliphatic,transaminase
+BD127,K00864,C18676,alpha-Chlorohydrin,glpK,IARC2B,Aliphatic,kinase
+BD127,K01028,C07313,Streptozocin,scoA,IARC2B,Aliphatic,transferase
+BD127,K01029,C07313,Streptozocin,scoB,IARC2B,Aliphatic,transferase
+BD127,K01053,C18738,BHC,gnl,IARC1,Aliphatic,gluconolactonase
+BD127,K01053,C18738,BHC,gnl,IARC2B,Aliphatic,gluconolactonase
+BD127,K01053,C18738,BHC,gnl,EPA,Aliphatic,gluconolactonase
+BD127,K01053,C18738,BHC,gnl,ATSDR,Aliphatic,gluconolactonase
+BD127,K01053,C19201,beta-Butyrolactone,gnl,IARC2B,Aliphatic,gluconolactonase
+BD127,K01081,C19302,Thioacetamide,E3.1.3.5,IARC2B,Aliphatic,nucleotidase
+BD127,K01114,C14449,Epichlorohydrin,plc,IARC2A,Aliphatic,phospholipase
+BD127,K01426,C19238,Ethyl acrylate,E3.5.1.4,IARC2B,Aliphatic,amidase
+BD127,K01426,C19302,Thioacetamide,E3.5.1.4,IARC2B,Aliphatic,amidase
+BD127,K01426,C01659,Acrylamide,E3.5.1.4,IARC2A,Aliphatic,amidase
+BD127,K01426,C06244,Acetamide,E3.5.1.4,IARC2B,Aliphatic,amidase
+BD127,K01434,C13827,Chloroform,pac,CONAMA,Aliphatic,amidase
+BD127,K01434,C13827,Chloroform,pac,EPC,Aliphatic,amidase
+BD127,K01434,C13827,Chloroform,pac,ATSDR,Aliphatic,amidase
+BD127,K01434,C13827,Chloroform,pac,PSL,Aliphatic,amidase
+BD127,K01434,C13827,Chloroform,pac,EPA,Aliphatic,amidase
+BD127,K01434,C13827,Chloroform,pac,WFD,Aliphatic,amidase
+BD127,K01434,C13827,Chloroform,pac,IARC2B,Aliphatic,amidase
+BD127,K01434,C19309,Vinyl acetate,pac,IARC2B,Aliphatic,amidase
+BD127,K01485,C19304,Thiouracil,codA,IARC2B,Aliphatic,deaminase
+BD127,K01495,C07313,Streptozocin,GCH1,IARC2B,Aliphatic,cyclohydrolase
+BD127,K09007,C07313,Streptozocin,folE2,IARC2B,Aliphatic,cyclohydrolase
+BD127,K01502,C13827,Chloroform,E3.5.5.7,ATSDR,Aliphatic,nitrilase
+BD127,K01502,C13827,Chloroform,E3.5.5.7,IARC2B,Aliphatic,nitrilase
+BD127,K01502,C13827,Chloroform,E3.5.5.7,PSL,Aliphatic,nitrilase
+BD127,K01502,C13827,Chloroform,E3.5.5.7,EPC,Aliphatic,nitrilase
+BD127,K01502,C13827,Chloroform,E3.5.5.7,WFD,Aliphatic,nitrilase
+BD127,K01502,C13827,Chloroform,E3.5.5.7,CONAMA,Aliphatic,nitrilase
+BD127,K01502,C13827,Chloroform,E3.5.5.7,EPA,Aliphatic,nitrilase
+BD127,K01502,C01998,Acrylonitrile,E3.5.5.7,ATSDR,Aliphatic,nitrilase
+BD127,K01502,C01998,Acrylonitrile,E3.5.5.7,PSL,Aliphatic,nitrilase
+BD127,K01502,C01998,Acrylonitrile,E3.5.5.7,IARC2B,Aliphatic,nitrilase
+BD127,K01502,C01998,Acrylonitrile,E3.5.5.7,EPA,Aliphatic,nitrilase
+BD127,K01563,C13827,Chloroform,dhaA,IARC2B,Aliphatic,dehalogenase
+BD127,K01563,C13827,Chloroform,dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C13827,Chloroform,dhaA,CONAMA,Aliphatic,dehalogenase
+BD127,K01563,C13827,Chloroform,dhaA,EPC,Aliphatic,dehalogenase
+BD127,K01563,C13827,Chloroform,dhaA,WFD,Aliphatic,dehalogenase
+BD127,K01563,C13827,Chloroform,dhaA,EPA,Aliphatic,dehalogenase
+BD127,K01563,C13827,Chloroform,dhaA,PSL,Aliphatic,dehalogenase
+BD127,K01563,C14400,"1,2,3-Trichloropropane",dhaA,IARC2A,Aliphatic,dehalogenase
+BD127,K01563,C14449,Epichlorohydrin,dhaA,IARC2A,Aliphatic,dehalogenase
+BD127,K01563,C14688,Bis(2-chloroethyl)ether,dhaA,PSL,Aliphatic,dehalogenase
+BD127,K01563,C14688,Bis(2-chloroethyl)ether,dhaA,EPA,Aliphatic,dehalogenase
+BD127,K01563,C14688,Bis(2-chloroethyl)ether,dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C15214,alpha-Hexachlorocyclohexane,dhaA,WFD,Aliphatic,dehalogenase
+BD127,K01563,C15214,alpha-Hexachlorocyclohexane,dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C18676,alpha-Chlorohydrin,dhaA,IARC2B,Aliphatic,dehalogenase
+BD127,K01563,C19363,3-Chloro-2-methylpropene,dhaA,IARC2B,Aliphatic,dehalogenase
+BD127,K01563,C19446,Methyl chloride,dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C19446,Methyl chloride,dhaA,EPA,Aliphatic,dehalogenase
+BD127,K01563,C19536,"1,1,2-Trichloroethane",dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C19536,"1,1,2-Trichloroethane",dhaA,EPA,Aliphatic,dehalogenase
+BD127,K01563,C00067,Formaldehyde,dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C00067,Formaldehyde,dhaA,PSL,Aliphatic,dehalogenase
+BD127,K01563,C00067,Formaldehyde,dhaA,IARC1,Aliphatic,dehalogenase
+BD127,K01563,C06609,"trans-1,3-Dichloropropene",dhaA,IARC2B,Aliphatic,dehalogenase
+BD127,K01563,C06609,"trans-1,3-Dichloropropene",dhaA,EPA,Aliphatic,dehalogenase
+BD127,K01563,C06609,"trans-1,3-Dichloropropene",dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C06610,"cis-1,3-Dichloropropene",dhaA,IARC2B,Aliphatic,dehalogenase
+BD127,K01563,C06610,"cis-1,3-Dichloropropene",dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C06752,"1,2-Dichloroethane",dhaA,WFD,Aliphatic,dehalogenase
+BD127,K01563,C06752,"1,2-Dichloroethane",dhaA,CONAMA,Aliphatic,dehalogenase
+BD127,K01563,C06752,"1,2-Dichloroethane",dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C06752,"1,2-Dichloroethane",dhaA,EPA,Aliphatic,dehalogenase
+BD127,K01563,C06752,"1,2-Dichloroethane",dhaA,PSL,Aliphatic,dehalogenase
+BD127,K01563,C06752,"1,2-Dichloroethane",dhaA,IARC2B,Aliphatic,dehalogenase
+BD127,K01563,C06752,"1,2-Dichloroethane",dhaA,EPC,Aliphatic,dehalogenase
+BD127,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,CONAMA,Aliphatic,dehalogenase
+BD127,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,ATSDR,Aliphatic,dehalogenase
+BD127,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,EPA,Aliphatic,dehalogenase
+BD127,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,WFD,Aliphatic,dehalogenase
+BD127,K01620,C00084,Acetaldehyde,ltaE,IARC1,Aliphatic,aldolase
+BD127,K01620,C00084,Acetaldehyde,ltaE,IARC2B,Aliphatic,aldolase
+BD127,K01620,C00084,Acetaldehyde,ltaE,PSL,Aliphatic,aldolase
+BD127,K01673,C19262,4-Methylimidazole,cynT,IARC2B,Aliphatic,carbonic anhydrase
+BD127,K01737,C00084,Acetaldehyde,queD,IARC2B,Aliphatic,synthase
+BD127,K01737,C00084,Acetaldehyde,queD,PSL,Aliphatic,synthase
+BD127,K01737,C00084,Acetaldehyde,queD,IARC1,Aliphatic,synthase
+BD127,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,ATSDR,Aliphatic,cycloisomerase
+BD127,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,PSL,Aliphatic,cycloisomerase
+BD127,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,WFD,Aliphatic,cycloisomerase
+BD127,K01857,C01163,"3-Carboxy-cis,cis-muconate",pcaB,EPC,Aliphatic,cycloisomerase
+BD127,K01919,C19302,Thioacetamide,gshA,IARC2B,Aliphatic,ligase
+BD127,K01920,C19302,Thioacetamide,gshB,IARC2B,Aliphatic,synthase
+BD127,K03781,C00067,Formaldehyde,katE,PSL,Aliphatic,catalase
+BD127,K03781,C00067,Formaldehyde,katE,IARC1,Aliphatic,catalase
+BD127,K03781,C00067,Formaldehyde,katE,ATSDR,Aliphatic,catalase
+BD127,K03787,C19302,Thioacetamide,surE,IARC2B,Aliphatic,nucleotidase
+BD127,K03928,C14687,2-Ethoxyethanol,yvaK,PSL,Aliphatic,carboxylesterase
+BD127,K03928,C19309,Vinyl acetate,yvaK,IARC2B,Aliphatic,carboxylesterase
+BD127,K05306,C00084,Acetaldehyde,phnX,IARC2B,Aliphatic,hydrolase
+BD127,K05306,C00084,Acetaldehyde,phnX,IARC1,Aliphatic,hydrolase
+BD127,K05306,C00084,Acetaldehyde,phnX,PSL,Aliphatic,hydrolase
+BD127,K06163,C01438,Methane,phnJ,ATSDR,Aliphatic,lyase
+BD127,K08728,C19304,Thiouracil,E2.4.2.6,IARC2B,Aliphatic,nucleoside
+BD127,K12410,C14595,Methylnitrosourea,cobB,IARC2A,Aliphatic,deacetylase
+BD127,K12957,C00084,Acetaldehyde,ahr,IARC1,Aliphatic,dehydrogenase
+BD127,K12957,C00084,Acetaldehyde,ahr,PSL,Aliphatic,dehydrogenase
+BD127,K12957,C00084,Acetaldehyde,ahr,IARC2B,Aliphatic,dehydrogenase
+BD127,K12957,C00469,Ethanol,ahr,IARC1,Aliphatic,dehydrogenase
+BD127,K13953,C00084,Acetaldehyde,adhP,IARC2B,Aliphatic,dehydrogenase
+BD127,K13953,C00084,Acetaldehyde,adhP,IARC1,Aliphatic,dehydrogenase
+BD127,K13953,C00084,Acetaldehyde,adhP,PSL,Aliphatic,dehydrogenase
+BD127,K13953,C00469,Ethanol,adhP,IARC1,Aliphatic,dehydrogenase
+BD127,K13953,C06899,Chloral hydrate,adhP,IARC2A,Aliphatic,dehydrogenase
+BD127,K15228,C00067,Formaldehyde,mauA,ATSDR,Aliphatic,dehydrogenase
+BD127,K15228,C00067,Formaldehyde,mauA,PSL,Aliphatic,dehydrogenase
+BD127,K15228,C00067,Formaldehyde,mauA,IARC1,Aliphatic,dehydrogenase
+BD127,K15229,C00067,Formaldehyde,mauB,ATSDR,Aliphatic,dehydrogenase
+BD127,K15229,C00067,Formaldehyde,mauB,PSL,Aliphatic,dehydrogenase
+BD127,K15229,C00067,Formaldehyde,mauB,IARC1,Aliphatic,dehydrogenase
+BD127,K18199,C11520,Cyclohexyl isocyanide,inhA,WFD,Aliphatic,hydratase
+BD127,K19967,C00084,Acetaldehyde,dta,IARC1,Aliphatic,aldolase
+BD127,K19967,C00084,Acetaldehyde,dta,IARC2B,Aliphatic,aldolase
+BD127,K19967,C00084,Acetaldehyde,dta,PSL,Aliphatic,aldolase
+BD127,K22278,C07313,Streptozocin,pgdA,IARC2B,Aliphatic,deacetylase
+BD117,K00001,C11344,Methyl tert-butyl ether,E1.1.1.1,PSL,Aliphatic,dehydrogenase
+BD117,K00001,C14440,"1,4-Dioxane",E1.1.1.1,ATSDR,Aliphatic,dehydrogenase
+BD117,K00001,C14440,"1,4-Dioxane",E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+BD117,K00001,C14687,2-Ethoxyethanol,E1.1.1.1,PSL,Aliphatic,dehydrogenase
+BD117,K00001,C19263,Methyl isobutyl ketone,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+BD117,K00001,C19302,Thioacetamide,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+BD117,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase
+BD117,K00001,C00084,Acetaldehyde,E1.1.1.1,PSL,Aliphatic,dehydrogenase
+BD117,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC1,Aliphatic,dehydrogenase
+BD117,K00001,C00469,Ethanol,E1.1.1.1,IARC1,Aliphatic,dehydrogenase
+BD117,K00001,C06899,Chloral hydrate,E1.1.1.1,IARC2A,Aliphatic,dehydrogenase
+BD117,K00128,C00084,Acetaldehyde,ALDH,IARC1,Aliphatic,dehydrogenase
+BD117,K00128,C00084,Acetaldehyde,ALDH,IARC2B,Aliphatic,dehydrogenase
+BD117,K00128,C00084,Acetaldehyde,ALDH,PSL,Aliphatic,dehydrogenase
+BD117,K00134,C18676,alpha-Chlorohydrin,GAPDH,IARC2B,Aliphatic,dehydrogenase
+BD117,K00138,C00084,Acetaldehyde,aldB,IARC1,Aliphatic,dehydrogenase
+BD117,K00138,C00084,Acetaldehyde,aldB,IARC2B,Aliphatic,dehydrogenase
+BD117,K00138,C00084,Acetaldehyde,aldB,PSL,Aliphatic,dehydrogenase
+BD117,K18370,C00207,Acetone,adh3,ATSDR,Aliphatic,dehydrogenase
+BD117,K00148,C00067,Formaldehyde,fdhA,ATSDR,Aliphatic,dehydrogenase
+BD117,K00148,C00067,Formaldehyde,fdhA,PSL,Aliphatic,dehydrogenase
+BD117,K00148,C00067,Formaldehyde,fdhA,IARC1,Aliphatic,dehydrogenase
+BD117,K00221,C01438,Methane,E4.99.1.2,ATSDR,Aliphatic,lyase
+BD117,K00274,C19263,Methyl isobutyl ketone,MAO,IARC2B,Aliphatic,oxidase
+BD117,K00299,C00067,Formaldehyde,ssuE,ATSDR,Aliphatic,reductase
+BD117,K00299,C00067,Formaldehyde,ssuE,PSL,Aliphatic,reductase
+BD117,K00299,C00067,Formaldehyde,ssuE,IARC1,Aliphatic,reductase
+BD117,K00301,C00067,Formaldehyde,E1.5.3.1,PSL,Aliphatic,oxidase
+BD117,K00301,C00067,Formaldehyde,E1.5.3.1,IARC1,Aliphatic,oxidase
+BD117,K00301,C00067,Formaldehyde,E1.5.3.1,ATSDR,Aliphatic,oxidase
+BD117,K00384,C19302,Thioacetamide,trxB,IARC2B,Aliphatic,reductase
+BD117,K00459,C02116,2-Nitropropane,ncd2,IARC2B,Aliphatic,monooxygenase
+BD117,K00459,C00084,Acetaldehyde,ncd2,IARC1,Aliphatic,monooxygenase
+BD117,K00459,C00084,Acetaldehyde,ncd2,IARC2B,Aliphatic,monooxygenase
+BD117,K00459,C00084,Acetaldehyde,ncd2,PSL,Aliphatic,monooxygenase
+BD117,K22363,C06548,Ethylene oxide,etnE,PSL,Aliphatic,lyase
+BD117,K22363,C06548,Ethylene oxide,etnE,IARC1,Aliphatic,lyase
+BD117,K00560,C19239,Ethyl methanesulfonate,thyA,IARC2B,Aliphatic,synthase
+BD117,K00567,C18447,Methyl bromide,ogt,EPA,Aliphatic,methyltransferase
+BD117,K10778,C18447,Methyl bromide,ada,EPA,Aliphatic,regulator
+BD117,K00600,C19246,Glycidaldehyde,glyA,IARC2B,Aliphatic,hydroxymethyltransferase
+BD117,K00606,C00067,Formaldehyde,panB,ATSDR,Aliphatic,hydroxymethyltransferase
+BD117,K00606,C00067,Formaldehyde,panB,PSL,Aliphatic,hydroxymethyltransferase
+BD117,K00606,C00067,Formaldehyde,panB,IARC1,Aliphatic,hydroxymethyltransferase
+BD117,K00761,C19304,Thiouracil,upp,IARC2B,Aliphatic,phosphoribosyltransferase
+BD117,K00864,C18676,alpha-Chlorohydrin,glpK,IARC2B,Aliphatic,kinase
+BD117,K01028,C07313,Streptozocin,scoA,IARC2B,Aliphatic,transferase
+BD117,K01029,C07313,Streptozocin,scoB,IARC2B,Aliphatic,transferase
+BD117,K01081,C19302,Thioacetamide,E3.1.3.5,IARC2B,Aliphatic,nucleotidase
+BD117,K01089,C11687,Aziridine,hisB,IARC2B,Aliphatic,dehydratase
+BD117,K05602,C11687,Aziridine,hisN,IARC2B,Aliphatic,phosphatase
+BD117,K01426,C19238,Ethyl acrylate,E3.5.1.4,IARC2B,Aliphatic,amidase
+BD117,K01426,C19302,Thioacetamide,E3.5.1.4,IARC2B,Aliphatic,amidase
+BD117,K01426,C01659,Acrylamide,E3.5.1.4,IARC2A,Aliphatic,amidase
+BD117,K01426,C06244,Acetamide,E3.5.1.4,IARC2B,Aliphatic,amidase
+BD117,K01485,C19304,Thiouracil,codA,IARC2B,Aliphatic,deaminase
+BD117,K01495,C07313,Streptozocin,GCH1,IARC2B,Aliphatic,cyclohydrolase
+BD117,K01619,C00084,Acetaldehyde,deoC,IARC1,Aliphatic,aldolase
+BD117,K01619,C00084,Acetaldehyde,deoC,PSL,Aliphatic,aldolase
+BD117,K01619,C00084,Acetaldehyde,deoC,IARC2B,Aliphatic,aldolase
+BD117,K01620,C00084,Acetaldehyde,ltaE,IARC1,Aliphatic,aldolase
+BD117,K01620,C00084,Acetaldehyde,ltaE,IARC2B,Aliphatic,aldolase
+BD117,K01620,C00084,Acetaldehyde,ltaE,PSL,Aliphatic,aldolase
+BD117,K01673,C19262,4-Methylimidazole,cynT,IARC2B,Aliphatic,carbonic anhydrase
+BD117,K01758,C07313,Streptozocin,CTH,IARC2B,Aliphatic,lyase
+BD117,K02825,C19304,Thiouracil,pyrR,IARC2B,Aliphatic,phosphoribosyltransferase
+BD117,K03153,C14449,Epichlorohydrin,thiO,IARC2A,Aliphatic,oxidase
+BD117,K03781,C00067,Formaldehyde,katE,PSL,Aliphatic,catalase
+BD117,K03781,C00067,Formaldehyde,katE,IARC1,Aliphatic,catalase
+BD117,K03781,C00067,Formaldehyde,katE,ATSDR,Aliphatic,catalase
+BD117,K03928,C14687,2-Ethoxyethanol,yvaK,PSL,Aliphatic,carboxylesterase
+BD117,K03928,C19309,Vinyl acetate,yvaK,IARC2B,Aliphatic,carboxylesterase
+BD117,K07250,C19304,Thiouracil,gabT,IARC2B,Aliphatic,aminotransferase
+BD117,K12410,C14595,Methylnitrosourea,cobB,IARC2A,Aliphatic,deacetylase
+BD117,K13953,C00084,Acetaldehyde,adhP,IARC2B,Aliphatic,dehydrogenase
+BD117,K13953,C00084,Acetaldehyde,adhP,IARC1,Aliphatic,dehydrogenase
+BD117,K13953,C00084,Acetaldehyde,adhP,PSL,Aliphatic,dehydrogenase
+BD117,K13953,C00469,Ethanol,adhP,IARC1,Aliphatic,dehydrogenase
+BD117,K13953,C06899,Chloral hydrate,adhP,IARC2A,Aliphatic,dehydrogenase

@@ -1,0 +1,5 @@
+﻿source,label,n_isolates_annotated,n_isolate_treatment_block_points,n_positive_dcpip_replicates,treatments_observed
+julia,Júlia,35,170,481,PL1;PL2;PP1;PP2
+jose,José,23,123,363,PL1;PL2;PP1;PP2
+json_primary,JSON principal,51,201,578,PL1;PL2;PP1;PP2
+json_repeated,JSON repetido,23,92,287,PL1;PL2;PP1;PP2

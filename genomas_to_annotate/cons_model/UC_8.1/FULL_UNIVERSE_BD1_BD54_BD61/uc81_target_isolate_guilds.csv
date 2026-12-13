@@ -1,0 +1,10 @@
+compoundclass,sample,guild_id,guild_members,member_count,compound_count,selected_by_uc81,selection_order,new_compounds_at_selection
+Aliphatic,BD54,Group 1,E7;BD48;BD54,3,34,True,3,3
+Aliphatic,BD61,Group 2,AP1BH01-1;BD61,2,31,False,,0
+Aliphatic,BD1,Group 3,BD1;BD5,2,26,False,,0
+Aromatic,BD54,Group 1,E7;BD48;BD54,3,31,True,3,3
+Aromatic,BD61,Group 2,AP1BH01-1;BD61,2,33,True,5,3
+Aromatic,BD1,Group 3,BD1;BD5,2,15,False,,0
+Polyaromatic,BD54,Group 1,E7;BD48;BD54,3,28,False,,0
+Polyaromatic,BD61,Group 2,AP1BH01-1;BD61,2,29,False,,0
+Polyaromatic,BD1,Group 3,BD1;BD5,2,17,False,,0

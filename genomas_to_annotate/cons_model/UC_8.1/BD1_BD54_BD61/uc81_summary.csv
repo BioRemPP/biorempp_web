@@ -1,0 +1,3 @@
+compoundclass,isolates,annotation_groups,selected_groups,unique_compounds_in_trio,compounds_covered,coverage_percent
+Aliphatic,BD1;BD54;BD61,3,3,39,39,100.0
+Aromatic,BD1;BD54;BD61,3,3,41,41,100.0

@@ -1,0 +1,21 @@
+{
+  "samples": 51,
+  "isolates_treatment_rows": 201,
+  "treatment_rows": {
+    "PL1": 51,
+    "PL2": 51,
+    "PP1": 51,
+    "PP2": 48
+  },
+  "database_scope": "BioRemPP only for functional annotations",
+  "compound_classes": [
+    "Aliphatic",
+    "Aromatic",
+    "Polyaromatic"
+  ],
+  "distinct_class_associated_kos": 306,
+  "figures": 15,
+  "tables": 17,
+  "cutoff_applied": false,
+  "passed": true
+}

@@ -1,0 +1,81 @@
+compoundclass,compoundname,covered_by_selected_groups,covered
+Aliphatic,"1,1,1-Trichloroethane",G01,True
+Aliphatic,"1,1,2,2-Tetrachloroethane",G01;G02;G03,True
+Aliphatic,"1,1-Dimethylhydrazine",G01;G02,True
+Aliphatic,"1,2-Epoxybutane",G01,True
+Aliphatic,"1,4-Dioxane",G01;G02;G03,True
+Aliphatic,2-Ethoxyethanol,G01;G02;G03,True
+Aliphatic,2-Nitropropane,G01;G02;G03,True
+Aliphatic,"3-Carboxy-cis,cis-muconate",G01;G02,True
+Aliphatic,4-Methylimidazole,G01;G02;G03,True
+Aliphatic,Acetaldehyde,G01;G02;G03,True
+Aliphatic,Acetamide,G01;G02;G03,True
+Aliphatic,Acetone,G03,True
+Aliphatic,Acrylamide,G01;G02;G03,True
+Aliphatic,Aziridine,G01;G02;G03,True
+Aliphatic,BHC,G02,True
+Aliphatic,Chloral hydrate,G01;G02;G03,True
+Aliphatic,Chloroform,G01,True
+Aliphatic,Digoxin,G02,True
+Aliphatic,Epichlorohydrin,G01;G02;G03,True
+Aliphatic,Ethanol,G01;G02;G03,True
+Aliphatic,Ethyl acrylate,G01;G02;G03,True
+Aliphatic,Ethyl methanesulfonate,G01;G02;G03,True
+Aliphatic,Ethylene glycol,G01,True
+Aliphatic,Formaldehyde,G01;G02;G03,True
+Aliphatic,Glycidaldehyde,G01;G02;G03,True
+Aliphatic,Methane,G01;G02,True
+Aliphatic,Methyl bromide,G01;G02;G03,True
+Aliphatic,Methyl chloride,G01,True
+Aliphatic,Methyl isobutyl ketone,G01;G02;G03,True
+Aliphatic,Methyl tert-butyl ether,G01;G02;G03,True
+Aliphatic,Methylnitrosourea,G01;G03,True
+Aliphatic,Streptozocin,G01;G02;G03,True
+Aliphatic,Thioacetamide,G01;G02;G03,True
+Aliphatic,Thiouracil,G01;G02;G03,True
+Aliphatic,Trichloroethene,G01;G02,True
+Aliphatic,Vinyl acetate,G01,True
+Aliphatic,Vinyl fluoride,G02;G03,True
+Aliphatic,alpha-Chlorohydrin,G01;G02;G03,True
+Aliphatic,beta-Butyrolactone,G02,True
+Aromatic,"2,4-Dimethylphenol",G01,True
+Aromatic,"2,4-Dinitrotoluene",G01;G02,True
+Aromatic,2-(4-Chlorophenoxy)propionic acid,G02,True
+Aromatic,"2-Amino-1-methyl-6-phenylimidazo[4,5-b]pyridine",G02;G03,True
+Aromatic,2-Chlorophenol,G01;G02;G03,True
+Aromatic,2-Methylnaphthalene,G01;G02,True
+Aromatic,"3,4-Dihydroxybenzoate",G01;G02,True
+Aromatic,3-Hydroxybenzoate,G01,True
+Aromatic,4-Cresol,G01,True
+Aromatic,4-Nitrophenol,G01;G02,True
+Aromatic,"Aflatoxin B1-exo-8,9-epoxide",G01;G02,True
+Aromatic,"Aflatoxin B1exo-8,9-epoxide-GSH",G01;G02,True
+Aromatic,Alachlor,G01;G02,True
+Aromatic,Benzene,G02,True
+Aromatic,Benzidine,G01;G03,True
+Aromatic,Benzofuran,G01,True
+Aromatic,Bifenox,G01,True
+Aromatic,Caffeate,G01,True
+Aromatic,Catechol,G01;G02;G03,True
+Aromatic,Chloraminophenamide,G01;G02;G03,True
+Aromatic,Chloramphenicol,G01;G02,True
+Aromatic,Danthron,G01;G02;G03,True
+Aromatic,Diethyl phthalate,G02,True
+Aromatic,Diuron,G01;G02;G03,True
+Aromatic,Ethylbenzene,G01;G02,True
+Aromatic,Hydrochlorothiazide,G01;G02;G03,True
+Aromatic,Merphalan,G01;G03,True
+Aromatic,Microcystin LR,G01;G02;G03,True
+Aromatic,Nitrobenzene,G01;G02,True
+Aromatic,Phenacetin,G01;G02;G03,True
+Aromatic,Phenol,G01;G02;G03,True
+Aromatic,Phenylmercury acetate,G01;G02;G03,True
+Aromatic,Phenylmethanesulfonyl fluoride,G01;G02;G03,True
+Aromatic,Phthalate,G03,True
+Aromatic,Pioglitazone,G01,True
+Aromatic,Salicylate,G01;G02,True
+Aromatic,Styrene,G01;G02,True
+Aromatic,Terephthalate,G02,True
+Aromatic,Toluene,G02,True
+Aromatic,Trinitrotoluene,G01;G02,True
+Aromatic,o-Cresol,G02,True

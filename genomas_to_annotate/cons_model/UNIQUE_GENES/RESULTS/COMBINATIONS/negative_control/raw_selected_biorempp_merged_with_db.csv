@@ -1,0 +1,382 @@
+Sample,ko,cpd,compoundname,genesymbol,referenceAG,compoundclass,enzyme_activity,genename,biorempp_db_match
+BD147,K00001,C11344,Methyl tert-butyl ether,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C14440,"1,4-Dioxane",E1.1.1.1,ATSDR,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C14440,"1,4-Dioxane",E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C14687,2-Ethoxyethanol,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C19263,Methyl isobutyl ketone,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C19302,Thioacetamide,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C00084,Acetaldehyde,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C00469,Ethanol,E1.1.1.1,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00001,C06899,Chloral hydrate,E1.1.1.1,IARC2A,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00005,C14399,"1,3-Dichloro-2-propanol",gldA,IARC2B,Aliphatic,dehydrogenase,glycerol dehydrogenase,True
+BD147,K00005,C14440,"1,4-Dioxane",gldA,ATSDR,Aliphatic,dehydrogenase,glycerol dehydrogenase,True
+BD147,K00005,C14440,"1,4-Dioxane",gldA,IARC2B,Aliphatic,dehydrogenase,glycerol dehydrogenase,True
+BD147,K00005,C18676,alpha-Chlorohydrin,gldA,IARC2B,Aliphatic,dehydrogenase,glycerol dehydrogenase,True
+BD147,K00036,C10984,Cypermethrin,G6PD,EPC,Polyaromatic,dehydrogenase,glucose-6-phosphate 1-dehydrogenase,True
+BD147,K00134,C18676,alpha-Chlorohydrin,GAPDH,IARC2B,Aliphatic,dehydrogenase,glyceraldehyde 3-phosphate dehydrogenase (phosphorylating),True
+BD147,K00138,C00084,Acetaldehyde,aldB,IARC1,Aliphatic,dehydrogenase,aldehyde dehydrogenase,True
+BD147,K00138,C00084,Acetaldehyde,aldB,IARC2B,Aliphatic,dehydrogenase,aldehyde dehydrogenase,True
+BD147,K00138,C00084,Acetaldehyde,aldB,PSL,Aliphatic,dehydrogenase,aldehyde dehydrogenase,True
+BD147,K18370,C00207,Acetone,adh3,ATSDR,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD147,K00600,C19246,Glycidaldehyde,glyA,IARC2B,Aliphatic,hydroxymethyltransferase,glycine hydroxymethyltransferase,True
+BD147,K00606,C00067,Formaldehyde,panB,ATSDR,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD147,K00606,C00067,Formaldehyde,panB,PSL,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD147,K00606,C00067,Formaldehyde,panB,IARC1,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD147,K00688,C10984,Cypermethrin,PYG,EPC,Polyaromatic,phosphorylase,glycogen phosphorylase,True
+BD147,K00758,C06681,Mitomycin,deoA,IARC2B,Polyaromatic,phosphorylase,thymidine phosphorylase,True
+BD147,K00864,C18676,alpha-Chlorohydrin,glpK,IARC2B,Aliphatic,kinase,glycerol kinase,True
+BD147,K01081,C19302,Thioacetamide,E3.1.3.5,IARC2B,Aliphatic,nucleotidase,5'-nucleotidase,True
+BD147,K05602,C11687,Aziridine,hisN,IARC2B,Aliphatic,phosphatase,histidinol-phosphatase,True
+BD147,K01464,C19304,Thiouracil,DPYS,IARC2B,Aliphatic,dihydropyrimidinase,dihydropyrimidinase,True
+BD147,K02274,C19231,"3,3'-Dimethoxybenzidine",coxA,IARC2B,Polyaromatic,oxidase,cytochrome c oxidase subunit I,True
+BD147,K02275,C19231,"3,3'-Dimethoxybenzidine",coxB,IARC2B,Polyaromatic,oxidase,cytochrome c oxidase subunit II,True
+BD147,K02276,C19231,"3,3'-Dimethoxybenzidine",coxC,IARC2B,Polyaromatic,oxidase,cytochrome c oxidase subunit III,True
+BD147,K02469,C01553,Amsacrine,gyrA,IARC2B,Polyaromatic,gyrase,DNA gyrase subunit A,True
+BD147,K02470,C01553,Amsacrine,gyrB,IARC2B,Polyaromatic,gyrase,DNA gyrase subunit B,True
+BD147,K03168,C01553,Amsacrine,topA,IARC2B,Polyaromatic,topoisomerase,DNA topoisomerase I,True
+BD147,K03781,C00067,Formaldehyde,katE,PSL,Aliphatic,catalase,catalase,True
+BD147,K03781,C00067,Formaldehyde,katE,IARC1,Aliphatic,catalase,catalase,True
+BD147,K03781,C00067,Formaldehyde,katE,ATSDR,Aliphatic,catalase,catalase,True
+BD147,K04072,C00084,Acetaldehyde,adhE,IARC1,Aliphatic,dehydrogenase,acetaldehyde dehydrogenase / alcohol dehydrogenase,True
+BD147,K04072,C00084,Acetaldehyde,adhE,IARC2B,Aliphatic,dehydrogenase,acetaldehyde dehydrogenase / alcohol dehydrogenase,True
+BD147,K04072,C00084,Acetaldehyde,adhE,PSL,Aliphatic,dehydrogenase,acetaldehyde dehydrogenase / alcohol dehydrogenase,True
+BD147,K04072,C00469,Ethanol,adhE,IARC1,Aliphatic,dehydrogenase,acetaldehyde dehydrogenase / alcohol dehydrogenase,True
+BD147,K04072,C06899,Chloral hydrate,adhE,IARC2A,Aliphatic,dehydrogenase,acetaldehyde dehydrogenase / alcohol dehydrogenase,True
+BD147,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,IARC2B,Aliphatic,monooxygenase,alkanesulfonate monooxygenase,True
+BD147,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,PSL,Aliphatic,monooxygenase,alkanesulfonate monooxygenase,True
+BD147,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,EPA,Aliphatic,monooxygenase,alkanesulfonate monooxygenase,True
+BD147,K04091,C19534,"1,1,2,2-Tetrachloroethane",ssuD,ATSDR,Aliphatic,monooxygenase,alkanesulfonate monooxygenase,True
+BD147,K04091,C00067,Formaldehyde,ssuD,ATSDR,Aliphatic,monooxygenase,alkanesulfonate monooxygenase,True
+BD147,K04091,C00067,Formaldehyde,ssuD,PSL,Aliphatic,monooxygenase,alkanesulfonate monooxygenase,True
+BD147,K04091,C00067,Formaldehyde,ssuD,IARC1,Aliphatic,monooxygenase,alkanesulfonate monooxygenase,True
+BD147,K05349,C14449,Epichlorohydrin,bglX,IARC2A,Aliphatic,beta-glucosidase,beta-glucosidase,True
+BD147,K05350,C14449,Epichlorohydrin,bglB,IARC2A,Aliphatic,beta-glucosidase,beta-glucosidase,True
+BD161,K00001,C11344,Methyl tert-butyl ether,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C14440,"1,4-Dioxane",E1.1.1.1,ATSDR,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C14440,"1,4-Dioxane",E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C14687,2-Ethoxyethanol,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C19263,Methyl isobutyl ketone,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C19302,Thioacetamide,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C00084,Acetaldehyde,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C00469,Ethanol,E1.1.1.1,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00001,C06899,Chloral hydrate,E1.1.1.1,IARC2A,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD161,K00036,C10984,Cypermethrin,G6PD,EPC,Polyaromatic,dehydrogenase,glucose-6-phosphate 1-dehydrogenase,True
+BD161,K00121,C00084,Acetaldehyde,frmA,IARC2B,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD161,K00121,C00084,Acetaldehyde,frmA,IARC1,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD161,K00121,C00084,Acetaldehyde,frmA,PSL,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD161,K00121,C00469,Ethanol,frmA,IARC1,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD161,K00121,C06899,Chloral hydrate,frmA,IARC2A,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD161,K00128,C00084,Acetaldehyde,ALDH,IARC1,Aliphatic,dehydrogenase,aldehyde dehydrogenase (NAD+),True
+BD161,K00128,C00084,Acetaldehyde,ALDH,IARC2B,Aliphatic,dehydrogenase,aldehyde dehydrogenase (NAD+),True
+BD161,K00128,C00084,Acetaldehyde,ALDH,PSL,Aliphatic,dehydrogenase,aldehyde dehydrogenase (NAD+),True
+BD161,K00134,C18676,alpha-Chlorohydrin,GAPDH,IARC2B,Aliphatic,dehydrogenase,glyceraldehyde 3-phosphate dehydrogenase (phosphorylating),True
+BD161,K00138,C00084,Acetaldehyde,aldB,IARC1,Aliphatic,dehydrogenase,aldehyde dehydrogenase,True
+BD161,K00138,C00084,Acetaldehyde,aldB,IARC2B,Aliphatic,dehydrogenase,aldehyde dehydrogenase,True
+BD161,K00138,C00084,Acetaldehyde,aldB,PSL,Aliphatic,dehydrogenase,aldehyde dehydrogenase,True
+BD161,K00231,C11065,Nitrofen,PPOX,IARC2B,Polyaromatic,oxidase,protoporphyrinogen/coproporphyrinogen III oxidase,True
+BD161,K00263,C19263,Methyl isobutyl ketone,E1.4.1.9,IARC2B,Aliphatic,dehydrogenase,leucine dehydrogenase,True
+BD161,K00274,C19263,Methyl isobutyl ketone,MAO,IARC2B,Aliphatic,oxidase,monoamine oxidase,True
+BD161,K00384,C19302,Thioacetamide,trxB,IARC2B,Aliphatic,reductase,thioredoxin reductase (NADPH),True
+BD161,K00432,C01576,Etoposide,gpx,IARC1,Polyaromatic,peroxidase,glutathione peroxidase,True
+BD161,K00433,C19304,Thiouracil,cpo,IARC2B,Aliphatic,chloroperoxidase,non-heme chloroperoxidase,True
+BD161,K00433,C19312,Acenaphthene,cpo,EPA,Polyaromatic,chloroperoxidase,non-heme chloroperoxidase,True
+BD161,K00433,C19312,Acenaphthene,cpo,ATSDR,Polyaromatic,chloroperoxidase,non-heme chloroperoxidase,True
+BD161,K00433,C19425,Fluoranthene,cpo,EPC,Polyaromatic,chloroperoxidase,non-heme chloroperoxidase,True
+BD161,K00433,C19425,Fluoranthene,cpo,ATSDR,Polyaromatic,chloroperoxidase,non-heme chloroperoxidase,True
+BD161,K00433,C19425,Fluoranthene,cpo,WFD,Polyaromatic,chloroperoxidase,non-heme chloroperoxidase,True
+BD161,K00433,C19425,Fluoranthene,cpo,EPA,Polyaromatic,chloroperoxidase,non-heme chloroperoxidase,True
+BD161,K00457,C14449,Epichlorohydrin,HPD,IARC2A,Aliphatic,dioxygenase,4-hydroxyphenylpyruvate dioxygenase,True
+BD161,K00459,C02116,2-Nitropropane,ncd2,IARC2B,Aliphatic,monooxygenase,nitronate monooxygenase,True
+BD161,K00459,C00084,Acetaldehyde,ncd2,IARC1,Aliphatic,monooxygenase,nitronate monooxygenase,True
+BD161,K00459,C00084,Acetaldehyde,ncd2,IARC2B,Aliphatic,monooxygenase,nitronate monooxygenase,True
+BD161,K00459,C00084,Acetaldehyde,ncd2,PSL,Aliphatic,monooxygenase,nitronate monooxygenase,True
+BD161,K00560,C19239,Ethyl methanesulfonate,thyA,IARC2B,Aliphatic,synthase,thymidylate synthase,True
+BD161,K00567,C18447,Methyl bromide,ogt,EPA,Aliphatic,methyltransferase,methylated-DNA-[protein]-cysteine S-methyltransferase,True
+BD161,K13531,C18447,Methyl bromide,adaB,EPA,Aliphatic,methyltransferase,methylated-DNA-[protein]-cysteine S-methyltransferase,True
+BD161,K00600,C19246,Glycidaldehyde,glyA,IARC2B,Aliphatic,hydroxymethyltransferase,glycine hydroxymethyltransferase,True
+BD161,K00606,C00067,Formaldehyde,panB,ATSDR,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD161,K00606,C00067,Formaldehyde,panB,PSL,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD161,K00606,C00067,Formaldehyde,panB,IARC1,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD161,K00675,C19244,Glu-P-1,nhoA,IARC2B,Aliphatic,O-acetyltransferase,N-hydroxyarylamine O-acetyltransferase,True
+BD161,K00681,C02227,2-Naphthylamine,ggt,IARC1,Polyaromatic,gamma-glutamyltranspeptidase,gamma-glutamyltranspeptidase / glutathione hydrolase,True
+BD161,K00688,C10984,Cypermethrin,PYG,EPC,Polyaromatic,phosphorylase,glycogen phosphorylase,True
+BD161,K00761,C19304,Thiouracil,upp,IARC2B,Aliphatic,phosphoribosyltransferase,uracil phosphoribosyltransferase,True
+BD161,K00824,C19263,Methyl isobutyl ketone,dat,IARC2B,Aliphatic,transaminase,D-alanine transaminase,True
+BD161,K00864,C18676,alpha-Chlorohydrin,glpK,IARC2B,Aliphatic,kinase,glycerol kinase,True
+BD161,K00927,C07316,Sulfasalazine,PGK,IARC2B,Polyaromatic,kinase,phosphoglycerate kinase,True
+BD161,K00929,C19309,Vinyl acetate,buk,IARC2B,Aliphatic,kinase,butyrate kinase,True
+BD161,K00965,C19262,4-Methylimidazole,galT,IARC2B,Aliphatic,uridylyltransferase,UDPglucose--hexose-1-phosphate uridylyltransferase,True
+BD161,K01028,C07313,Streptozocin,scoA,IARC2B,Aliphatic,transferase,3-oxoacid CoA-transferase subunit A,True
+BD161,K01029,C07313,Streptozocin,scoB,IARC2B,Aliphatic,transferase,3-oxoacid CoA-transferase subunit B,True
+BD161,K01081,C19302,Thioacetamide,E3.1.3.5,IARC2B,Aliphatic,nucleotidase,5'-nucleotidase,True
+BD161,K08693,C19302,Thioacetamide,yfkN,IARC2B,Aliphatic,phosphodiesterase,"2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase",True
+BD161,K11751,C19302,Thioacetamide,ushA,IARC2B,Aliphatic,nucleotidase,5'-nucleotidase / UDP-sugar diphosphatase,True
+BD161,K01090,C10984,Cypermethrin,E3.1.3.16,EPC,Polyaromatic,phosphatase,protein phosphatase,True
+BD161,K01104,C11195,Mitoxantrone,E3.1.3.48,IARC2B,Polyaromatic,phosphatase,protein-tyrosine phosphatase,True
+BD161,K05350,C14449,Epichlorohydrin,bglB,IARC2A,Aliphatic,beta-glucosidase,beta-glucosidase,True
+BD161,K01255,C19187,para-Aminoazobenzene,CARP,IARC2B,Polyaromatic,aminopeptidase,leucyl aminopeptidase,True
+BD161,K01259,C19187,para-Aminoazobenzene,pip,IARC2B,Polyaromatic,iminopeptidase,proline iminopeptidase,True
+BD161,K01434,C13827,Chloroform,pac,CONAMA,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01434,C13827,Chloroform,pac,EPC,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01434,C13827,Chloroform,pac,ATSDR,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01434,C13827,Chloroform,pac,PSL,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01434,C13827,Chloroform,pac,EPA,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01434,C13827,Chloroform,pac,WFD,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01434,C13827,Chloroform,pac,IARC2B,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01434,C19309,Vinyl acetate,pac,IARC2B,Aliphatic,amidase,penicillin G amidase,True
+BD161,K01495,C07313,Streptozocin,GCH1,IARC2B,Aliphatic,cyclohydrolase,GTP cyclohydrolase IA,True
+BD161,K01563,C13827,Chloroform,dhaA,IARC2B,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C13827,Chloroform,dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C13827,Chloroform,dhaA,CONAMA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C13827,Chloroform,dhaA,EPC,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C13827,Chloroform,dhaA,WFD,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C13827,Chloroform,dhaA,EPA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C13827,Chloroform,dhaA,PSL,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C14400,"1,2,3-Trichloropropane",dhaA,IARC2A,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C14449,Epichlorohydrin,dhaA,IARC2A,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C14688,Bis(2-chloroethyl)ether,dhaA,PSL,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C14688,Bis(2-chloroethyl)ether,dhaA,EPA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C14688,Bis(2-chloroethyl)ether,dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C15214,alpha-Hexachlorocyclohexane,dhaA,WFD,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C15214,alpha-Hexachlorocyclohexane,dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C18676,alpha-Chlorohydrin,dhaA,IARC2B,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C19363,3-Chloro-2-methylpropene,dhaA,IARC2B,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C19446,Methyl chloride,dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C19446,Methyl chloride,dhaA,EPA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C19536,"1,1,2-Trichloroethane",dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C19536,"1,1,2-Trichloroethane",dhaA,EPA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C00067,Formaldehyde,dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C00067,Formaldehyde,dhaA,PSL,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C00067,Formaldehyde,dhaA,IARC1,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06609,"trans-1,3-Dichloropropene",dhaA,IARC2B,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06609,"trans-1,3-Dichloropropene",dhaA,EPA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06609,"trans-1,3-Dichloropropene",dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06610,"cis-1,3-Dichloropropene",dhaA,IARC2B,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06610,"cis-1,3-Dichloropropene",dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06752,"1,2-Dichloroethane",dhaA,WFD,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06752,"1,2-Dichloroethane",dhaA,CONAMA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06752,"1,2-Dichloroethane",dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06752,"1,2-Dichloroethane",dhaA,EPA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06752,"1,2-Dichloroethane",dhaA,PSL,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06752,"1,2-Dichloroethane",dhaA,IARC2B,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06752,"1,2-Dichloroethane",dhaA,EPC,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,CONAMA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,ATSDR,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,EPA,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K01563,C06988,"beta-1,2,3,4,5,6-Hexachlorocyclohexane",dhaA,WFD,Aliphatic,dehalogenase,haloalkane dehalogenase,True
+BD161,K22278,C07313,Streptozocin,pgdA,IARC2B,Aliphatic,deacetylase,peptidoglycan-N-acetylglucosamine deacetylase,True
+BD161,K01574,C00207,Acetone,adc,ATSDR,Aliphatic,decarboxylase,acetoacetate decarboxylase,True
+BD161,K01580,C19262,4-Methylimidazole,E4.1.1.15,IARC2B,Aliphatic,decarboxylase,glutamate decarboxylase,True
+BD161,K01585,C01783,Arylmercury,speA,EPC,Polyaromatic,decarboxylase,arginine decarboxylase,True
+BD161,K01585,C01783,Arylmercury,speA,WFD,Polyaromatic,decarboxylase,arginine decarboxylase,True
+BD161,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD161,K01619,C00084,Acetaldehyde,deoC,IARC1,Aliphatic,aldolase,deoxyribose-phosphate aldolase,True
+BD161,K01619,C00084,Acetaldehyde,deoC,PSL,Aliphatic,aldolase,deoxyribose-phosphate aldolase,True
+BD161,K01619,C00084,Acetaldehyde,deoC,IARC2B,Aliphatic,aldolase,deoxyribose-phosphate aldolase,True
+BD161,K01673,C19262,4-Methylimidazole,cynT,IARC2B,Aliphatic,carbonic anhydrase,carbonic anhydrase,True
+BD161,K01737,C00084,Acetaldehyde,queD,IARC2B,Aliphatic,synthase,6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase,True
+BD161,K01737,C00084,Acetaldehyde,queD,PSL,Aliphatic,synthase,6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase,True
+BD161,K01737,C00084,Acetaldehyde,queD,IARC1,Aliphatic,synthase,6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase,True
+BD161,K17217,C07313,Streptozocin,mccB,IARC2B,Aliphatic,lyase,cystathionine gamma-lyase / homocysteine desulfhydrase,True
+BD161,K01961,C11371,Nafenopin,accC,IARC2B,Polyaromatic,carboxylase,"acetyl-CoA carboxylase, biotin carboxylase subunit",True
+BD161,K01962,C11371,Nafenopin,accA,IARC2B,Polyaromatic,carboxylase,acetyl-CoA carboxylase carboxyl transferase subunit alpha,True
+BD161,K01963,C11371,Nafenopin,accD,IARC2B,Polyaromatic,carboxylase,acetyl-CoA carboxylase carboxyl transferase subunit beta,True
+BD161,K18104,C01576,Etoposide,abcA,IARC1,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD161,K18104,C06956,Digoxin,abcA,IARC2B,Aliphatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD161,K18104,C09955,Ochratoxin A,abcA,IARC2B,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD161,K18104,C10984,Cypermethrin,abcA,EPC,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD161,K18104,C11195,Mitoxantrone,abcA,IARC2B,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD161,K18104,C19312,Acenaphthene,abcA,ATSDR,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD161,K18104,C19312,Acenaphthene,abcA,EPA,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD161,K02274,C19231,"3,3'-Dimethoxybenzidine",coxA,IARC2B,Polyaromatic,oxidase,cytochrome c oxidase subunit I,True
+BD161,K02275,C19231,"3,3'-Dimethoxybenzidine",coxB,IARC2B,Polyaromatic,oxidase,cytochrome c oxidase subunit II,True
+BD161,K02276,C19231,"3,3'-Dimethoxybenzidine",coxC,IARC2B,Polyaromatic,oxidase,cytochrome c oxidase subunit III,True
+BD161,K02277,C19231,"3,3'-Dimethoxybenzidine",coxD,IARC2B,Polyaromatic,oxidase,cytochrome c oxidase subunit IV,True
+BD161,K02469,C01553,Amsacrine,gyrA,IARC2B,Polyaromatic,gyrase,DNA gyrase subunit A,True
+BD161,K02470,C01553,Amsacrine,gyrB,IARC2B,Polyaromatic,gyrase,DNA gyrase subunit B,True
+BD161,K02621,C01553,Amsacrine,parC,IARC2B,Polyaromatic,topoisomerase,topoisomerase IV subunit A,True
+BD161,K02622,C01553,Amsacrine,parE,IARC2B,Polyaromatic,topoisomerase,topoisomerase IV subunit B,True
+BD161,K02825,C19304,Thiouracil,pyrR,IARC2B,Aliphatic,phosphoribosyltransferase,pyrimidine operon attenuation protein / uracil phosphoribosyltransferase,True
+BD161,K03153,C14449,Epichlorohydrin,thiO,IARC2A,Aliphatic,oxidase,glycine oxidase,True
+BD161,K03168,C01553,Amsacrine,topA,IARC2B,Polyaromatic,topoisomerase,DNA topoisomerase I,True
+BD161,K03169,C01553,Amsacrine,topB,IARC2B,Polyaromatic,topoisomerase,DNA topoisomerase III,True
+BD161,K03206,C14443,"3,3'-Dimethylbenzidine",azr,IARC2B,Polyaromatic,reductase,azobenzene reductase,True
+BD161,K03206,C19187,para-Aminoazobenzene,azr,IARC2B,Polyaromatic,reductase,azobenzene reductase,True
+BD161,K03206,C03764,para-(Dimethylamino)azobenzene,azr,IARC2B,Polyaromatic,reductase,azobenzene reductase,True
+BD161,K03594,C19217,"N,N'-Diacetylbenzidine",bfr,IARC2B,Polyaromatic,bacterioferritin,bacterioferritin,True
+BD161,K03781,C00067,Formaldehyde,katE,PSL,Aliphatic,catalase,catalase,True
+BD161,K03781,C00067,Formaldehyde,katE,IARC1,Aliphatic,catalase,catalase,True
+BD161,K03781,C00067,Formaldehyde,katE,ATSDR,Aliphatic,catalase,catalase,True
+BD161,K03782,C00067,Formaldehyde,katG,PSL,Aliphatic,catalase,catalase-peroxidase,True
+BD161,K03782,C00067,Formaldehyde,katG,IARC1,Aliphatic,catalase,catalase-peroxidase,True
+BD161,K03782,C00067,Formaldehyde,katG,ATSDR,Aliphatic,catalase,catalase-peroxidase,True
+BD161,K03809,C06681,Mitomycin,wrbA,IARC2B,Polyaromatic,dehydrogenase,NAD(P)H dehydrogenase (quinone),True
+BD161,K03928,C10984,Cypermethrin,yvaK,EPC,Polyaromatic,carboxylesterase,carboxylesterase,True
+BD161,K03928,C14687,2-Ethoxyethanol,yvaK,PSL,Aliphatic,carboxylesterase,carboxylesterase,True
+BD161,K03928,C19309,Vinyl acetate,yvaK,IARC2B,Aliphatic,carboxylesterase,carboxylesterase,True
+BD161,K04486,C11687,Aziridine,E3.1.3.15B,IARC2B,Aliphatic,phosphatase,histidinol-phosphatase (PHP family),True
+BD161,K15765,C00067,Formaldehyde,tmoF,ATSDR,Aliphatic,monooxygenase,toluene monooxygenase electron transfer component,True
+BD161,K15765,C00067,Formaldehyde,tmoF,PSL,Aliphatic,monooxygenase,toluene monooxygenase electron transfer component,True
+BD161,K15765,C00067,Formaldehyde,tmoF,IARC1,Aliphatic,monooxygenase,toluene monooxygenase electron transfer component,True
+BD161,K08093,C00067,Formaldehyde,hxlA,ATSDR,Aliphatic,synthase,3-hexulose-6-phosphate synthase,True
+BD161,K08093,C00067,Formaldehyde,hxlA,PSL,Aliphatic,synthase,3-hexulose-6-phosphate synthase,True
+BD161,K08093,C00067,Formaldehyde,hxlA,IARC1,Aliphatic,synthase,3-hexulose-6-phosphate synthase,True
+BD161,K13979,C00084,Acetaldehyde,yahK,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD161,K13979,C00084,Acetaldehyde,yahK,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD161,K13979,C00084,Acetaldehyde,yahK,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD161,K13979,C00469,Ethanol,yahK,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD161,K14338,C07569,Propylthiouracil,cypD_E,IARC2B,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C11195,Mitoxantrone,cypD_E,IARC2B,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C14286,Phenolphthalein,cypD_E,IARC2B,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C19312,Acenaphthene,cypD_E,EPA,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C19312,Acenaphthene,cypD_E,ATSDR,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00067,Formaldehyde,cypD_E,ATSDR,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00067,Formaldehyde,cypD_E,PSL,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00067,Formaldehyde,cypD_E,IARC1,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00829,Naphthalene,cypD_E,WFD,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00829,Naphthalene,cypD_E,ATSDR,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00829,Naphthalene,cypD_E,EPC,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00829,Naphthalene,cypD_E,EPA,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00829,Naphthalene,cypD_E,CONAMA,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C00829,Naphthalene,cypD_E,IARC2B,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C06790,Trichloroethene,cypD_E,EPC,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C06790,Trichloroethene,cypD_E,ATSDR,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C06790,Trichloroethene,cypD_E,PSL,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C06790,Trichloroethene,cypD_E,IARC1,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C06790,Trichloroethene,cypD_E,EPA,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C06790,Trichloroethene,cypD_E,CONAMA,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07108,Tamoxifen,cypD_E,IARC1,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07535,Benzo[a]pyrene,cypD_E,EPC,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07535,Benzo[a]pyrene,cypD_E,IARC1,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07535,Benzo[a]pyrene,cypD_E,EPA,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07535,Benzo[a]pyrene,cypD_E,CONAMA,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07535,Benzo[a]pyrene,cypD_E,ATSDR,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07535,Benzo[a]pyrene,cypD_E,WFD,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C07535,Benzo[a]pyrene,cypD_E,PSL,Polyaromatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C14866,Chloral,cypD_E,IARC2A,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K14338,C16453,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone,cypD_E,IARC1,Aliphatic,cytochrome P450,cytochrome P450 / NADPH-cytochrome P450 reductase,True
+BD161,K16216,C06354,Benzophenone,yueD,IARC2B,Polyaromatic,reductase,benzil reductase ((S)-benzoin forming),True
+BD161,K16329,C19304,Thiouracil,psuG,IARC2B,Aliphatic,synthase,pseudouridylate synthase,True
+BD161,K19701,C02227,2-Naphthylamine,ywaD,IARC1,Polyaromatic,aminopeptidase,aminopeptidase YwaD,True
+BD2,K00001,C11344,Methyl tert-butyl ether,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C14440,"1,4-Dioxane",E1.1.1.1,ATSDR,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C14440,"1,4-Dioxane",E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C14687,2-Ethoxyethanol,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C19263,Methyl isobutyl ketone,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C19302,Thioacetamide,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C00084,Acetaldehyde,E1.1.1.1,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C00084,Acetaldehyde,E1.1.1.1,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C00469,Ethanol,E1.1.1.1,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K00001,C06899,Chloral hydrate,E1.1.1.1,IARC2A,Aliphatic,dehydrogenase,alcohol dehydrogenase,True
+BD2,K03206,C14443,"3,3'-Dimethylbenzidine",azr,IARC2B,Polyaromatic,reductase,azobenzene reductase,True
+BD2,K03206,C19187,para-Aminoazobenzene,azr,IARC2B,Polyaromatic,reductase,azobenzene reductase,True
+BD2,K03206,C03764,para-(Dimethylamino)azobenzene,azr,IARC2B,Polyaromatic,reductase,azobenzene reductase,True
+BD2,K01104,C11195,Mitoxantrone,E3.1.3.48,IARC2B,Polyaromatic,phosphatase,protein-tyrosine phosphatase,True
+BD2,K00823,C10984,Cypermethrin,puuE,EPC,Polyaromatic,aminotransferase,4-aminobutyrate aminotransferase,True
+BD2,K00823,C19304,Thiouracil,puuE,IARC2B,Aliphatic,aminotransferase,4-aminobutyrate aminotransferase,True
+BD2,K00036,C10984,Cypermethrin,G6PD,EPC,Polyaromatic,dehydrogenase,glucose-6-phosphate 1-dehydrogenase,True
+BD2,K00121,C00084,Acetaldehyde,frmA,IARC2B,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD2,K00121,C00084,Acetaldehyde,frmA,IARC1,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD2,K00121,C00084,Acetaldehyde,frmA,PSL,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD2,K00121,C00469,Ethanol,frmA,IARC1,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD2,K00121,C06899,Chloral hydrate,frmA,IARC2A,Aliphatic,dehydrogenase,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,True
+BD2,K00128,C00084,Acetaldehyde,ALDH,IARC1,Aliphatic,dehydrogenase,aldehyde dehydrogenase (NAD+),True
+BD2,K00128,C00084,Acetaldehyde,ALDH,IARC2B,Aliphatic,dehydrogenase,aldehyde dehydrogenase (NAD+),True
+BD2,K00128,C00084,Acetaldehyde,ALDH,PSL,Aliphatic,dehydrogenase,aldehyde dehydrogenase (NAD+),True
+BD2,K00134,C18676,alpha-Chlorohydrin,GAPDH,IARC2B,Aliphatic,dehydrogenase,glyceraldehyde 3-phosphate dehydrogenase (phosphorylating),True
+BD2,K00231,C11065,Nitrofen,PPOX,IARC2B,Polyaromatic,oxidase,protoporphyrinogen/coproporphyrinogen III oxidase,True
+BD2,K00383,C06956,Digoxin,GSR,IARC2B,Aliphatic,reductase,glutathione reductase (NADPH),True
+BD2,K00384,C19302,Thioacetamide,trxB,IARC2B,Aliphatic,reductase,thioredoxin reductase (NADPH),True
+BD2,K00432,C01576,Etoposide,gpx,IARC1,Polyaromatic,peroxidase,glutathione peroxidase,True
+BD2,K00560,C19239,Ethyl methanesulfonate,thyA,IARC2B,Aliphatic,synthase,thymidylate synthase,True
+BD2,K00567,C18447,Methyl bromide,ogt,EPA,Aliphatic,methyltransferase,methylated-DNA-[protein]-cysteine S-methyltransferase,True
+BD2,K00600,C19246,Glycidaldehyde,glyA,IARC2B,Aliphatic,hydroxymethyltransferase,glycine hydroxymethyltransferase,True
+BD2,K00606,C00067,Formaldehyde,panB,ATSDR,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD2,K00606,C00067,Formaldehyde,panB,PSL,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD2,K00606,C00067,Formaldehyde,panB,IARC1,Aliphatic,hydroxymethyltransferase,3-methyl-2-oxobutanoate hydroxymethyltransferase,True
+BD2,K00675,C19244,Glu-P-1,nhoA,IARC2B,Aliphatic,O-acetyltransferase,N-hydroxyarylamine O-acetyltransferase,True
+BD2,K00681,C02227,2-Naphthylamine,ggt,IARC1,Polyaromatic,gamma-glutamyltranspeptidase,gamma-glutamyltranspeptidase / glutathione hydrolase,True
+BD2,K00761,C19304,Thiouracil,upp,IARC2B,Aliphatic,phosphoribosyltransferase,uracil phosphoribosyltransferase,True
+BD2,K00824,C19263,Methyl isobutyl ketone,dat,IARC2B,Aliphatic,transaminase,D-alanine transaminase,True
+BD2,K00864,C18676,alpha-Chlorohydrin,glpK,IARC2B,Aliphatic,kinase,glycerol kinase,True
+BD2,K00927,C07316,Sulfasalazine,PGK,IARC2B,Polyaromatic,kinase,phosphoglycerate kinase,True
+BD2,K01046,C19309,Vinyl acetate,lip,IARC2B,Aliphatic,lipase,triacylglycerol lipase,True
+BD2,K01081,C19302,Thioacetamide,E3.1.3.5,IARC2B,Aliphatic,nucleotidase,5'-nucleotidase,True
+BD2,K01255,C19187,para-Aminoazobenzene,CARP,IARC2B,Polyaromatic,aminopeptidase,leucyl aminopeptidase,True
+BD2,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C11057,"3,4,3',4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C14199,"2,2',5,5'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C14202,"2,2',4,4',6,6'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C14247,"2,2',4,4'-Tetrachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,IARC1,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01599,C18115,"3,4,5,3',4',5'-Hexachlorobiphenyl",hemE,ATSDR,Polyaromatic,decarboxylase,uroporphyrinogen decarboxylase,True
+BD2,K01619,C00084,Acetaldehyde,deoC,IARC1,Aliphatic,aldolase,deoxyribose-phosphate aldolase,True
+BD2,K01619,C00084,Acetaldehyde,deoC,PSL,Aliphatic,aldolase,deoxyribose-phosphate aldolase,True
+BD2,K01619,C00084,Acetaldehyde,deoC,IARC2B,Aliphatic,aldolase,deoxyribose-phosphate aldolase,True
+BD2,K01620,C00084,Acetaldehyde,ltaE,IARC1,Aliphatic,aldolase,threonine aldolase,True
+BD2,K01620,C00084,Acetaldehyde,ltaE,IARC2B,Aliphatic,aldolase,threonine aldolase,True
+BD2,K01620,C00084,Acetaldehyde,ltaE,PSL,Aliphatic,aldolase,threonine aldolase,True
+BD2,K01737,C00084,Acetaldehyde,queD,IARC2B,Aliphatic,synthase,6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase,True
+BD2,K01737,C00084,Acetaldehyde,queD,PSL,Aliphatic,synthase,6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase,True
+BD2,K01737,C00084,Acetaldehyde,queD,IARC1,Aliphatic,synthase,6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase,True
+BD2,K01961,C11371,Nafenopin,accC,IARC2B,Polyaromatic,carboxylase,"acetyl-CoA carboxylase, biotin carboxylase subunit",True
+BD2,K01962,C11371,Nafenopin,accA,IARC2B,Polyaromatic,carboxylase,acetyl-CoA carboxylase carboxyl transferase subunit alpha,True
+BD2,K01963,C11371,Nafenopin,accD,IARC2B,Polyaromatic,carboxylase,acetyl-CoA carboxylase carboxyl transferase subunit beta,True
+BD2,K02469,C01553,Amsacrine,gyrA,IARC2B,Polyaromatic,gyrase,DNA gyrase subunit A,True
+BD2,K02470,C01553,Amsacrine,gyrB,IARC2B,Polyaromatic,gyrase,DNA gyrase subunit B,True
+BD2,K02621,C01553,Amsacrine,parC,IARC2B,Polyaromatic,topoisomerase,topoisomerase IV subunit A,True
+BD2,K02622,C01553,Amsacrine,parE,IARC2B,Polyaromatic,topoisomerase,topoisomerase IV subunit B,True
+BD2,K02825,C19304,Thiouracil,pyrR,IARC2B,Aliphatic,phosphoribosyltransferase,pyrimidine operon attenuation protein / uracil phosphoribosyltransferase,True
+BD2,K03153,C14449,Epichlorohydrin,thiO,IARC2A,Aliphatic,oxidase,glycine oxidase,True
+BD2,K03168,C01553,Amsacrine,topA,IARC2B,Polyaromatic,topoisomerase,DNA topoisomerase I,True
+BD2,K03169,C01553,Amsacrine,topB,IARC2B,Polyaromatic,topoisomerase,DNA topoisomerase III,True
+BD2,K03781,C00067,Formaldehyde,katE,PSL,Aliphatic,catalase,catalase,True
+BD2,K03781,C00067,Formaldehyde,katE,IARC1,Aliphatic,catalase,catalase,True
+BD2,K03781,C00067,Formaldehyde,katE,ATSDR,Aliphatic,catalase,catalase,True
+BD2,K03928,C10984,Cypermethrin,yvaK,EPC,Polyaromatic,carboxylesterase,carboxylesterase,True
+BD2,K03928,C14687,2-Ethoxyethanol,yvaK,PSL,Aliphatic,carboxylesterase,carboxylesterase,True
+BD2,K03928,C19309,Vinyl acetate,yvaK,IARC2B,Aliphatic,carboxylesterase,carboxylesterase,True
+BD2,K07145,C00067,Formaldehyde,isdG,ATSDR,Aliphatic,oxygenase,heme oxygenase (staphylobilin-producing),True
+BD2,K07145,C00067,Formaldehyde,isdG,PSL,Aliphatic,oxygenase,heme oxygenase (staphylobilin-producing),True
+BD2,K07145,C00067,Formaldehyde,isdG,IARC1,Aliphatic,oxygenase,heme oxygenase (staphylobilin-producing),True
+BD2,K07313,C10984,Cypermethrin,pphA,EPC,Polyaromatic,phosphatase,serine/threonine protein phosphatase 1,True
+BD2,K08093,C00067,Formaldehyde,hxlA,ATSDR,Aliphatic,synthase,3-hexulose-6-phosphate synthase,True
+BD2,K08093,C00067,Formaldehyde,hxlA,PSL,Aliphatic,synthase,3-hexulose-6-phosphate synthase,True
+BD2,K08093,C00067,Formaldehyde,hxlA,IARC1,Aliphatic,synthase,3-hexulose-6-phosphate synthase,True
+BD2,K09007,C07313,Streptozocin,folE2,IARC2B,Aliphatic,cyclohydrolase,GTP cyclohydrolase IB,True
+BD2,K12410,C14595,Methylnitrosourea,cobB,IARC2A,Aliphatic,deacetylase,NAD-dependent protein deacetylase/lipoamidase,True
+BD2,K13979,C00084,Acetaldehyde,yahK,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD2,K13979,C00084,Acetaldehyde,yahK,PSL,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD2,K13979,C00084,Acetaldehyde,yahK,IARC2B,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD2,K13979,C00469,Ethanol,yahK,IARC1,Aliphatic,dehydrogenase,alcohol dehydrogenase (NADP+),True
+BD2,K05350,C14449,Epichlorohydrin,bglB,IARC2A,Aliphatic,beta-glucosidase,beta-glucosidase,True
+BD2,K08693,C19302,Thioacetamide,yfkN,IARC2B,Aliphatic,phosphodiesterase,"2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase",True
+BD2,K15765,C00067,Formaldehyde,tmoF,ATSDR,Aliphatic,monooxygenase,toluene monooxygenase electron transfer component,True
+BD2,K15765,C00067,Formaldehyde,tmoF,PSL,Aliphatic,monooxygenase,toluene monooxygenase electron transfer component,True
+BD2,K15765,C00067,Formaldehyde,tmoF,IARC1,Aliphatic,monooxygenase,toluene monooxygenase electron transfer component,True
+BD2,K17217,C07313,Streptozocin,mccB,IARC2B,Aliphatic,lyase,cystathionine gamma-lyase / homocysteine desulfhydrase,True
+BD2,K18104,C01576,Etoposide,abcA,IARC1,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD2,K18104,C06956,Digoxin,abcA,IARC2B,Aliphatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD2,K18104,C09955,Ochratoxin A,abcA,IARC2B,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD2,K18104,C10984,Cypermethrin,abcA,EPC,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD2,K18104,C11195,Mitoxantrone,abcA,IARC2B,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD2,K18104,C19312,Acenaphthene,abcA,ATSDR,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD2,K18104,C19312,Acenaphthene,abcA,EPA,Polyaromatic,ATP-binding,"ATP-binding cassette, subfamily B, bacterial AbcA/BmrA",True
+BD2,K18369,C00207,Acetone,adh2,ATSDR,Aliphatic,dehydrogenase,alcohol dehydrogenase,True

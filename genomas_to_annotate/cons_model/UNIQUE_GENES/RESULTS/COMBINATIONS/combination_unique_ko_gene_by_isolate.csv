@@ -1,0 +1,124 @@
+combination,combination_label,target_group,sample,ko,genesymbol,compound_classes,compound_names,cpds,enzyme_activities,reference_sources,n_compounds,n_cpds,n_enzyme_activities
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K00005,gldA,Aliphatic,"1,3-Dichloro-2-propanol; 1,4-Dioxane; alpha-Chlorohydrin",C14399; C14440; C18676,dehydrogenase,ATSDR; IARC2B,3,3,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K00303,soxB,Aliphatic,Formaldehyde,C00067,oxidase,ATSDR; IARC1; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K00383,GSR,Aliphatic,Digoxin,C06956,reductase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K00569,TPMT,Aliphatic,Thiouracil,C19304,methyltransferase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K00574,cfa,Aliphatic,Vinyl fluoride,C19185,synthase,IARC2A; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K00824,dat,Aliphatic,Methyl isobutyl ketone,C19263,transaminase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K01053,gnl,Aliphatic,BHC; beta-Butyrolactone,C18738; C19201,gluconolactonase,ATSDR; EPA; IARC1; IARC2B,2,2,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K01502,E3.5.5.7,Aliphatic,Acrylonitrile; Chloroform,C01998; C13827,nitrilase,ATSDR; CONAMA; EPA; EPC; IARC2B; PSL; WFD,2,2,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K01563,dhaA,Aliphatic,"1,1,2-Trichloroethane; 1,2,3-Trichloropropane; 1,2-Dichloroethane; 3-Chloro-2-methylpropene; Bis(2-chloroethyl)ether; Chloroform; Epichlorohydrin; Formaldehyde; Methyl chloride; alpha-Chlorohydrin; alpha-Hexachlorocyclohexane; beta-1,2,3,4,5,6-Hexachlorocyclohexane; cis-1,3-Dichloropropene; trans-1,3-Dichloropropene",C00067; C06609; C06610; C06752; C06988; C13827; C14400; C14449; C14688; C15214; C18676; C19363; C19446; C19536,dehalogenase,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2A; IARC2B; PSL; WFD,14,14,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K06163,phnJ,Aliphatic,Methane,C01438,lyase,ATSDR,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K08728,E2.4.2.6,Aliphatic,Thiouracil,C19304,nucleoside,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K09007,folE2,Aliphatic,Streptozocin,C07313,cyclohydrolase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K15228,mauA,Aliphatic,Formaldehyde,C00067,dehydrogenase,ATSDR; IARC1; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K15229,mauB,Aliphatic,Formaldehyde,C00067,dehydrogenase,ATSDR; IARC1; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K18199,inhA,Aliphatic,Cyclohexyl isocyanide,C11520,hydratase,WFD,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD127,K19967,dta,Aliphatic,Acetaldehyde,C00084,aldolase,IARC1; IARC2B; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K00276,AOC3,Aliphatic,Formaldehyde,C00067,oxidase,ATSDR; IARC1; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K00433,cpo,Aliphatic,Thiouracil,C19304,chloroperoxidase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K00448,pcaG,Aliphatic,"3-Carboxy-cis,cis-muconate",C01163,dioxygenase,ATSDR; EPC; PSL; WFD,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K00449,pcaH,Aliphatic,"3-Carboxy-cis,cis-muconate",C01163,dioxygenase,ATSDR; EPC; PSL; WFD,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K00496,alkB1_2,Aliphatic,Methyl tert-butyl ether,C11344,monooxygenase,PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K01027,OXCT,Aliphatic,Streptozocin,C07313,transferase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K01046,lip,Aliphatic,Vinyl acetate,C19309,lipase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K01568,PDC,Aliphatic,Acetaldehyde,C00084,decarboxylase,IARC1; IARC2B; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K03735,eutB,Aliphatic,Acetaldehyde,C00084,ammonia-lyase,IARC1; IARC2B; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K03736,eutC,Aliphatic,Acetaldehyde,C00084,ammonia-lyase,IARC1; IARC2B; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K03782,katG,Aliphatic,Formaldehyde,C00067,catalase,ATSDR; IARC1; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K03862,vanA,Aliphatic,"1,1-Dimethylhydrazine; Formaldehyde",C00067; C19233,monooxygenase,ATSDR; IARC1; IARC2B; PSL,2,2,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K03863,vanB,Aliphatic,"1,1-Dimethylhydrazine; Formaldehyde",C00067; C19233,monooxygenase,ATSDR; IARC1; IARC2B; PSL,2,2,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K04091,ssuD,Aliphatic,"1,1,2,2-Tetrachloroethane; Formaldehyde",C00067; C19534,monooxygenase,ATSDR; EPA; IARC1; IARC2B; PSL,2,2,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K11751,ushA,Aliphatic,Thioacetamide,C19302,nucleotidase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K13954,yiaY,Aliphatic,Acetaldehyde; Chloral hydrate; Ethanol,C00084; C00469; C06899,dehydrogenase,IARC1; IARC2A; IARC2B; PSL,3,3,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K13979,yahK,Aliphatic,Acetaldehyde; Ethanol,C00084; C00469,dehydrogenase,IARC1; IARC2B; PSL,2,2,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K15852,luxR,Aliphatic,"1,1,2,2-Tetrachloroethane",C19534,regulator,ATSDR; EPA; IARC2B; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K16161,mmoC,Aliphatic,"1,1,1-Trichloroethane; 1,2-Epoxybutane; Epichlorohydrin; Methane; Methyl chloride; Thioacetamide; Trichloroethene",C01438; C06790; C14449; C18246; C19237; C19302; C19446,monooxygenase,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2A; IARC2B; PSL,7,7,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K17228,sfnG,Aliphatic,"1,1,2,2-Tetrachloroethane; Formaldehyde",C00067; C19534,monooxygenase,ATSDR; EPA; IARC1; IARC2B; PSL,2,2,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,E7,K21105,E3.1.1.102,Aliphatic,Ethylene glycol,C01380,hydrolase,PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K00148,fdhA,Aliphatic,Formaldehyde,C00067,dehydrogenase,ATSDR; IARC1; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K00221,E4.99.1.2,Aliphatic,Methane,C01438,lyase,ATSDR,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K00274,MAO,Aliphatic,Methyl isobutyl ketone,C19263,oxidase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K00301,E1.5.3.1,Aliphatic,Formaldehyde,C00067,oxidase,ATSDR; IARC1; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K01619,deoC,Aliphatic,Acetaldehyde,C00084,aldolase,IARC1; IARC2B; PSL,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K01758,CTH,Aliphatic,Streptozocin,C07313,lyase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K02825,pyrR,Aliphatic,Thiouracil,C19304,phosphoribosyltransferase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K05602,hisN,Aliphatic,Aziridine,C11687,phosphatase,IARC2B,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K18370,adh3,Aliphatic,Acetone,C00207,dehydrogenase,ATSDR,1,1,1
+aliphatic_consortium,BD127 + E7 + BD117,Aliphatic,BD117,K22363,etnE,Aliphatic,Ethylene oxide,C06548,lyase,IARC1; PSL,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K00688,PYG,Polyaromatic,Cypermethrin,C10984,phosphorylase,EPC,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K01090,E3.1.3.16,Polyaromatic,Cypermethrin,C10984,phosphatase,EPC,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K01179,E3.2.1.4,Polyaromatic,Arylmercury,C01783,endoglucanase,EPC; WFD,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K01585,speA,Polyaromatic,Arylmercury,C01783,decarboxylase,EPC; WFD,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K01732,E4.2.2.10,Polyaromatic,Mitomycin,C06681,lyase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K02277,coxD,Polyaromatic,"3,3'-Dimethoxybenzidine",C19231,oxidase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K03169,topB,Polyaromatic,Amsacrine,C01553,topoisomerase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K03206,azr,Polyaromatic,"3,3'-Dimethylbenzidine; para-(Dimethylamino)azobenzene; para-Aminoazobenzene",C03764; C14443; C19187,reductase,IARC2B,3,3,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K14338,cypD_E,Polyaromatic,Acenaphthene; Benzo[a]pyrene; Mitoxantrone; Naphthalene; Phenolphthalein; Tamoxifen,C00829; C07108; C07535; C11195; C14286; C19312,cytochrome P450,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2B; PSL; WFD,6,6,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K16216,yueD,Polyaromatic,Benzophenone,C06354,reductase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K18104,abcA,Polyaromatic,Acenaphthene; Cypermethrin; Etoposide; Mitoxantrone; Ochratoxin A,C01576; C09955; C10984; C11195; C19312,ATP-binding,ATSDR; EPA; EPC; IARC1; IARC2B,5,5,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K18967,dge1,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K19551,pelC,Polyaromatic,Mitomycin,C06681,lyase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD120,K19701,ywaD,Polyaromatic,2-Naphthylamine,C02227,aminopeptidase,IARC1,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K00799,GST,Polyaromatic,Cypermethrin,C10984,S-transferase,EPC,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K01058,pldA,Polyaromatic,Aristolochic acid,C08469,phospholipase,IARC1,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K03594,bfr,Polyaromatic,"N,N'-Diacetylbenzidine",C19217,bacterioferritin,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K03981,dsbC,Polyaromatic,"2,3,3',4,5-Pentachlorobiphenyl; 4,4'-Methylenebis(N,N-dimethylaniline)",C14135; C14365,thiol:disulfide,ATSDR; IARC1; IARC2B,2,2,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K11444,wspR,Polyaromatic,Sulfasalazine,C07316,chemotaxis,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K14581,nahAa,Polyaromatic,"(+)-(3S,4R)-cis-3,4-Dihydroxy-3,4-dihydrofluorene; Anthracene; Anthracene-cis-1,2-dihydrodiol; Benzo[a]pyrene; Benzo[a]pyrene-cis-9,10-dihydrodiol; Fluoren-9-ol; Fluorene; Naphthalene",C00829; C06711; C07535; C07715; C07721; C14315; C16203; C18276,dioxygenase,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2B; PSL; WFD,8,8,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K20956,cdgA,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K21020,siaD,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD54,K21021,tpbB,Polyaromatic,Sulfasalazine,C07316,cyclase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD117,K00758,deoA,Polyaromatic,Mitomycin,C06681,phosphorylase,IARC2B,1,1,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD117,K15733,E1.11.1.19,Polyaromatic,Auramine; Disperse Blue 1,C19193; C19236,peroxidase,IARC2B,2,2,1
+polyaromatic_consortium,BD120 + BD54 + BD117,Polyaromatic,BD117,K16045,hsd,Polyaromatic,Methoxychlor,C11043,dehydrogenase,ATSDR,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K00263,E1.4.1.9,Aliphatic,Methyl isobutyl ketone,C19263,dehydrogenase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K00274,MAO,Aliphatic,Methyl isobutyl ketone,C19263,oxidase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K00433,cpo,Aliphatic,Thiouracil,C19304,chloroperoxidase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K00457,HPD,Aliphatic,Epichlorohydrin,C14449,dioxygenase,IARC2A,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K00459,ncd2,Aliphatic,2-Nitropropane; Acetaldehyde,C00084; C02116,monooxygenase,IARC1; IARC2B; PSL,2,2,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K00929,buk,Aliphatic,Vinyl acetate,C19309,kinase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K00965,galT,Aliphatic,4-Methylimidazole,C19262,uridylyltransferase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01028,scoA,Aliphatic,Streptozocin,C07313,transferase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01029,scoB,Aliphatic,Streptozocin,C07313,transferase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01434,pac,Aliphatic,Chloroform; Vinyl acetate,C13827; C19309,amidase,ATSDR; CONAMA; EPA; EPC; IARC2B; PSL; WFD,2,2,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01495,GCH1,Aliphatic,Streptozocin,C07313,cyclohydrolase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01563,dhaA,Aliphatic,"1,1,2-Trichloroethane; 1,2,3-Trichloropropane; 1,2-Dichloroethane; 3-Chloro-2-methylpropene; Bis(2-chloroethyl)ether; Chloroform; Epichlorohydrin; Formaldehyde; Methyl chloride; alpha-Chlorohydrin; alpha-Hexachlorocyclohexane; beta-1,2,3,4,5,6-Hexachlorocyclohexane; cis-1,3-Dichloropropene; trans-1,3-Dichloropropene",C00067; C06609; C06610; C06752; C06988; C13827; C14400; C14449; C14688; C15214; C18676; C19363; C19446; C19536,dehalogenase,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2A; IARC2B; PSL; WFD,14,14,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01574,adc,Aliphatic,Acetone,C00207,decarboxylase,ATSDR,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01580,E4.1.1.15,Aliphatic,4-Methylimidazole,C19262,decarboxylase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K01673,cynT,Aliphatic,4-Methylimidazole,C19262,carbonic anhydrase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K03782,katG,Aliphatic,Formaldehyde,C00067,catalase,ATSDR; IARC1; PSL,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K04486,E3.1.3.15B,Aliphatic,Aziridine,C11687,phosphatase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K11751,ushA,Aliphatic,Thioacetamide,C19302,nucleotidase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K13531,adaB,Aliphatic,Methyl bromide,C18447,methyltransferase,EPA,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K14338,cypD_E,Aliphatic,4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone; Chloral; Formaldehyde; Propylthiouracil; Trichloroethene,C00067; C06790; C07569; C14866; C16453,cytochrome P450,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2A; IARC2B; PSL,5,5,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K16329,psuG,Aliphatic,Thiouracil,C19304,synthase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD161,K22278,pgdA,Aliphatic,Streptozocin,C07313,deacetylase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K00383,GSR,Aliphatic,Digoxin,C06956,reductase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K00823,puuE,Aliphatic,Thiouracil,C19304,aminotransferase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K01046,lip,Aliphatic,Vinyl acetate,C19309,lipase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K01620,ltaE,Aliphatic,Acetaldehyde,C00084,aldolase,IARC1; IARC2B; PSL,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K07145,isdG,Aliphatic,Formaldehyde,C00067,oxygenase,ATSDR; IARC1; PSL,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K09007,folE2,Aliphatic,Streptozocin,C07313,cyclohydrolase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K12410,cobB,Aliphatic,Methylnitrosourea,C14595,deacetylase,IARC2A,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD2,K18369,adh2,Aliphatic,Acetone,C00207,dehydrogenase,ATSDR,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD147,K00005,gldA,Aliphatic,"1,3-Dichloro-2-propanol; 1,4-Dioxane; alpha-Chlorohydrin",C14399; C14440; C18676,dehydrogenase,ATSDR; IARC2B,3,3,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD147,K01464,DPYS,Aliphatic,Thiouracil,C19304,dihydropyrimidinase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD147,K04072,adhE,Aliphatic,Acetaldehyde; Chloral hydrate; Ethanol,C00084; C00469; C06899,dehydrogenase,IARC1; IARC2A; IARC2B; PSL,3,3,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD147,K04091,ssuD,Aliphatic,"1,1,2,2-Tetrachloroethane; Formaldehyde",C00067; C19534,monooxygenase,ATSDR; EPA; IARC1; IARC2B; PSL,2,2,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD147,K05349,bglX,Aliphatic,Epichlorohydrin,C14449,beta-glucosidase,IARC2A,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD147,K05602,hisN,Aliphatic,Aziridine,C11687,phosphatase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Aliphatic,BD147,K18370,adh3,Aliphatic,Acetone,C00207,dehydrogenase,ATSDR,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K00433,cpo,Polyaromatic,Acenaphthene; Fluoranthene,C19312; C19425,chloroperoxidase,ATSDR; EPA; EPC; WFD,2,2,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K01090,E3.1.3.16,Polyaromatic,Cypermethrin,C10984,phosphatase,EPC,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K01259,pip,Polyaromatic,para-Aminoazobenzene,C19187,iminopeptidase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K01585,speA,Polyaromatic,Arylmercury,C01783,decarboxylase,EPC; WFD,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K02277,coxD,Polyaromatic,"3,3'-Dimethoxybenzidine",C19231,oxidase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K03594,bfr,Polyaromatic,"N,N'-Diacetylbenzidine",C19217,bacterioferritin,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K03809,wrbA,Polyaromatic,Mitomycin,C06681,dehydrogenase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K14338,cypD_E,Polyaromatic,Acenaphthene; Benzo[a]pyrene; Mitoxantrone; Naphthalene; Phenolphthalein; Tamoxifen,C00829; C07108; C07535; C11195; C14286; C19312,cytochrome P450,ATSDR; CONAMA; EPA; EPC; IARC1; IARC2B; PSL; WFD,6,6,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K16216,yueD,Polyaromatic,Benzophenone,C06354,reductase,IARC2B,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD161,K19701,ywaD,Polyaromatic,2-Naphthylamine,C02227,aminopeptidase,IARC1,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD2,K00823,puuE,Polyaromatic,Cypermethrin,C10984,aminotransferase,EPC,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD2,K07313,pphA,Polyaromatic,Cypermethrin,C10984,phosphatase,EPC,1,1,1
+negative_control,BD161 + BD2 + BD147,Polyaromatic,BD147,K00758,deoA,Polyaromatic,Mitomycin,C06681,phosphorylase,IARC2B,1,1,1

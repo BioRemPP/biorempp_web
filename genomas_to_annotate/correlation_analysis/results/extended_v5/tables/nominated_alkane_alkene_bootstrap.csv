@@ -1,0 +1,5 @@
+analysis,treatment,feature_name,feature,n,n_genera,partial_spearman_rho,p_value,residual_df,ci95_low_bootstrap,ci95_high_bootstrap,bootstrap_successful,q_bh_global
+nominated_alkane_alkene_no_cutoff,PL1,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,51,16,0.2666784528743283,0.12148038435859208,33,-0.07288420414911705,0.5637826139407368,1000,0.1619738458114561
+nominated_alkane_alkene_no_cutoff,PL2,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,51,16,0.3862695063890513,0.021906987595167203,33,0.12717490542899493,0.6234279732402119,1000,0.043813975190334406
+nominated_alkane_alkene_no_cutoff,PP1,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,51,16,0.003392008737064288,0.9845709718899185,33,-0.30928553649181195,0.3228486418684954,1000,0.9845709718899185
+nominated_alkane_alkene_no_cutoff,PP2,KEGG alkane/alkene KO count,KEGG::alkane_alkene_KO_count,48,15,0.5378235813134167,0.001246457795408555,31,0.2478297086474261,0.794631853239611,1000,0.00498583118163422

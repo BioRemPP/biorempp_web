@@ -1,0 +1,9 @@
+sample,official_taxon,taxonomy_source,query_taxon,kegg_org,kegg_organism_name
+BD117,Micrococcus luteus,provided_table_image,Micrococcus luteus,mlu,Micrococcus luteus NCTC 2665
+BD120,Bacillus subtilis,provided_table_image,Bacillus subtilis,bsu,Bacillus subtilis subsp. subtilis 168
+BD127,Achromobacter,provided_table_image,Achromobacter,axy,Achromobacter xylosoxidans A8
+BD147,Cellulomonas,provided_table_image,Cellulomonas,cfl,Cellulomonas flavigena DSM 20109
+BD161,Rossellomorea,provided_table_image,Rossellomorea,bvq,Rossellomorea vietnamensis 151-6
+BD2,Staphylococcus,provided_table_image,Staphylococcus,sau,Staphylococcus aureus subsp. aureus N315
+BD54,Acinetobacter,provided_table_image,Acinetobacter baumannii,acb,Acinetobacter baumannii ATCC 17978
+E7,Acinetobacter,provided_table_image,Acinetobacter baumannii,acb,Acinetobacter baumannii ATCC 17978

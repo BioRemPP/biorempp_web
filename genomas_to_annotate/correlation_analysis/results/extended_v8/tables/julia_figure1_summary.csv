@@ -1,0 +1,17 @@
+source,treatment,feature,feature_label,n_isolate_block_observations,n_unique_isolates,n_source_blocks,spearman_rho_descriptive,spearman_p_unadjusted_descriptive
+julia,PL1,total_ko_count,Total BioRemPP KOs,43,35,3,-0.11644840106992374,0.45709578899629855
+julia,PL2,total_ko_count,Total BioRemPP KOs,43,35,3,-0.15844867072665408,0.3101870557896918
+julia,PP1,total_ko_count,Total BioRemPP KOs,43,35,3,-0.20264786045355615,0.19248467742150016
+julia,PP2,total_ko_count,Total BioRemPP KOs,41,33,3,-0.29235271650438316,0.06361990912229641
+julia,PL1,Aliphatic_ko_count,Aliphatic KOs,43,35,3,0.19338560290398982,0.21404636876061817
+julia,PL2,Aliphatic_ko_count,Aliphatic KOs,43,35,3,0.17036169811817095,0.2747337677027323
+julia,PP1,Aliphatic_ko_count,Aliphatic KOs,43,35,3,0.16397179519534102,0.29340418573131294
+julia,PP2,Aliphatic_ko_count,Aliphatic KOs,41,33,3,-0.2110151039179424,0.1853900702736116
+julia,PL1,Aromatic_ko_count,Aromatic KOs,43,35,3,0.1135021023638474,0.46863723694727455
+julia,PL2,Aromatic_ko_count,Aromatic KOs,43,35,3,0.11532787344744819,0.46146698084970705
+julia,PP1,Aromatic_ko_count,Aromatic KOs,43,35,3,0.08388719559102494,0.5927743693411198
+julia,PP2,Aromatic_ko_count,Aromatic KOs,41,33,3,-0.1029381993077962,0.5218819099392522
+julia,PL1,Polyaromatic_ko_count,Polyaromatic KOs,43,35,3,-0.13854346623517175,0.3756158075551753
+julia,PL2,Polyaromatic_ko_count,Polyaromatic KOs,43,35,3,-0.1444941217232463,0.3552494700254941
+julia,PP1,Polyaromatic_ko_count,Polyaromatic KOs,43,35,3,-0.16748916770183195,0.2830279174207848
+julia,PP2,Polyaromatic_ko_count,Polyaromatic KOs,41,33,3,-0.2024781430047904,0.20422825749308388

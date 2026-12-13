@@ -1,0 +1,3270 @@
+{
+  "schema_version": "1.0",
+  "document_type": "dcpip_measurements_normalized",
+  "experiment": {
+    "name": "dcpip_tabela_jose_transcricao",
+    "assay": "DCPIP",
+    "metric_name": "percentual",
+    "unit": "%",
+    "source_note": "Transcricao dos resultados percentuais visiveis na tabela de Jose fornecida como imagem.",
+    "replicate_policy": "As tres colunas percentuais por tratamento foram registradas como replicatas; a coluna-resumo 'media' nao foi repetida como observacao.",
+    "missing_value_policy": "Replicatas em branco foram omitidas dos registros; nao foram convertidas em zero.",
+    "nonpositive_value_policy": "Resultados iguais ou inferiores a zero foram omitidos, conforme solicitado.",
+    "control_policy": "Linhas identificadas como controle foram excluidas; somente isolados foram transcritos.",
+    "decimal_policy": "Virgulas decimais foram convertidas para ponto decimal numerico.",
+    "source_blocks": [
+      "tabela_original: blocos PL1, PL2, PP1 e PP2 visiveis na imagem.",
+      "repeticao_2025-04-17: blocos de repeticao de petroleo leve e pesado visiveis na imagem."
+    ],
+    "excluded_blank_replicates": 4,
+    "excluded_nonpositive_replicates": 0
+  },
+  "treatments": [
+    {
+      "code": "PL1",
+      "petroleum_type": "leve",
+      "source_id": 1,
+      "source_origin": "nosso",
+      "description": "Petroleo leve do grupo/projeto."
+    },
+    {
+      "code": "PL2",
+      "petroleum_type": "leve",
+      "source_id": 2,
+      "source_origin": "patricia",
+      "description": "Petroleo leve obtido pela Patricia."
+    },
+    {
+      "code": "PP1",
+      "petroleum_type": "pesado",
+      "source_id": 1,
+      "source_origin": "nosso",
+      "description": "Petroleo pesado do grupo/projeto."
+    },
+    {
+      "code": "PP2",
+      "petroleum_type": "pesado",
+      "source_id": 2,
+      "source_origin": "patricia",
+      "description": "Petroleo pesado obtido pela Patricia."
+    }
+  ],
+  "measurements": [
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 80.73,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 85.39,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 55.6,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 88.17,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 90.97,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 72.2,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 81.3,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 87.97,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 68.73,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 83.78,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 86.25,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 63.71,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 76.94,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 84.07,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 80.36,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 88.11,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 77.0,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 89.51,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 80.08,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 69.63,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 61.12,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 76.29,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD107",
+      "taxon": "Stutzerimonas balearica",
+      "source_label": "BD107 - Stutzerimonas balearica",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 79.61,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 79.58,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 87.68,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 66.02,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 80.53,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 88.68,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 72.59,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 79.2,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 84.38,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 60.23,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 83.4,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 85.53,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 67.18,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 82.12,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 85.48,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 78.78,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 86.05,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 80.99,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 90.41,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 86.51,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 85.62,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 85.01,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 74.66,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 76.29,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD120",
+      "taxon": "Bacillus subtilis",
+      "source_label": "BD120 - Bacillus subtilis",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 82.77,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 78.76,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 80.44,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 79.23,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 84.29,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 81.56,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 90.03,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 85.48,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 85.62,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 83.61,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 76.69,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 76.03,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD132",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD132 - Bacillus safensis",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 82.52,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 80.53,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 70.06,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 14.67,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 62.54,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 84.3,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 66.78,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 74.36,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 62.54,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 4.44,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 91.77,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 86.16,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD143",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD143 - Bacillus stratosphericus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 63.7,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 64.12,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 56.02,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 6.18,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 57.07,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 74.52,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 67.13,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 61.2,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 8.48,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 25.78,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 90.69,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 85.04,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD145",
+      "taxon": "Tistrella",
+      "source_label": "BD145 - Tistrella",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 64.23,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 57.25,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 84.96,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 50.19,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 77.21,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 82.78,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 76.59,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 73.9,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 53.71,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 36.89,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 82.65,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 77.01,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 54.09,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 80.15,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 86.25,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 63.71,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 85.88,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 85.53,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 69.11,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 75.95,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 84.96,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 61.78,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 78.05,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 78.65,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 23.17,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 82.25,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 85.96,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 64.48,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 85.88,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 85.53,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 69.11,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 75.95,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 84.96,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 61.78,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 78.05,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 78.65,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 23.17,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 58.21,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 79.8,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 16.99,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 84.63,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 87.05,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 74.87,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 0.133,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 66.74,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 49.82,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 86.03,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 78.57,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 69.93,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 82.06,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 87.11,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 64.86,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 80.74,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 73.42,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 85.89,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 79.45,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 61.13,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 49.33,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 94.07,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 88.06,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD160",
+      "taxon": "Bacillus stratosphericus",
+      "source_label": "BD160 - Bacillus stratosphericus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 81.49,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 12.98,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 28.94,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 32.16,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 65.15,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 35.8,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 26.1,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 28.98,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 59.95,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 61.72,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD161",
+      "taxon": "Rossellomorea",
+      "source_label": "BD161 - Rossellomorea",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 81.14,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 60.66,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 37.47,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 66.22,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 66.22,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 78.25,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 72.14,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 76.81,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 71.62,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 69.16,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 69.16,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 78.35,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD162",
+      "taxon": "Bacillus safensis",
+      "source_label": "BD162 - Bacillus safensis",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 81.84,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 61.45,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 61.46,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 59.19,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 76.03,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 64.72,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 64.43,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 53.71,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 33.33,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 86.73,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 80.47,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD163",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD163 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 61.92,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 67.37,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 65.47,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 37.84,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 34.92,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 71.63,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 27.03,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 77.48,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 83.95,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 61.0,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 80.73,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 76.22,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 15.44,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 45.42,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 51.43,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 32.05,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 82.25,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 77.36,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 74.13,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 80.15,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 80.37,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 60.23,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 86.07,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 84.96,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 57.3,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 76.17,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 86.09,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 76.98,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 84.58,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 83.46,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 90.16,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 57.25,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 68.02,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 80.19,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 75.52,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 29.91,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "E7",
+      "taxon": "Acinetobacter",
+      "source_label": "E7 - Acinetobacter",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 29.74,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 75.91,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 72.18,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 69.3,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 85.61,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 72.81,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 83.68,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 60.79,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 56.39,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 58.08,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 44.59,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 45.88,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "CB13",
+      "taxon": "Enterobacter",
+      "source_label": "CB13 - Enterobacter",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 70.87,
+      "source_block": "tabela_original"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 67.37,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 65.47,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 37.84,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 34.92,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 71.63,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 27.03,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 77.48,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 83.95,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 61.0,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 80.73,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 76.22,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD165",
+      "taxon": "Bacillus paralicheniformis",
+      "source_label": "BD165 - Bacillus paralicheniformis",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 15.44,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD165"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 79.58,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 87.97,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 61.0,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 87.98,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 90.97,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 76.45,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 80.73,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 81.38,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 54.83,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 86.45,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 83.81,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD147",
+      "taxon": "Cellulomonas",
+      "source_label": "BD147 - Cellulomonas",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 56.76,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD147"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 80.15,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 86.25,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 63.71,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 85.88,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 85.53,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 69.11,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 75.95,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 84.96,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 61.78,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 78.05,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 78.65,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD151",
+      "taxon": "Bacillus",
+      "source_label": "BD151 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 23.17,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD151"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 66.03,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 81.23,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 55.6,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 69.27,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 73.21,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 29.73,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 84.35,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 88.11,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 69.88,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 78.05,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 81.95,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD158",
+      "taxon": "Salinicola",
+      "source_label": "BD158 - Salinicola",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 55.6,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD158"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 82.25,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 85.96,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 64.48,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 86.83,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 99.11,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 75.68,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 82.82,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 84.81,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 69.88,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 79.96,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 81.81,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD152",
+      "taxon": "Bacillus",
+      "source_label": "BD152 - Bacillus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 53.67,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD152"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 73.47,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 78.94,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 66.8,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 84.54,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 88.4,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 73.36,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 87.02,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 90.11,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 61.78,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 70.42,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 69.91,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD137",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD137 - Brevibacillus brevis",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 43.24,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD137"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 45.42,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 51.43,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 32.05,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 82.25,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 77.36,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 74.13,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 80.15,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 80.37,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 60.23,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 86.07,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 84.96,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD166",
+      "taxon": "Bacillus megaterium",
+      "source_label": "BD166 - Bacillus megaterium",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 57.3,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD166"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 76.34,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 83.52,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 55.98,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 84.16,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 84.81,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 70.27,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 78.63,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 86.25,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 63.32,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 85.5,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 87.82,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD139",
+      "taxon": "Brevibacillus brevis",
+      "source_label": "BD139 - Brevibacillus brevis",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 50.58,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD139"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 79.58,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 87.68,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 66.02,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 80.53,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 88.68,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 72.59,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 79.2,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 84.38,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 60.23,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 83.4,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 85.53,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD117",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD117 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 67.18,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD117"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 1,
+      "value": 80.73,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 2,
+      "value": 85.39,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL1",
+      "replicate": 3,
+      "value": 55.6,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 1,
+      "value": 88.17,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 2,
+      "value": 90.97,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PL2",
+      "replicate": 3,
+      "value": 72.2,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 1,
+      "value": 81.3,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 2,
+      "value": 87.97,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP1",
+      "replicate": 3,
+      "value": 68.73,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 1,
+      "value": 83.78,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 2,
+      "value": 86.25,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    },
+    {
+      "isolate_code": "BD1",
+      "taxon": "Micococcus luteus",
+      "source_label": "BD1 - Micococcus luteus",
+      "treatment": "PP2",
+      "replicate": 3,
+      "value": 63.71,
+      "source_block": "repeticao_2025-04-17",
+      "record_id": "BD1"
+    }
+  ]
+}

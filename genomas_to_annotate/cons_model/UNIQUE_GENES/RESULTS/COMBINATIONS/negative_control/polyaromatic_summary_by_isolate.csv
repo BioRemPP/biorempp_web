@@ -1,0 +1,4 @@
+target_group,compound_classes,sample,total_ko_gene_features,unique_ko_gene_features,total_unique_kos,sample_compounds,unique_feature_compounds,total_target_features_all_samples
+Polyaromatic,Polyaromatic,BD161,34,10,34,28,15,37
+Polyaromatic,Polyaromatic,BD2,22,2,22,18,1,37
+Polyaromatic,Polyaromatic,BD147,9,1,9,4,1,37

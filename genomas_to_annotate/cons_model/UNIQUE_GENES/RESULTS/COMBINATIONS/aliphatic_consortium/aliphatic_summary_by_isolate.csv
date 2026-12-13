@@ -1,0 +1,4 @@
+target_group,compound_classes,sample,total_ko_gene_features,unique_ko_gene_features,total_unique_kos,sample_compounds,unique_feature_compounds,total_target_features_all_samples
+Aliphatic,Aliphatic,BD127,56,16,56,43,27,90
+Aliphatic,Aliphatic,E7,60,21,60,34,19,90
+Aliphatic,Aliphatic,BD117,39,10,39,27,9,90

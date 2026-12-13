@@ -1,0 +1,22 @@
+{
+  "cutoff": 50.0,
+  "rule": ">50% success; <=50% comparator",
+  "observations": 201,
+  "isolates": 51,
+  "n_by_treatment": {
+    "PL1": 51,
+    "PL2": 51,
+    "PP1": 51,
+    "PP2": 48
+  },
+  "successes_by_treatment": {
+    "PL1": 39,
+    "PL2": 46,
+    "PP1": 30,
+    "PP2": 29
+  },
+  "missing_values_imputed": false,
+  "figures": 15,
+  "tables": 18,
+  "passed": true
+}

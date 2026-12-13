@@ -1,0 +1,69 @@
+isolate_id,organism,eggNOG_KO_gene_records,distinct_eggNOG_KOs,BioRemPP_matched_gene_records_any_target_class,unmatched_gene_records,BioRemPP_gene_class_match_rows,Aliphatic_gene_records,Aliphatic_distinct_KOs,Aromatic_gene_records,Aromatic_distinct_KOs,Polyaromatic_gene_records,Polyaromatic_distinct_KOs
+E7,Acinetobacter Baumannii oleum ficedula,2416,1858,156,2260,197,88,60,65,45,44,29
+BD24,Klebsiella pneumoniae,4441,3090,223,4218,277,130,83,81,60,66,49
+AP1BH01-1,Ochrobactrum oleinvorans,2848,1980,155,2693,204,93,59,61,39,50,34
+BD18,Ochrobactrum oleinvorans,2881,1987,155,2726,204,93,59,61,39,50,34
+BD1,Micrococcus luteus,1662,1342,83,1579,94,42,38,30,26,22,18
+BD5,Dermacoccus nishinomiyaensis,1674,1352,83,1591,94,42,38,30,26,22,18
+BD8,Rothia kristinae,1395,1190,79,1316,99,42,39,33,29,24,19
+BD22,Ochrobactrum oleinvorans,2881,1987,155,2726,204,93,59,61,39,50,34
+BD23,Ochrobactrum oleinvorans,2881,1987,155,2726,204,93,59,61,39,50,34
+BD36,Acinetobacter baumannii oleum ficedula,2416,1858,155,2261,196,87,60,65,45,44,29
+BD37,Acinetobacter baumannii oleum ficedula,2428,1865,156,2272,197,87,60,66,45,44,29
+BD38,Acinetobacter baumannii oleum ficedula,2419,1857,156,2263,198,88,60,66,45,44,29
+BD39,Acinetobacter baumannii oleum ficedula,2517,1856,163,2354,208,89,60,70,45,49,29
+BD43,Acinetobacter baumannii oleum ficedula,2413,1857,154,2259,195,87,60,65,45,43,29
+BD120,Bacillus subtilis,2916,2146,146,2770,176,75,53,55,41,46,40
+BD121,Bacillus paralicheniforms,2893,2116,150,2743,181,74,52,58,44,49,40
+BD122,Acinetobacter baumannii oleum ficedula,2430,1859,156,2274,197,88,60,65,45,44,29
+BD126,Bacillus,2910,2146,147,2763,177,76,53,55,41,46,40
+BD127,Achromobacter,3325,2136,191,3134,257,106,56,81,43,70,38
+BD129,Bacillus paralicheniforms,2895,2116,150,2745,181,74,52,58,44,49,40
+BD132,Bacillus safensis,2484,1929,123,2361,148,64,48,45,35,39,33
+BD167,Stutzerimonas balearica,2777,2172,160,2617,201,73,49,57,33,71,44
+BD166,Bacillus megaterium,3015,2081,175,2840,213,96,64,59,43,58,34
+BD48,Bacillus safensis,2412,1857,154,2258,195,87,60,65,45,43,29
+BD50,Bacillus safensis,2482,1932,123,2359,148,64,48,45,35,39,33
+BD54,Acinetobacter baumannii oleum ficedula,2418,1860,156,2262,197,88,60,65,45,44,29
+BD61,Ochrobactrum oleinvorans,2882,1987,154,2728,203,92,59,61,39,50,34
+BD67,Ochrobactrum oleophilic,2670,1903,144,2526,184,84,52,54,33,46,33
+BD68,Klebsiella pneumoniae,4441,3090,223,4218,277,130,83,81,60,66,49
+BD69,Citrobacter amalonaticus,4222,3073,167,4055,201,89,64,56,46,56,44
+BD70,Acinetobacter baumannii oleum ficedula,2421,1858,156,2265,197,88,60,65,45,44,29
+BD71,Klebsiella pneumoniae,4442,3090,223,4219,277,130,83,81,60,66,49
+BD72,Bacillus tropicus,2950,1952,170,2780,206,84,58,71,46,51,38
+BD73,Bacillus tropicus,2951,1952,171,2780,207,84,58,71,46,52,38
+BD77,Stutzerimonas balearica,2796,2193,170,2626,211,76,51,64,41,71,45
+BD81,Bacillus,2907,2145,146,2761,176,75,53,55,41,46,40
+BD83,Stutzerimonas balearica,2808,2197,169,2639,210,76,51,64,41,70,45
+BD87,Stutzerimonas balearica,2793,2197,170,2623,211,76,51,64,41,71,45
+BD95,Stutzerimonas balearica,2795,2199,169,2626,210,76,51,64,41,70,45
+BD96,Stutzerimonas balearica,2785,2199,169,2616,210,76,51,64,41,70,45
+BD101,Stutzerimonas balearica,2791,2195,169,2622,210,76,51,64,41,70,45
+BD105,Stutzerimonas frequens,2846,2219,169,2677,215,81,58,60,32,74,47
+BD106,Stutzerimonas frequens,2842,2217,169,2673,215,81,58,60,32,74,47
+BD107,Stutzerimonas balearica,2794,2189,160,2634,202,73,51,59,35,70,45
+BD108,Stutzerimonas balearica,2804,2191,160,2644,202,73,51,59,35,70,45
+BD111,Bacillus circulans,2781,2052,146,2635,177,72,52,56,43,49,40
+BD117,Micrococcus luteus,1622,1188,91,1531,111,48,39,33,24,30,19
+BD140,Brevibacillus brevis,3179,2060,170,3009,207,88,62,66,39,53,34
+BD139,Brevibacillus brevis,3180,2060,171,3009,208,88,62,67,39,53,34
+BD141,Brevibacillus brevis,3178,2060,170,3008,207,88,62,66,39,53,34
+BD143,Bacillus stratosphericus,2522,1923,129,2393,155,66,51,50,38,39,33
+BD144,Cellulomonas,1651,1139,82,1569,93,48,31,24,19,21,15
+BD145,Tistrella mobilis,3357,2042,204,3153,253,118,71,75,42,60,34
+BD147,Celullomnoas,824,642,47,777,52,27,16,14,13,11,9
+BD149,Bacillus stratosphericus,2521,1923,129,2392,155,66,51,50,38,39,33
+BD151,Bacillus,2457,1795,141,2316,170,69,45,51,31,50,35
+BD152,Bacillus,2458,1795,141,2317,170,69,45,51,31,50,35
+BD158,Salinicola,2741,2174,141,2600,170,79,58,49,35,42,31
+BD160,Bacillus stratosphericus,2522,1923,129,2393,155,66,51,50,38,39,33
+BD161,Rossellomorea,2572,1883,130,2442,160,64,50,50,33,46,34
+BD162,Bacillus safensis,2822,2063,145,2677,174,78,53,56,43,40,34
+BD163,Bacillus megaterium,3202,2132,199,3003,243,111,64,71,44,61,34
+BG1,Bacillus amyloliquefaciens,2793,2061,145,2648,174,78,53,56,43,40,34
+CB13,Enterobacter asburiae,3919,2887,171,3748,207,83,59,59,43,65,46
+BD137,Brevibacillus brevis,3179,2060,170,3009,207,88,62,66,39,53,34
+BD165,Bacillus paralicheniformis,2877,2098,150,2727,181,74,52,58,44,49,40
+BD9,Bacillus amyloliquefaciens,2781,2054,145,2636,174,78,53,56,43,40,34
+BD2,Staphylococcus hominis,1590,1327,86,1504,104,45,35,33,23,26,22

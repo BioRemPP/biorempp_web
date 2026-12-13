@@ -1,0 +1,13 @@
+combination,target_group,sample,representative_kegg_org,unique_biorempp_rows,rows_with_kegg_gene,unique_kegg_gene_entries,unique_ncbi_geneids
+aliphatic_consortium,Aliphatic,BD117,mlu,10,5,5,0
+aliphatic_consortium,Aliphatic,BD127,axy,16,15,15,0
+aliphatic_consortium,Aliphatic,E7,acb,21,15,15,0
+negative_control,Aliphatic,BD147,cfl,7,4,4,0
+negative_control,Aliphatic,BD161,bvq,22,14,14,0
+negative_control,Aliphatic,BD2,sau,8,8,8,0
+negative_control,Polyaromatic,BD147,cfl,1,1,1,0
+negative_control,Polyaromatic,BD161,bvq,10,10,10,0
+negative_control,Polyaromatic,BD2,sau,2,1,1,0
+polyaromatic_consortium,Polyaromatic,BD117,mlu,3,2,2,0
+polyaromatic_consortium,Polyaromatic,BD120,bsu,14,14,14,14
+polyaromatic_consortium,Polyaromatic,BD54,acb,9,15,15,0

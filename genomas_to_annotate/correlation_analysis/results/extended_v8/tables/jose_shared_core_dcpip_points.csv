@@ -1,0 +1,365 @@
+isolate,treatment,dcpip_mean_pct,n_source_blocks,valid_replicates,feature,ko_count,source,partition,feature_label
+BD1,PL1,75.02804382333333,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD1,PL1,75.02804382333333,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD1,PL1,75.02804382333333,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD1,PL1,75.02804382333333,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD1,PL2,83.027646466,2,5,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD1,PL2,83.027646466,2,5,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD1,PL2,83.027646466,2,5,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD1,PL2,83.027646466,2,5,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD1,PP1,71.96984863333334,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD1,PP1,71.96984863333334,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD1,PP1,71.96984863333334,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD1,PP1,71.96984863333334,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD1,PP2,75.97909518666667,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD1,PP2,75.97909518666667,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD1,PP2,75.97909518666667,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD1,PP2,75.97909518666667,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD107,PL1,54.329275130000006,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD107,PL1,54.329275130000006,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD107,PL1,54.329275130000006,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD107,PL1,54.329275130000006,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD107,PL2,80.36483845333333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD107,PL2,80.36483845333333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD107,PL2,80.36483845333333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD107,PL2,80.36483845333333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD107,PP1,62.06898598,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD107,PP1,62.06898598,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD107,PP1,62.06898598,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD107,PP1,62.06898598,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD107,PP2,61.82978793666666,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD107,PP2,61.82978793666666,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD107,PP2,61.82978793666666,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD107,PP2,61.82978793666666,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD117,PL1,68.08541196,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD117,PL1,68.08541196,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD117,PL1,68.08541196,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD117,PL1,68.08541196,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD117,PL2,81.17479815166666,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD117,PL2,81.17479815166666,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD117,PL2,81.17479815166666,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD117,PL2,81.17479815166666,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD117,PP1,61.43466066333334,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD117,PP1,61.43466066333334,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD117,PP1,61.43466066333334,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD117,PP1,61.43466066333334,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD117,PP2,72.00945550833333,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD117,PP2,72.00945550833333,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD117,PP2,72.00945550833333,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD117,PP2,72.00945550833333,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD120,PL1,76.41685242666667,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD120,PL1,76.41685242666667,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD120,PL1,76.41685242666667,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD120,PL1,76.41685242666667,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD120,PL2,80.37482712,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD120,PL2,80.37482712,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD120,PL2,80.37482712,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD120,PL2,80.37482712,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD120,PP1,75.26426765666666,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD120,PP1,75.26426765666666,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD120,PP1,75.26426765666666,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD120,PP1,75.26426765666666,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD120,PP2,76.08007145333333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD120,PP2,76.08007145333333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD120,PP2,76.08007145333333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD120,PP2,76.08007145333333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD132,PL1,81.01217021333333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD132,PL1,81.01217021333333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD132,PL1,81.01217021333333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD132,PL1,81.01217021333333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD132,PL2,62.276135409999995,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD132,PL2,62.276135409999995,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD132,PL2,62.276135409999995,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD132,PL2,62.276135409999995,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD132,PP1,73.19480689,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD132,PP1,73.19480689,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD132,PP1,73.19480689,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD132,PP1,73.19480689,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD132,PP2,81.44114261,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD132,PP2,81.44114261,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD132,PP2,81.44114261,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD132,PP2,81.44114261,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD137,PL1,73.06949243999999,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD137,PL1,73.06949243999999,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD137,PL1,73.06949243999999,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD137,PL1,73.06949243999999,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD137,PL2,82.09882452,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD137,PL2,82.09882452,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD137,PL2,82.09882452,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD137,PL2,82.09882452,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD137,PP1,79.63785857333333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD137,PP1,79.63785857333333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD137,PP1,79.63785857333333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD137,PP1,79.63785857333333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD137,PP2,61.192376893333325,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD137,PP2,61.192376893333325,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD137,PP2,61.192376893333325,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD137,PP2,61.192376893333325,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD139,PL1,71.94826304666667,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD139,PL1,71.94826304666667,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD139,PL1,71.94826304666667,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD139,PL1,71.94826304666667,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD139,PL2,79.74810973,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD139,PL2,79.74810973,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD139,PL2,79.74810973,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD139,PL2,79.74810973,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD139,PP1,76.06427862,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD139,PP1,76.06427862,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD139,PP1,76.06427862,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD139,PP1,76.06427862,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD139,PP2,74.63256112,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD139,PP2,74.63256112,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD139,PP2,74.63256112,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD139,PP2,74.63256112,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD140,PL1,54.663867996666674,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD140,PL1,54.663867996666674,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD140,PL1,54.663867996666674,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD140,PL1,54.663867996666674,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD140,PL2,63.82401291,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD140,PL2,63.82401291,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD140,PL2,63.82401291,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD140,PL2,63.82401291,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD140,PP1,41.29134398,1,2,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD140,PP1,41.29134398,1,2,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD140,PP1,41.29134398,1,2,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD140,PP1,41.29134398,1,2,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD140,PP2,47.265624998,1,2,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD140,PP2,47.265624998,1,2,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD140,PP2,47.265624998,1,2,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD140,PP2,47.265624998,1,2,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD143,PL1,55.08782413666666,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD143,PL1,55.08782413666666,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD143,PL1,55.08782413666666,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD143,PL1,55.08782413666666,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD143,PL2,71.20770054333333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD143,PL2,71.20770054333333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD143,PL2,71.20770054333333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD143,PL2,71.20770054333333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD143,PP1,47.117836708,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD143,PP1,47.117836708,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD143,PP1,47.117836708,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD143,PP1,47.117836708,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD143,PP2,80.54491369666667,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD143,PP2,80.54491369666667,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD143,PP2,80.54491369666667,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD143,PP2,80.54491369666667,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD145,PL1,42.105645186,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD145,PL1,42.105645186,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD145,PL1,42.105645186,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD145,PL1,42.105645186,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD145,PL2,66.23689653,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD145,PL2,66.23689653,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD145,PL2,66.23689653,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD145,PL2,66.23689653,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD145,PP1,31.819755646999997,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD145,PP1,31.819755646999997,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD145,PP1,31.819755646999997,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD145,PP1,31.819755646999997,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD145,PP2,79.98943127,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD145,PP2,79.98943127,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD145,PP2,79.98943127,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD145,PP2,79.98943127,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD147,PL1,70.158601395,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD147,PL1,70.158601395,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD147,PL1,70.158601395,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD147,PL1,70.158601395,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD147,PL2,81.99702001,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD147,PL2,81.99702001,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD147,PL2,81.99702001,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD147,PL2,81.99702001,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD147,PP1,63.57149039833333,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD147,PP1,63.57149039833333,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD147,PP1,63.57149039833333,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD147,PP1,63.57149039833333,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD147,PP2,73.46209052833333,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD147,PP2,73.46209052833333,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD147,PP2,73.46209052833333,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD147,PP2,73.46209052833333,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD149,PL1,76.26268087666666,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD149,PL1,76.26268087666666,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD149,PL1,76.26268087666666,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD149,PL1,76.26268087666666,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD149,PL2,86.46778329333334,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD149,PL2,86.46778329333334,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD149,PL2,86.46778329333334,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD149,PL2,86.46778329333334,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD149,PP1,54.268705383333334,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD149,PP1,54.268705383333334,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD149,PP1,54.268705383333334,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD149,PP1,54.268705383333334,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD149,PP2,90.53374352333333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD149,PP2,90.53374352333333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD149,PP2,90.53374352333333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD149,PP2,90.53374352333333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD151,PL1,74.97143664666667,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD151,PL1,74.97143664666667,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD151,PL1,74.97143664666667,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD151,PL1,74.97143664666667,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD151,PL2,77.71567545166667,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD151,PL2,77.71567545166667,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD151,PL2,77.71567545166667,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD151,PL2,77.71567545166667,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD151,PP1,64.40697939166667,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD151,PP1,64.40697939166667,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD151,PP1,64.40697939166667,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD151,PP1,64.40697939166667,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD151,PP2,70.70831636166666,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD151,PP2,70.70831636166666,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD151,PP2,70.70831636166666,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD151,PP2,70.70831636166666,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD152,PL1,74.74116244,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD152,PL1,74.74116244,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD152,PL1,74.74116244,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD152,PL1,74.74116244,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD152,PL2,83.28284424166667,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD152,PL2,83.28284424166667,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD152,PL2,83.28284424166667,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD152,PL2,83.28284424166667,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD152,PP1,56.60538257299999,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD152,PP1,56.60538257299999,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD152,PP1,56.60538257299999,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD152,PP1,56.60538257299999,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD152,PP2,61.290006815000005,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD152,PP2,61.290006815000005,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD152,PP2,61.290006815000005,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD152,PP2,61.290006815000005,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD158,PL1,59.642505405,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD158,PL1,59.642505405,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD158,PL1,59.642505405,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD158,PL1,59.642505405,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD158,PL2,69.79432283833333,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD158,PL2,69.79432283833333,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD158,PL2,69.79432283833333,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD158,PL2,69.79432283833333,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD158,PP1,66.63334280666668,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD158,PP1,66.63334280666668,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD158,PP1,66.63334280666668,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD158,PP1,66.63334280666668,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD158,PP2,75.02228870666666,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD158,PP2,75.02228870666666,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD158,PP2,75.02228870666666,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD158,PP2,75.02228870666666,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD160,PL1,78.01065025000001,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD160,PL1,78.01065025000001,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD160,PL1,78.01065025000001,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD160,PL1,78.01065025000001,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD160,PL2,80.01481006,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD160,PL2,80.01481006,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD160,PL2,80.01481006,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD160,PL2,80.01481006,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD160,PP1,63.30326762000001,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD160,PP1,63.30326762000001,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD160,PP1,63.30326762000001,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD160,PP1,63.30326762000001,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD160,PP2,87.87385839333332,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD160,PP2,87.87385839333332,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD160,PP2,87.87385839333332,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD160,PP2,87.87385839333332,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD161,PL1,20.95846366,1,2,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD161,PL1,20.95846366,1,2,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD161,PL1,20.95846366,1,2,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD161,PL1,20.95846366,1,2,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD161,PL2,44.369112136666665,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD161,PL2,44.369112136666665,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD161,PL2,44.369112136666665,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD161,PL2,44.369112136666665,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD161,PP1,27.536131355,1,2,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD161,PP1,27.536131355,1,2,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD161,PP1,27.536131355,1,2,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD161,PP1,27.536131355,1,2,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD161,PP2,67.60217321,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD161,PP2,67.60217321,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD161,PP2,67.60217321,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD161,PP2,67.60217321,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD162,PL1,54.78431891,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD162,PL1,54.78431891,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD162,PL1,54.78431891,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD162,PL1,54.78431891,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD162,PL2,72.20107734666668,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD162,PL2,72.20107734666668,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD162,PL2,72.20107734666668,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD162,PL2,72.20107734666668,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD162,PP1,72.52968666,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD162,PP1,72.52968666,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD162,PP1,72.52968666,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD162,PP1,72.52968666,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD162,PP2,76.44828491333334,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD162,PP2,76.44828491333334,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD162,PP2,76.44828491333334,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD162,PP2,76.44828491333334,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD163,PL1,44.57417018,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD163,PL1,44.57417018,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD163,PL1,44.57417018,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD163,PL1,44.57417018,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD163,PL2,66.64544796,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD163,PL2,66.64544796,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD163,PL2,66.64544796,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD163,PL2,66.64544796,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD163,PP1,50.49258694,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD163,PP1,50.49258694,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD163,PP1,50.49258694,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD163,PP1,50.49258694,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD163,PP2,76.37505069,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD163,PP2,76.37505069,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD163,PP2,76.37505069,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD163,PP2,76.37505069,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD165,PL1,67.55695604,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD165,PL1,67.55695604,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD165,PL1,67.55695604,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD165,PL1,67.55695604,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD165,PL2,57.85895413,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD165,PL2,57.85895413,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD165,PL2,57.85895413,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD165,PL2,57.85895413,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD165,PP1,66.26390024333334,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD165,PP1,66.26390024333334,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD165,PP1,66.26390024333334,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD165,PP1,66.26390024333334,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD165,PP2,60.565416088333336,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD165,PP2,60.565416088333336,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD165,PP2,60.565416088333336,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD165,PP2,60.565416088333336,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD166,PL1,55.207413285,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD166,PL1,55.207413285,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD166,PL1,55.207413285,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD166,PL1,55.207413285,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD166,PL2,76.06103667333333,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD166,PL2,76.06103667333333,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD166,PL2,76.06103667333333,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD166,PL2,76.06103667333333,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD166,PP1,64.70954075,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD166,PP1,64.70954075,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD166,PP1,64.70954075,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD166,PP1,64.70954075,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+BD166,PP2,71.830178355,2,6,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+BD166,PP2,71.830178355,2,6,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+BD166,PP2,71.830178355,2,6,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+BD166,PP2,71.830178355,2,6,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+CB13,PL1,66.42702741,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+CB13,PL1,66.42702741,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+CB13,PL1,66.42702741,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+CB13,PL1,66.42702741,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+CB13,PP1,71.53444382,1,2,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+CB13,PP1,71.53444382,1,2,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+CB13,PP1,71.53444382,1,2,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+CB13,PP1,71.53444382,1,2,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+CB13,PP2,49.69703262433333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+CB13,PP2,49.69703262433333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+CB13,PP2,49.69703262433333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+CB13,PP2,49.69703262433333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+E7,PL1,33.65269843666667,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+E7,PL1,33.65269843666667,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+E7,PL1,33.65269843666667,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+E7,PL1,33.65269843666667,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+E7,PL2,81.37402094333333,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+E7,PL2,81.37402094333333,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+E7,PL2,81.37402094333333,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+E7,PL2,81.37402094333333,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+E7,PP1,68.48640000666667,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+E7,PP1,68.48640000666667,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+E7,PP1,68.48640000666667,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+E7,PP1,68.48640000666667,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
+E7,PP2,72.40817028,1,3,total_ko_count,22,jose,shared_core,Total BioRemPP KOs
+E7,PP2,72.40817028,1,3,Aliphatic_ko_count,5,jose,shared_core,Aliphatic KOs
+E7,PP2,72.40817028,1,3,Aromatic_ko_count,0,jose,shared_core,Aromatic KOs
+E7,PP2,72.40817028,1,3,Polyaromatic_ko_count,3,jose,shared_core,Polyaromatic KOs
