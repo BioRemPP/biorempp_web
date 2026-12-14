@@ -1,0 +1,96 @@
+[
+  {
+    "anchor": "BioRemPP was not developed as a standalone pathway database",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "body",
+        "text": "To assess whether these compound-centric inferences hold on data not used in the construction of the resource, we additionally report a prospective experimental evaluation. Two synthetic bacterial consortia were designed de novo from BioRemPP outputs and tested in independent laboratory assays against a non-degrading control consortium assembled from isolates lacking the corresponding catabolic annotations. Under aromatic hydrocarbon exposure the predicted consortium retained significantly higher biomass than the control, while under aliphatic hydrocarbon exposure it showed a pronounced increase in biomass, and individual members sustained 50-65% electron transfer activity in biodegradation assays. These results, detailed below, provide experimental support for the consortium design module."
+      }
+    ]
+  },
+  {
+    "anchor": "RESULTS AND DISCUSSION",
+    "where": "before",
+    "paragraphs": [
+      {
+        "kind": "heading",
+        "text": "Prospective Experimental Validation of BioRemPP-Guided Consortia"
+      },
+      {
+        "kind": "body",
+        "text": "Synthetic consortia were assembled de novo from BioRemPP outputs to test whether compound-centric predictions translate into measurable degradation phenotypes. Compound-centric queries were used to retrieve isolates whose annotated catabolic repertoires covered aromatic and aliphatic hydrocarbons included among the curated priority contaminants, and members were combined to maximise complementarity of KO profiles within each target class. An aromatic consortium (BD120+BD54+BD117) and an aliphatic consortium (BD127+E7+BD117) were defined on this basis, whereas a non-degrading consortium (BD2+BD161+BD147) was assembled as a negative control from isolates lacking the corresponding catabolic annotations. Consortium composition was therefore established before any experimental measurement, and no experimental result was used to revise it."
+      },
+      {
+        "kind": "body",
+        "text": "_Biological resources._ The eight bacterial isolates used in this study (BD2, BD54, BD117, BD120, BD127, BD147, BD161 and E7) belong to the culture collection of the Laboratory of Molecular Biology and Genomics, Universidade Federal do Rio Grande do Norte [ISOLATE ORIGIN AND ACCESSION DETAILS - TO BE COMPLETED]. Neither these isolates nor their genomic data were part of the datasets used to compile, curate or parameterise the BioRemPP database; the assays reported here therefore constitute validation on data not used in the construction of the resource."
+      },
+      {
+        "kind": "body",
+        "text": "_Reagents._ Bushnell-Haas (BH) medium was used as the carbon-free basal medium and Luria-Bertani (LB) broth for pre-cultures. The aromatic hydrocarbon mixture contained naphthalene and phenanthrene (15 mg/L each), pyrene (7 mg/L) and toluene (1% v/v), supplemented with 500 µL of LB. Aliphatic hydrocarbons were supplied as mineral oil (1% v/v). The biodegradation assay used 2,6-dichlorophenolindophenol (DCPIP) at 80 µg/mL."
+      },
+      {
+        "kind": "body",
+        "text": "_Bacterial growth assays on hydrocarbons._ Pre-cultures of each isolate were incubated in LB broth at 37 °C and 180 rpm for 16-18 h. Cells were harvested by centrifugation (3,500 × g, 30 min), washed and resuspended in BH medium, and the optical density at 600 nm (OD600) was adjusted to 1.0. Cultures were inoculated into Erlenmeyer flasks containing 50 mL of BH medium supplemented with the carbon sources described above. Consortia were constituted by mixing equal volumes of the individual cell suspensions (OD600 = 1.0), and the non-degrading consortium (BD2+BD161+BD147) was used as the negative control for both aromatic and aliphatic hydrocarbons. Cultures were incubated at 37 °C and 180 rpm for 48 h, and biomass was quantified by measuring OD600."
+      },
+      {
+        "kind": "body",
+        "text": "_Biodegradation assay._ The electron transfer capacity of isolates and consortia in the presence of hydrocarbons was evaluated by DCPIP reduction. Reactions were carried out in a final volume of 500 µL containing 250 µL of bacterial suspension (OD600 = 1.0), 190 µL of BH medium, 50 µL of DCPIP solution (80 µg/mL) and the hydrocarbons at the concentrations described above, and were incubated at 37 °C and 180 rpm for 48 h. Samples were then centrifuged (3,500 × g, 10 min) and the absorbance of the supernatant was measured at 609 nm to quantify residual DCPIP. Abiotic controls, containing medium, hydrocarbons and DCPIP without bacterial inoculum, were incubated under the same conditions to account for spontaneous decolorisation. Biodegradation was calculated as Biodegradation (%) = [1 - (OD test / OD abiotic control)] × 100."
+      },
+      {
+        "kind": "body",
+        "text": "_Statistics._ [STATISTICAL TEST - TO BE COMPLETED], followed by [POST HOC TEST - TO BE COMPLETED], was used to compare biomass and biodegradation between conditions, with [NUMBER OF REPLICATES - TO BE COMPLETED] independent replicates per condition. Significance is reported as * p < 0.05, ** p < 0.01, *** p < 0.001 and **** p < 0.0001."
+      },
+      {
+        "kind": "body",
+        "text": "_Software._ Consortium design was performed with BioRemPP v1.0.0. Statistical analyses and plotting were performed with [SOFTWARE AND VERSION - TO BE COMPLETED]."
+      },
+      {
+        "kind": "body",
+        "text": "_Websites._ The BioRemPP web server was accessed at https://bioinfo.imd.ufrn.br/biorempp/."
+      }
+    ]
+  },
+  {
+    "anchor": "Case Studies",
+    "where": "before",
+    "paragraphs": [
+      {
+        "kind": "heading",
+        "text": "Prospective Validation of BioRemPP-Guided Consortium Design"
+      },
+      {
+        "kind": "body",
+        "text": "The consortium design module was evaluated prospectively using consortia whose composition was derived from BioRemPP outputs alone (Figure 5). In the presence of aromatic hydrocarbons, all individual isolates showed a statistically significant reduction in biomass after 48 h (Figure 5A), indicating high toxicity of the aromatic mixture. The aromatic consortium (BD120+BD54+BD117) was comparatively resilient: the non-degrading control consortium (BD2+BD161+BD147) lost approximately 50% of its initial biomass, decreasing from an OD600 of ~1.8 to ~0.85, whereas the aromatic consortium decreased only to ~1.4 (p < 0.0001; Figure 5B). The DCPIP assay revealed a dissociation between growth and metabolic activity: despite the loss of biomass, isolates BD161, BD54, BD117 and BD120 maintained electron transfer activity, with biodegradation between 50% and 65% (Figure 5C)."
+      },
+      {
+        "kind": "body",
+        "text": "With aliphatic hydrocarbons supplied as mineral oil, individual isolates displayed variable growth patterns (Figure 5D). Most strains showed negligible growth or decreasing biomass, whereas E7 and BD117 increased their OD600 to ~1.8 and ~2.8, respectively. The aliphatic consortium (BD127+E7+BD117) showed a pronounced increase in biomass, from an OD600 of ~2.1 to approximately 5.2 after 48 h, while the control consortium showed no significant growth (p < 0.0001; Figure 5E). Biodegradation profiles were consistent with these phenotypes: E7, BD117 and BD127 individually achieved 60-62% DCPIP reduction, a level retained by the consortium, whereas BD161 showed moderate activity (55%) despite negligible growth (Figure 5F)."
+      },
+      {
+        "kind": "body",
+        "text": "These assays indicate two distinct consortium behaviours, both consistent with the complementary catabolic profiles retrieved through compound-centric queries. In the aromatic condition, the predicted consortium did not outgrow its individual members but remained viable under conditions associated with biomass loss in monoculture, a pattern compatible with cross-protection and metabolic stabilisation rather than with synergistic growth. Comparable effects, in which consortium members mitigate the accumulation of toxic aromatic intermediates and preserve degradation activity, have been described for a heavy oil-degrading consortium whose strain selection also drew on the BioRemPP analytical rationale [84]. In the aliphatic condition, biomass exceeded that of the individual members, which is consistent with metabolic synergism on a complex substrate. From the perspective of the web server, the relevant outcome is that the predicted consortia and the non-degrading control were separated before experimentation on the basis of annotated catabolic complementarity, and that this separation was recovered by both biomass and electron transfer measurements. These assays quantify electron transfer activity rather than the depletion of individual compounds, and were conducted under controlled laboratory conditions; they support the interpretation that compound-centric prioritisation yields experimentally distinguishable candidate consortia, while quantitative degradation efficiency and field performance remain to be established."
+      }
+    ]
+  },
+  {
+    "anchor": "Genomic analysis mapped the consortium",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "body",
+        "text": "_Rational design of a heavy oil-degrading consortium._ The analytical rationale consolidated in BioRemPP, combined with genomic screening and flux balance analysis, also contributed to the selection of strains for a tripartite consortium comprising _Micrococcus luteus_ BD1, _Acinetobacter baumannii_ subsp. _oleum ficedula_ BD54 and _Ochrobactrum oleinvorans_ BD61 [84]. In microcosms, this consortium degraded 77% of a 16° API heavy oil within 15 days, outperforming the corresponding monocultures, and complementary assays associated this performance with biological pH buffering, mitigation of phenol accumulation and bidirectional cross-feeding between members. This study provides an additional source of information on how annotated functional complementarity relates to observed degradation, and the detoxification mechanisms described there inform the interpretation of the cross-protection observed in the aromatic consortium reported above."
+      }
+    ]
+  },
+  {
+    "anchor": "DFLS: Conceptualization",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "body",
+        "text": "JASBL: [CONTRIBUTION - TO BE COMPLETED]; JFF: [CONTRIBUTION - TO BE COMPLETED]."
+      }
+    ]
+  }
+]

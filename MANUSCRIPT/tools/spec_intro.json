@@ -1,0 +1,12 @@
+[
+  {
+    "anchor": "BioRemPP (Bioremediation Potential Profile) addresses this gap",
+    "where": "before",
+    "paragraphs": [
+      {
+        "kind": "body",
+        "text": "Several categories of resources provide the foundations for in silico bioremediation research [12]. Metabolic pathway databases, such as the Kyoto Encyclopedia of Genes and Genomes (KEGG) [13] and MetaCyc [14], catalog the enzymatic reactions and canonical routes of xenobiotic metabolism. Chemical resources, including Chemical Entities of Biological Interest (ChEBI) [15], standardize compound nomenclature, structure, physicochemical properties and classification. Specialized repositories, such as Hydrocarbon Aerobic Degradation Enzymes and Genes (HADEG) [16], curate degradation-specific genes, enzymes and microbial strains. Toxicity prediction platforms, such as Comprehensive Prediction of Small Molecule Toxicity Profiles (toxCSM) [17], estimate hazard endpoints from molecular structure. Each of these resources serves its intended purpose and constitutes an essential building block for bioremediation informatics, yet they operate independently, without integration with regulatory contaminant lists or cross-referencing between functional annotations and hazard endpoints. No current platform combines data processing, interactive visualization and this cross-referencing within a unified analytical framework supporting in silico hypothesis generation, and the resulting fragmentation limits compound-centric prioritization of bioremediation targets while reducing the efficiency of computational screening approaches."
+      }
+    ]
+  }
+]

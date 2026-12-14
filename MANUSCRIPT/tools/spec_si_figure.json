@@ -1,0 +1,14 @@
+[
+  {
+    "templates": {
+      "heading": "Supplementary Note S1",
+      "body": "This note defines the five percentage scores"
+    },
+    "where": "end",
+    "anchor": "",
+    "paragraphs": [
+      {"kind": "heading", "text": "Supplementary Figure S1"},
+      {"kind": "body", "text": "Supplementary Figure S1. UC-8.1 consortium-coverage modelling for the aliphatic hydrocarbon class. Each facet corresponds to one functional guild, that is, a set of isolates sharing an identical annotated compound profile, and shows the compounds of the aliphatic class covered by that guild. Guilds were added in order of marginal gain in covered compounds; the isolates assembled into the non-degrading control consortium were removed from the universe before guilds were formed. The guild containing BD127 is displayed so that every member of the aliphatic consortium remains visible, and is not part of the coverage set returned by the procedure. Point colour encodes the number of distinct KEGG Orthologs associated with each compound in the analysed universe; it does not represent enzymatic activity or observed degradation. The names of the isolates taken forward into the bench consortium are highlighted."}
+    ]
+  }
+]

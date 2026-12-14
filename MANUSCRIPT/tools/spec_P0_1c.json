@@ -1,0 +1,64 @@
+[
+  {
+    "anchor": "RESULTS AND DISCUSSION",
+    "where": "before",
+    "paragraphs": [
+      {
+        "kind": "heading",
+        "text": "Prospective Experimental Validation of BioRemPP-Guided Consortia"
+      },
+      {
+        "kind": "body",
+        "text": "The consortium design module was evaluated in a prospective experiment in which consortium composition was derived from BioRemPP outputs and fixed before any measurement was taken. Compound-centric queries were first used to retrieve isolates whose annotated catabolic repertoires covered aromatic and aliphatic hydrocarbons among the curated priority contaminants. Members were then combined so that the annotated functions within each consortium complemented one another across the degradation steps of the target class, which yielded an aromatic consortium (BD120+BD54+BD117) and an aliphatic consortium (BD127+E7+BD117). A third consortium (BD2+BD161+BD147) was assembled from isolates lacking the corresponding catabolic annotations and served as a non-degrading negative control. No experimental result was used to revise any of these compositions."
+      },
+      {
+        "kind": "heading",
+        "text": "_Biological resources_"
+      },
+      {
+        "kind": "body",
+        "text": "The eight bacterial isolates used in this study, designated BD2, BD54, BD117, BD120, BD127, BD147, BD161 and E7, were recovered from petroleum-associated environments and are maintained in the culture collection of the Laboratory of Molecular Biology and Genomics at the Universidade Federal do Rio Grande do Norte. Their genome sequences were generated under BioProjects PRJNA765678 and [SECOND BIOPROJECT ACCESSION - TO BE COMPLETED]. Neither the isolates nor their genomic data contributed to the compilation, curation or parameterisation of the BioRemPP database, and the assays described below therefore evaluate the platform on data that are independent of its construction."
+      },
+      {
+        "kind": "heading",
+        "text": "_Reagents_"
+      },
+      {
+        "kind": "body",
+        "text": "Bushnell-Haas (BH) medium served as the carbon-free basal medium, while Luria-Bertani (LB) broth was used for pre-cultures. Aromatic hydrocarbons were supplied as a mixture of naphthalene and phenanthrene (15 mg/L each), pyrene (7 mg/L) and toluene (1% v/v), supplemented with 500 µL of LB, whereas aliphatic hydrocarbons were supplied as mineral oil (1% v/v). Electron transfer activity was followed with 2,6-dichlorophenolindophenol (DCPIP) at 80 µg/mL."
+      },
+      {
+        "kind": "heading",
+        "text": "_Bacterial growth assays on hydrocarbons_"
+      },
+      {
+        "kind": "body",
+        "text": "Pre-cultures of each isolate were grown in LB broth at 37 °C and 180 rpm for 16 to 18 h, after which the cells were harvested by centrifugation (3,500 × g, 30 min), washed and resuspended in BH medium until the optical density at 600 nm (OD600) reached 1.0. These suspensions were inoculated into Erlenmeyer flasks containing 50 mL of BH medium supplemented with the carbon sources described above, and consortia were constituted by mixing equal volumes of the individual suspensions so that every member started from the same cell density. Cultures were incubated at 37 °C and 180 rpm for 48 h, and biomass was quantified as OD600 at the beginning and at the end of this period."
+      },
+      {
+        "kind": "heading",
+        "text": "_Biodegradation assay_"
+      },
+      {
+        "kind": "body",
+        "text": "Electron transfer capacity in the presence of hydrocarbons was assessed by DCPIP reduction, in reactions of 500 µL containing 250 µL of bacterial suspension (OD600 = 1.0), 190 µL of BH medium, 50 µL of DCPIP solution and the hydrocarbons at the concentrations given above. After 48 h at 37 °C and 180 rpm, the reactions were centrifuged (3,500 × g, 10 min) and the absorbance of the supernatant was read at 609 nm to quantify the dye that remained. Abiotic controls containing medium, hydrocarbons and DCPIP without bacterial inoculum were incubated alongside the samples to account for spontaneous decolorisation, and biodegradation was expressed as Biodegradation (%) = [1 - (OD test / OD abiotic control)] × 100."
+      },
+      {
+        "kind": "heading",
+        "text": "_Statistics_"
+      },
+      {
+        "kind": "body",
+        "text": "Biomass and biodegradation were compared between conditions by [STATISTICAL TEST - TO BE COMPLETED], followed by [POST HOC TEST - TO BE COMPLETED], using [NUMBER OF REPLICATES - TO BE COMPLETED] independent replicates per condition. Differences are reported at the thresholds * p < 0.05, ** p < 0.01, *** p < 0.001 and **** p < 0.0001."
+      },
+      {
+        "kind": "heading",
+        "text": "_Software and websites_"
+      },
+      {
+        "kind": "body",
+        "text": "Consortium design was performed with BioRemPP v1.0.0, accessed at https://bioinfo.imd.ufrn.br/biorempp/, and statistical analyses and plotting were performed with [SOFTWARE AND VERSION - TO BE COMPLETED]."
+      }
+    ]
+  }
+]

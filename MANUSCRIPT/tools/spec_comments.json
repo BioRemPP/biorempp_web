@@ -1,0 +1,78 @@
+[
+ {
+  "anchor": "Douglas Felipe de Lima Silva*, José",
+  "text": "M10 - Author list: two co-authors added for the prospective experimental validation requested by Reviewer #1 (comment 1) and Reviewer #3 (comment 1). CRediT roles still to be completed."
+ },
+ {
+  "anchor": "Environmental contamination by priority contaminants poses global risks",
+  "text": "M6 - Abstract: the minimal-consortium claim is now stated as experimentally tested, with result and significance (Reviewer #3, comment 1; Reviewer #1, comment 1). 196 words."
+ },
+ {
+  "anchor": "Keywords: Bioremediation potential",
+  "text": "M1 - Terminology standardised to 'priority contaminants' throughout, 8 occurrences (Reviewer #3, comment 4)."
+ },
+ {
+  "anchor": "Several categories of resources provide the foundations",
+  "text": "M11 - Introduction paragraphs 2 and 3 merged, 231 to 171 words, each resource category defined once (Reviewer #3, comment 3)."
+ },
+ {
+  "anchor": "To assess whether these compound-centric inferences hold",
+  "text": "M5 - New closing paragraph of the Introduction announcing the prospective validation at a high level (Reviewer #1, comment 1)."
+ },
+ {
+  "anchor": "Annotation coverage scores are computed as set ratios",
+  "text": "M15 - New Methods paragraph giving the numerator and denominator of the coverage scores, with a cross-reference to Supplementary Note S1 (Reviewer #2, comment 1; Reviewer #1, comment 2)."
+ },
+ {
+  "anchor": "Prospective Experimental Validation of BioRemPP-Guided Consortia",
+  "text": "M2 - New Methods subsection describing the prospective experiment, including the statement that no isolate or genome was used to build the database (Reviewer #1, comment 1; Reviewer #3, comment 1)."
+ },
+ {
+  "anchor": "These layers link inferred biodegradation potential",
+  "text": "M14 - Limitation statement revised: the cost of independent verification is now dimensioned by the prospective data instead of asserted as a caveat (Reviewer #1, comment 4)."
+ },
+ {
+  "anchor": "These layers link inferred biodegradation potential",
+  "text": "M18 - Two sentences added to the same paragraph naming the factors annotation does not report and positioning the approach as a first-pass screen (Reviewer #3, comment 2)."
+ },
+ {
+  "anchor": "The platform maps KO-associated compounds to regulatory pollutant lists",
+  "text": "M16 - Compliance heatmap (Figure 1D) now specified as an overlap with an agency's compound list, distinguished from legal compliance (Reviewer #2, comment 1; Reviewer #1, comment 2)."
+ },
+ {
+  "anchor": "Functional completeness metrics quantify KO annotation coverage",
+  "text": "M16 - Completeness metrics now specified against the KO universe observed in the loaded dataset, with a cross-reference to Supplementary Note S1 (Reviewer #1, comment 2; Reviewer #2, comment 1)."
+ },
+ {
+  "anchor": "Prospective Validation of BioRemPP-Guided Consortium Design",
+  "text": "M3 - New Results subsection reporting the prospective validation in depth: aromatic and aliphatic assays, DCPIP activity and interpretation (Reviewer #1, comment 1; Reviewer #3, comment 1)."
+ },
+ {
+  "anchor": "Rational design of a heavy oil-degrading consortium.",
+  "text": "M8 - New Case Studies paragraph citing Leite et al. 2026 as a complementary source, not as validation of the web server (Reviewer #1, comment 1)."
+ },
+ {
+  "anchor": "Inferences enabled by compound-centric integration",
+  "text": "M12 - New subsection stating three inferences that the source resources cannot produce separately (Reviewer #1, comment 3)."
+ },
+ {
+  "anchor": "Bioremediation genomics research faces fragmented resources",
+  "text": "M7 - Conclusions: earlier studies relabelled as retrospective applications and a sentence on the prospective validation added (Reviewer #1, comments 1 and 4)."
+ },
+ {
+  "anchor": "Supplementary data",
+  "text": "M17 - Mandatory NAR statement added, declaring the Supplementary Note S1 that defines the scoring functions (Reviewer #2, comment 1; Reviewer #1, comment 2)."
+ },
+ {
+  "anchor": "81. Leite, J.A.S.B.",
+  "text": "M9 - Leite et al. 2026 inserted as reference 81, now published; former 81-83 renumbered to 82-84 and 6 in-text citations updated (Reviewer #1, comment 1)."
+ },
+ {
+  "anchor": "Figure legends",
+  "text": "M13 - All figures converted from floating to inline, rescaled to the text column and placed above their captions; caption of Figure 2 separated from Figure 1; alt text added to Figures 1-4 (Reviewer #3, comment 5)."
+ },
+ {
+  "anchor": "Figure 5. Growth and biodegradation",
+  "text": "M4 - New Figure 5, six panels at 600 dpi, with caption and alt text, reporting the prospective validation (Reviewer #1, comment 1; Reviewer #3, comment 1)."
+ }
+]

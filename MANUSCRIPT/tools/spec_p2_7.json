@@ -1,0 +1,7 @@
+[
+  {
+    "anchor": "These layers link inferred biodegradation potential to regulatory frameworks",
+    "old": "Consequently, transcriptomic, proteomic, or metabolomic validation may be required depending on the application. BioRemPP serves as a hypothesis-generating framework that supports comparative evaluation and systems-level analysis, aligning with environmental genomics efforts for multi-omics integration",
+    "new": "Consequently, transcriptomic, proteomic, or metabolomic validation may be required depending on the application; the prospective assays reported here indicate what such confirmation costs and what the annotation-based ranking is worth, since growth and electron transfer activity diverged for several isolates while the predicted consortia were still separated from the non-degrading control. BioRemPP therefore serves as a hypothesis-generating framework whose output is actionable at the point where it is used, in prioritising candidates before culturing, rather than as a substitute for experimental confirmation, supporting comparative evaluation and systems-level analysis aligned with environmental genomics efforts for multi-omics integration"
+  }
+]

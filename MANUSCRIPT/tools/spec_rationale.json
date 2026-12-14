@@ -1,0 +1,16 @@
+[
+  {
+    "anchor": "Prospective Experimental Validation of BioRemPP-Guided Consortia",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "body",
+        "text": "Consortium composition was derived from BioRemPP outputs and fixed before the consortium assays were performed. Candidates were drawn from a collection of 68 genomes annotated with KEGG Orthologs. Eligibility was first restricted to isolates carrying an annotated profile in the Metal chemical class, used as a proxy for persistence under the co-exposure to metals and hydrocarbons that characterises petroleum-associated environments; this filter does not imply metal degradation. Compound-centric queries then delimited the KOs associated with the aliphatic and polyaromatic hydrocarbon targets among the curated priority contaminants, and isolates sharing an identical annotated compound profile were grouped into functional guilds, so that complementarity was assessed between guilds rather than between redundant inventories. The consortium-coverage procedure of UC-8.1 was run for each target class, adding guilds in order of marginal gain in covered compounds (Supplementary Figure S1), with each consortium capped at three isolates to keep the design testable at the bench. Two isolates whose individual inventories dominated the initial coverage, BD163 on the aliphatic axis and BD61 on the polyaromatic axis, were deliberately excluded from the final compositions so that a consortium would not be determined by a single inventory; both were retained in the comparison universe. Electron-transfer screening results already available for the individual isolates were consulted only after this procedure had been run, and only to break ties between candidates of equivalent coverage, by light-petroleum response on the aliphatic axis and by heavy-petroleum response on the polyaromatic axis. The procedure yielded an aliphatic consortium (BD127+E7+BD117) and a polyaromatic consortium (BD120+BD54+BD117), with BD117 retained in both as the member shared by the two selected function sets. The coverage it reports is a greedy solution and is not presented as a combinatorial optimum."
+      },
+      {
+        "kind": "body",
+        "text": "A third consortium (BD2+BD161+BD147) was assembled from isolates that carried little or no catabolic annotation relevant to the selected targets, and served as the non-degrading control. The term is annotation-specific: these isolates are not biologically inert, and the assays reported below record measurable electron-transfer activity for them. The control therefore provides the reference against which the designed consortia are compared under identical conditions, rather than a claim of metabolic inactivity. No measurement from the consortium assays was used to revise any of the three compositions."
+      }
+    ]
+  }
+]

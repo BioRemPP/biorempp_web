@@ -1,0 +1,12 @@
+[
+  {
+    "anchor": "The platform maps KO-associated compounds to regulatory pollutant lists",
+    "old": "Compliance heatmaps display sample-specific completeness potential across regulatory frameworks as percentage-based coverage scores, following the completeness scoring approach summarized in Table 1 (Figure 1D).",
+    "new": "Compliance heatmaps display, for each sample and agency, the fraction of the compound list of that agency that is also associated with the sample (Figure 1D; Supplementary Note S1, Equation S5). This quantity is an overlap between annotation-derived compound sets and regulatory lists; it does not express legal compliance or demonstrated removal of a contaminant."
+  },
+  {
+    "anchor": "Functional completeness metrics quantify pathway coverage",
+    "old": "Functional completeness metrics quantify pathway coverage as the percentage of KOs detected relative to reference pathways for each compound class. The resulting heatmap displays completeness values (0\u2212100%) across samples and chemical categories (Figure 4D), differentiating partial from near-complete pathway coverage and indicating whether catalytic capacity is distributed or concentrated within specific samples [19].",
+    "new": "Functional completeness metrics quantify KO annotation coverage as the percentage of the distinct KOs observed for a given chemical class, compound or pathway across the analysed dataset that are also present in a given sample (Supplementary Note S1, Equations S1-S4). The resulting heatmap displays coverage values (0\u2212100%) across samples and chemical categories (Figure 4D), differentiating partial from near-complete coverage of that observed universe and indicating whether catalytic capacity is distributed or concentrated within specific samples [19]. A value of 100% therefore indicates that a sample carries every KO observed for that target in the analysed data, and not that a canonical reference pathway is complete."
+  }
+]

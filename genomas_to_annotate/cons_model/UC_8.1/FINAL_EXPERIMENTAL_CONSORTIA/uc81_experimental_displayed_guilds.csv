@@ -1,0 +1,14 @@
+compoundclass,guild_id,display_reason,global_selection_order,guild_members,member_count,compound_count,test_isolates_in_guild
+Aliphatic,Group 1,global_minimum_cover,3,E7;BD48;BD54,3,34,E7
+Aliphatic,Group 10,global_minimum_cover,4,BD67,1,33,
+Aliphatic,Group 14,global_minimum_cover,5,BD117,1,27,BD117
+Aliphatic,Group 16,global_minimum_cover,1,BD145,1,43,
+Aliphatic,Group 19,global_minimum_cover,2,BD162;BG1;BD9,3,30,
+Aliphatic,Group 20,global_minimum_cover,6,CB13,1,28,
+Aliphatic,Group 7,target_guild_outside_minimum_cover,,BD127,1,43,BD127
+Polyaromatic,Group 11,global_minimum_cover,1,BD69,1,33,
+Polyaromatic,Group 12,global_minimum_cover,2,BD72;BD73,2,28,
+Polyaromatic,Group 20,global_minimum_cover,4,CB13,1,24,
+Polyaromatic,Group 4,global_minimum_cover,3,BD8;BD117,2,17,BD117
+Polyaromatic,Group 1,target_guild_outside_minimum_cover,,E7;BD48;BD54,3,28,BD54
+Polyaromatic,Group 5,target_guild_outside_minimum_cover,,BD120;BD126;BD81,3,27,BD120

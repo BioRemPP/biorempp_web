@@ -1,0 +1,17 @@
+[
+  {
+    "anchor": "Bioremediation genomics research faces",
+    "old": "Validation on novel petroleum-degrading bacteria",
+    "new": "Retrospective applications to novel petroleum-degrading bacteria"
+  },
+  {
+    "anchor": "Bioremediation genomics research faces",
+    "old": "and the patented MC1 consortium demonstrated that BioRemPP successfully predicted degradation capacity",
+    "new": "and to the patented MC1 consortium showed that BioRemPP recovered degradation capacity"
+  },
+  {
+    "anchor": "Bioremediation genomics research faces",
+    "old": "in microcosm assays. Functional inferences remain based on genomic annotation;",
+    "new": "in microcosm assays. Prospective validation carried out for this work further showed that consortia assembled de novo from BioRemPP outputs sustained growth and hydrocarbon biodegradation under conditions in which a non-degrading control consortium did not, using isolates independent of the data underlying the resource. Functional inferences remain based on genomic annotation;"
+  }
+]

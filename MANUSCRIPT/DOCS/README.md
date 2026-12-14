@@ -23,6 +23,7 @@
 | 07 | [`07_PENDING_DECISIONS.md`](./07_PENDING_DECISIONS.md) | Checklist de decisões/pendências que precisam da sua resposta | 🔴 CRÍTICO — preencher primeiro |
 | 08 | [`08_EDITING_WORKFLOW.md`](./08_EDITING_WORKFLOW.md) | Workflow sugerido para trabalhar no VS Code com Claude Code + Codex | 🟠 ALTA |
 | 09 | [`09_SUPPLEMENTARY_MATERIAL_SPECS.md`](./09_SUPPLEMENTARY_MATERIAL_SPECS.md) | Specs completas de material suplementar: migração de figuras, fórmulas, tabelas, notes, cross-ref | 🟠 ALTA — para R2 |
+| 10 | [`10_RESPONSE_MATRIX.md`](./10_RESPONSE_MATRIX.md) | Matriz de rastreio: cada comentário (R1-1…R3-5) ligado às modificações (M1…M13) e à resposta proposta | 🔴 CRÍTICO — base da response letter |
 
 ---
 

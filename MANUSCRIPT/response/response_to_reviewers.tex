@@ -1,0 +1,657 @@
+% =====================================================================
+%  Response to Reviewers -- NAR-00839-Web-S-2026.R1
+%  BioRemPP: a compound-centric framework for bioremediation potential
+%  profiling
+%
+%  Compile with:  pdflatex response_to_reviewers.tex   (twice)
+%  Only standard packages are used; no bibliography is required.
+%
+%  Items still to be completed before submission are typeset in red by
+%  the \TODO macro.  Search for "\TODO" to find them all.
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{textcomp}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+% ---------------------------------------------------------------- style
+\definecolor{quotegray}{gray}{0.32}
+\definecolor{rulegray}{gray}{0.75}
+
+% Verbatim reviewer comment
+\newenvironment{refcomment}
+  {\par\medskip\begingroup
+   \color{quotegray}\itshape
+   \leftskip=1.2em \rightskip=1.2em \noindent}
+  {\par\endgroup\medskip}
+
+% Run-in headings
+\newcommand{\answer}{\par\noindent\textbf{Answer.}\ \ignorespaces}
+\newcommand{\changes}{\par\medskip\noindent\textbf{Changes in the manuscript.}\ \ignorespaces}
+
+% One reviewer item
+\newcommand{\sepline}{\par\medskip\noindent\textcolor{rulegray}{\rule{\linewidth}{0.4pt}}\par\medskip}
+\newcommand{\refitem}[1]{\subsection*{#1}}
+
+% Still to be completed
+\newcommand{\TODO}[1]{\textcolor{red}{\textbf{[#1]}}}
+
+\setlength{\parskip}{0.6\baselineskip}
+
+% ---------------------------------------------------------------------
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries Response to Reviewers}\\[0.6em]
+  {\large NAR-00839-Web-S-2026.R1}\\[0.3em]
+  {\itshape BioRemPP: a compound-centric framework for bioremediation
+   potential profiling}\\[0.8em]
+\end{center}
+
+\bigskip
+
+\noindent Dear Dr Seelow,
+
+We thank you and the three referees for the second round of evaluation. Reviewer~\#1
+identified the absence of a prospective experimental validation as decisive, and we
+accept that judgement: the present revision reports new laboratory experiments,
+designed after the previous round specifically to test the predictive capacity of the
+consortium design module, performed on isolates and genomes that took no part in the
+construction of BioRemPP. We also accept the distinction the same referee drew between
+integrating a tool into a study and validating the tool, and the manuscript no longer
+offers any third-party or retrospective work as validation.
+
+The remaining points have been addressed in the manuscript rather than in the response
+letter: the scoring functions are now defined by numerator and denominator in Methods
+and formally in a new Supplementary Note, the conceptual contribution is stated as three
+named inferences that the component resources cannot produce separately, the two
+redundant Introduction paragraphs have been merged, terminology has been unified, the
+graphical abstract has been redesigned around the boundary Reviewer~\#2 asked about, and
+all main figures have been rebuilt from vector sources.
+
+All text that was changed or added in response to the referees is marked in red in the
+revised manuscript. Our point-by-point replies follow, with each comment reproduced in
+full and in the order in which it appears in the decision letter.
+
+\bigskip
+
+\noindent Yours sincerely,\\[0.4em]
+Lucymara Fassarella Agnez-Lima, on behalf of all authors
+
+\clearpage
+
+
+% =====================================================================
+\section*{Reviewer \#1}
+% =====================================================================
+
+\refitem{Comment 1 --- Absence of prospective experimental validation}
+
+\begin{refcomment}
+This was the single most critical requirement in my initial review, particularly for the
+minimal microbial consortium design module, which the authors themselves position as a
+major innovation. The response confirms that all case studies presented are retrospective
+demonstrations using previously characterized strains and consortia. No de novo
+prediction, environmental screening, or laboratory validation specifically designed to
+test BioRemPP's predictive power has been performed and included in this manuscript.
+
+The authors attempt to compensate for this gap by citing a separate, unpublished
+manuscript (Leite et al., 2026, submitted). This is not acceptable as validation evidence
+for the current submission. [\ldots] This is a category error: integrating a tool into a
+study is not equivalent to validating the tool itself. The requirement for validation
+specific to BioRemPP remains entirely unmet.
+
+The authors also describe extensive internal use of the analytical rationale on more than
+60 isolates. While this may demonstrate utility within their own laboratory, it is not a
+substitute for a rigorous, transparently reported validation experiment in the manuscript.
+\end{refcomment}
+
+\answer
+We thank the reviewer for this decisive point, and we have met it with new experimental
+data rather than with argument. The revised manuscript reports a prospective validation
+designed specifically to test the predictive capacity of the consortium design module.
+Two synthetic consortia were assembled \textit{de novo} from BioRemPP outputs --- an
+aromatic consortium (BD120\,+\,BD54\,+\,BD117) and an aliphatic consortium
+(BD127\,+\,E7\,+\,BD117) --- together with a third consortium
+(BD2\,+\,BD161\,+\,BD147) assembled from isolates carrying little or no catabolic
+annotation relevant to the selected targets, which served as the non-degrading control.
+The composition of all three was fixed before any experimental measurement was taken,
+and no measurement from the consortium assays was used to revise any composition.
+
+Under aromatic hydrocarbon exposure, every individual isolate lost biomass over 48\,h,
+indicating high toxicity of the mixture; the control consortium fell from an OD$_{600}$
+of ${\sim}1.8$ to ${\sim}0.85$, while the predicted aromatic consortium declined only to
+${\sim}1.4$ ($p < 0.0001$). Under aliphatic hydrocarbon exposure, the predicted
+consortium rose from an OD$_{600}$ of ${\sim}2.1$ to ${\sim}5.2$ in 48\,h, exceeding
+each of its individual members, while the control showed no significant growth
+($p < 0.0001$). In parallel DCPIP assays, individual members sustained 50--65\%
+electron transfer activity. The two conditions therefore produced two distinct
+behaviours --- cross-protection under aromatics, metabolic synergism under aliphatics
+--- and in both the annotation-based separation made before experimentation was
+recovered by both biomass and electron transfer measurements.
+
+Independence from the resource is explicit. The eight isolates were recovered from
+petroleum-associated environments and are maintained in the culture collection of our
+laboratory; neither they nor their genomic data contributed to the compilation, curation
+or parameterisation of the BioRemPP database. Their genome sequences are deposited in NCBI
+under BioProject PRJNA765678, and the BioSample accession of every isolate is now given
+in Methods --- SAMN55267912 (BD2), SAMN29151907 (BD54), SAMN55196913 (BD117),
+SAMN53471653 (BD120), SAMN55249331 (BD127), SAMN55249733 (BD147), SAMN55249545 (BD161)
+and SAMN21897459 (E7) --- and referred to in the Data availability statement. The
+experiments consequently evaluate the platform on data that played no part in its
+construction.
+
+We accept the distinction the reviewer draws, and we have applied it throughout. The
+study previously cited as Leite et al. (submitted) has since been published, and it is
+now cited only as a complementary source of information on functional complementarity in
+a designed consortium --- never as validation of the web server. The earlier work on MC1
+and on the novel species and subspecies is now described as \textit{retrospective
+applications}, in a section that says so in its opening sentence, and the word
+\textit{validation} is reserved for the experiments reported here.
+
+We have also written out the selection rationale, which the previous version left
+implicit, since a prospective claim is only as transparent as the procedure that produced
+it. Methods now state: the eligibility filter applied to the candidate collection; the
+grouping of isolates into functional guilds by annotated compound profile; the UC-8.1
+coverage procedure run for each target class, whose guild structure is shown in
+Supplementary Figures S1 and S2; the cap of three members per consortium; and the
+deliberate exclusion of the two isolates whose individual inventories dominated the
+initial coverage, so that a consortium would not be determined by a single inventory.
+Electron-transfer screening data already available for the individual isolates were
+consulted \textit{only after} that procedure had been run, and only to break ties between
+candidates of equivalent coverage. We also state the scope of the control explicitly: it
+is non-degrading in the annotation-specific sense, not biologically inert, and the assays
+report measurable activity for its members.
+
+
+\changes
+New Methods subsection \textit{Prospective Experimental Validation of BioRemPP-Guided
+Consortia}, with the design rationale, biological resources and independence statement,
+reagents and culture conditions, the DCPIP biodegradation assay, and statistics and
+software; new Results subsection \textit{Prospective Validation of BioRemPP-Guided
+Consortium Design}; new Figure~5 (six panels) with caption and alt text; new closing
+paragraph of the Introduction anticipating the validation; revised Abstract and
+Conclusions; revised Case Studies preamble; Supplementary Figures S1 and S2; reference
+list updated.
+
+\sepline
+
+\refitem{Comment 2 --- Opacity of pathway-level completeness}
+
+\begin{refcomment}
+The manuscript and interface still do not enable a user to evaluate what proportion of a
+given biodegradation pathway is actually covered by the input KEGG Orthologs. The
+bioremediation potential scoring and compliance scores introduced in Fig.~1D are described
+as exploratory metrics based on ``completeness and coverage'', yet the outputs themselves
+do not visually or numerically convey pathway completeness. A user is left with a final
+score that remains a black box [\ldots]
+
+The revision adds textual caveats that these scores are ``exploratory'' and do not
+represent experimental evidence. This is a downgrading of the claims, not a solution to
+the transparency problem.
+\end{refcomment}
+
+\answer
+We agree that an exploratory caveat does not address interpretability, and we have
+replaced it with an explicit definition rather than a further qualification. The main
+text now states the scoring function directly in Methods: for a sample $s$ and a target
+$t$ --- a chemical class, a compound, or a HADEG or KEGG pathway --- the score is the
+number of distinct KEGG Orthologs associated with both $s$ and $t$, divided by the number
+of distinct KEGG Orthologs associated with $t$ across all samples of the analysed
+dataset. Supplementary Note~S1 gives the scoring function for every use case (Equations
+S1--S5), the notation, the conventions adopted when a universe is empty, and worked
+examples.
+
+The revised text also makes the scope of the denominator explicit, which we believe is
+where the ambiguity the reviewer describes originates. The denominator is the KO universe
+\textit{observed in the loaded dataset}, so a value of 100\% means that a sample carries
+every KO observed for that target in the analysed data, and not that a canonical
+reference pathway is complete. The previous wording, ``relative to reference pathways'',
+invited precisely the reading the reviewer warns against and has been corrected in both
+the platform description and the Results.
+
+BioRemPP also presents related KO annotations at complementary levels of resolution,
+rather than treating one score as a complete account of biodegradation. UC-8.2 summarizes
+coverage by chemical class, UC-8.3 resolves it by individual compound, UC-8.4 organizes
+the annotations by HADEG degradation pathway, and UC-8.5 by KEGG pathway. These views
+support movement from broader chemical categories to specific compounds and curated
+pathway contexts; they are complementary, not interchangeable, because each target and
+database defines its own KO universe. Each use case provides an interactive heatmap and
+downloadable results in CSV, Excel, and JSON formats, allowing users to inspect the
+sample-by-target patterns visually or continue the analysis with the exported data.
+
+Users can then move from these summaries to more granular views of the same annotation
+space. For pathway-focused follow-up, UC-4.1 ranks the distinct KOs annotated to KEGG
+pathways in a selected sample, whereas UC-4.5 maps the presence of individual gene
+annotations across samples for a selected pathway. For compound-focused follow-up,
+UC-4.6 displays KO annotation diversity for sample--compound pairs, and UC-4.7 exposes
+gene--compound co-annotations together with the samples that carry them; UC-4.8 further
+allows users to inspect a sample's gene inventory and its associated compounds and KOs.
+UC-4.9 adds an enzyme-activity view by summarizing the diversity of gene annotations
+associated with each activity, while UC-5.4 represents gene--compound co-annotations as
+a bipartite network. Thus, a user can proceed from class- or pathway-level summaries to
+pathway, gene, compound, enzyme, and sample-level relationships. These are complementary
+views of annotation evidence and co-occurrence, not measurements of enzyme activity or
+proof of compound degradation.
+
+The interface also includes the \textit{Analytical Suggestions} panel to guide users
+through these analyses. As shown in the interface, it groups suggestions into five tabs:
+\textit{Guiding Questions}, \textit{Basic Exploration}, \textit{By Data Type},
+\textit{Practical Applications}, and \textit{Current Trends}. This feature helps users discover relevant views, while the
+definitions above and in Supplementary Note~S1 specify what the scores do and do not
+measure.
+
+We have likewise specified what the regulatory heatmap of Figure~1D reports, since it is
+a different quantity from the completeness score and was described in terms that conflated
+the two: it is the fraction of an agency's compound list that is also associated with the
+sample, which the text now distinguishes explicitly from legal compliance and from
+demonstrated removal.
+
+\changes
+New Methods paragraph defining the scoring functions by numerator and denominator;
+revised platform description (Figure~1D) and revised Results passage on completeness
+metrics, both specifying the denominator and what the regulatory score reports; new
+Supplementary Note~S1 (Equations S1--S5); \textit{Supplementary data} statement added
+before the References.
+
+\sepline
+
+\refitem{Comment 3 --- Conceptual advance remains difficult to discern}
+
+\begin{refcomment}
+Even after this re-organization, the contribution remains incremental. Aggregating
+existing databases around a compound list is a practical integration step, but it does not
+clearly distinguish BioRemPP from other multi-resource platforms. The rephrasing does not
+introduce a new analytical capability or novel biological insight; it restructures the
+description of already presented elements. The manuscript would benefit from a more
+precise articulation of what non-obvious inference becomes possible only through this
+specific integration.
+\end{refcomment}
+
+\answer
+We have addressed this directly, in a new subsection titled \textit{Inferences enabled by
+compound-centric integration}. It opens by conceding the reviewer's premise --- the
+individual data layers are available from their source resources --- and then names three
+inferences that those resources cannot produce when used separately.
+
+\begin{enumerate}[leftmargin=1.4em,itemsep=0.35em]
+\item \textbf{Catabolic coverage separated from residual hazard.} For a given organism or
+community, the platform distinguishes compounds that are regulatory priorities and carry
+high predicted toxicity but lack any annotated catabolic route, from those for which such
+a route exists. Pathway databases answer one half of this question and toxicity predictors
+the other, and neither is indexed by regulatory relevance.
+
+\item \textbf{Actionable knowledge gaps.} Contaminants that recur across regulatory
+frameworks yet have no functional evidence in any integrated resource. These become
+visible only when the organizing axis is the regulated compound rather than the metabolic
+pathway, and they mark where bioprospecting or curation would pay off.
+
+\item \textbf{Consortium assembly from compound--KO complementarity} rather than from
+taxonomic or phenotypic similarity.
+\end{enumerate}
+
+The third inference is no longer offered as a claim: it is the one tested experimentally
+in this revision. Consortium members were selected in a single analytical session instead
+of by reconciling pathway, chemical, toxicity and regulatory records across four resources
+by hand, and the predicted consortia and the non-degrading control behaved differently in
+both growth and electron transfer assays.
+
+\changes
+New subsection \textit{Inferences enabled by compound-centric integration} (Results and
+Discussion, immediately before the Conclusions); revised Case Studies preamble.
+
+\sepline
+
+\refitem{Comment 4 --- Limitation statements do not compensate for structural gaps}
+
+\begin{refcomment}
+The addition of limitations sections in the web interface and documentation is a positive
+step, but it cannot remediate the absence of validation or the opacity of pathway coverage
+metrics. [\ldots] If its outputs require extensive independent verification to be
+actionable, the practical value proposition is substantially weakened. This tension is not
+resolved by adding caveats.
+\end{refcomment}
+
+\answer
+We agree that caveats alone do not resolve this tension, and we have addressed it where
+the limitation is stated rather than by adding further disclaimers.
+
+The revised passage makes two points. First, the cost of independent verification is no
+longer presumed: the prospective assays reported in this revision measure it. They show
+that growth and electron transfer activity diverged for several isolates --- BD161, for
+instance, sustained 55\% DCPIP reduction despite negligible growth --- which is what one
+expects when annotation reports potential rather than realised activity, and yet the
+annotation-based ranking still separated the predicted consortia from the non-degrading
+control in both conditions. The verification needed is therefore bounded, and this
+revision reports what it cost. Second, the value proposition is now stated at the point
+where the output is actually used, namely prioritising candidates before any strain is
+cultured, rather than as a claim that annotation substitutes for experimental
+confirmation.
+
+The limitations that remain --- the absence of stoichiometric and kinetic constraints, and
+the dependence on annotation quality --- are stated alongside this evidence instead of in
+place of it. We would add that this comment is connected to Comment~2: independent
+verification is cheaper when the user knows exactly what the score measures, which is what
+the new Methods definition and Supplementary Note~S1 now provide.
+
+\changes
+Results and Discussion, limitation paragraph beginning ``These layers link inferred
+biodegradation potential\ldots''; Conclusions, where ``Validation on\ldots'' became
+``Retrospective applications to\ldots'' and ``demonstrated that BioRemPP successfully
+predicted'' became ``showed that BioRemPP recovered'', with a new sentence on the
+prospective validation.
+
+\clearpage
+
+% =====================================================================
+\section*{Reviewer \#2}
+% =====================================================================
+
+\refitem{Comment 1 --- Numerator and denominator of the compliance score}
+
+\begin{refcomment}
+The authors have revised the manuscript in accordance with the reviewers' comments, and
+the readability has improved. However, the explanation of how the compliance score is
+calculated remains difficult to understand. It would be helpful to add information on the
+numerator and denominator used in the completeness calculation so that readers can better
+understand the meaning of the score.
+\end{refcomment}
+
+\answer
+We thank the reviewer for this suggestion, which also addresses a related concern raised
+by Reviewer~\#1, and both quantities are now stated in the main text rather than only in
+the supplementary material.
+
+For a sample $s$ and a target $t$ --- a chemical class, a compound, or a HADEG or KEGG
+pathway --- the numerator is the number of distinct KEGG Orthologs associated with both
+$s$ and $t$, and the denominator is the number of distinct KEGG Orthologs associated with
+$t$ across all samples of the analysed dataset; the ratio is expressed as a percentage.
+
+We should also distinguish the two scores, since the term \textit{compliance} was carrying
+both. The score shown in the regulatory heatmap is a different quantity: the fraction of a
+given agency's compound list that is also associated with the sample. It is a compound-list
+overlap, not a KO completeness, and it implies neither legal compliance nor demonstrated
+removal; the manuscript now says so explicitly. Supplementary Note~S1 gives the formal
+definition for each use case (Equations S1--S5), the conventions adopted when a universe
+is empty, and worked examples.
+
+\changes
+New Methods paragraph stating numerator and denominator; revised platform description of
+Figure~1D; Supplementary Note~S1 (Equations S1--S5); \textit{Supplementary data}
+statement.
+
+\sepline
+
+\refitem{Comment 2 --- The graphical abstract does not convey the advantages}
+
+\begin{refcomment}
+The new graphical abstract is simple and easy to understand, but I do not think it clearly
+conveys the advantages of BioRemPP. In my view, one of the strengths of BioRemPP is its
+integration of existing resources for bioremediation prediction. Therefore, it should be
+clarified whether the second module from the left is included in BioRemPP. Similarly, is
+the rightmost module also part of BioRemPP?
+\end{refcomment}
+
+\answer
+The graphical abstract has been redesigned around exactly the boundary the reviewer asked
+about, because we agree that the previous version left it undrawn. Everything that belongs
+to BioRemPP is now enclosed in a single frame headed \textit{Within BioRemPP web server},
+and everything that does not is placed outside it: the user's KO list on the left, and the
+external resources that BioRemPP integrates --- KEGG, ChEBI, HADEG, toxCSM and the nine
+regulatory agency lists --- in dashed boxes above, under the heading \textit{External
+resources --- not part of BioRemPP}, with arrows showing that they are integrated rather
+than merely adjacent.
+
+To answer the two questions directly: the databases that appeared as the second module
+from the left are external resources, integrated during curation but not part of
+BioRemPP, and they are now drawn outside the frame; the applications that appeared on the
+right are produced by BioRemPP and are now drawn inside it.
+
+The revised figure also places the integration itself at the centre of the message, which
+is the strength the reviewer identified. The frame carries the phrase
+\textit{compound-centric integration} together with the quantities it rests on, and the
+outputs that this organization makes possible.
+
+Three further points were corrected while redrawing. The BioRemPP logo has been removed,
+since the NAR guidelines do not permit logos in the graphical abstract; ``Priority
+Pollutants'' has become ``priority contaminants'', consistent with Reviewer~\#3's
+Comment~4; and the figure is now supplied as an editable PDF and as a 600\,dpi TIFF rather
+than as a PNG, at $180 \times 72$\,mm in 5:2 landscape, with Arial at 12\,pt.
+
+\changes
+Graphical abstract redrawn and resupplied in the required formats.
+
+\clearpage
+
+% =====================================================================
+\section*{Reviewer \#3}
+% =====================================================================
+
+\noindent We thank Reviewer~\#3 for the assessment that the compound-centric architecture
+is innovative and of practical value, and we have treated the five points as the
+clarifications they were asked to be.
+
+\refitem{Comment 1 --- No independent experimental evidence for minimal consortium design}
+
+\begin{refcomment}
+In the Abstract, the authors mentioned that ``BioRemPP enables the design of minimal
+microbial consortia for targeted degradation''. However, there is no independent
+experimental evidence to support this predictive conclusion. If the MC1 microbial
+consortium used is from the authors' previous studies, it cannot serve as independent
+validation; instead, validation should be conducted through new, independent experiments,
+and these experiments should be based solely on the output results of BioRemPP.
+\end{refcomment}
+
+\answer
+The reviewer's requirement is met in full, and we have adopted it as stated: the
+validation is new, independent, and derived solely from BioRemPP outputs.
+
+The consortia reported in the revised manuscript were designed by compound-centric queries
+retrieving isolates whose annotated catabolic repertoires covered the target hydrocarbons,
+and their composition was fixed before any experimental measurement was taken. The MC1
+consortium is no longer offered as validation of any kind; it is presented as a
+retrospective application, in a section that states this explicitly and refers the reader
+to the prospective experiments. The eight isolates belong to a culture collection
+unrelated to the construction of BioRemPP: neither they nor their genomic data contributed
+to the compilation, curation or parameterisation of the database, and their genome
+sequences are deposited in NCBI under BioProject PRJNA765678, with
+the BioSample accession of each isolate listed in Methods and referred to in the Data
+availability statement.
+
+The experimental outcome is summarised in our reply to Reviewer~\#1, Comment~1, and
+reported in full in the new Results subsection and in Figure~5.
+
+The Abstract has also been revised so that the consortium design capability is presented
+as tested rather than asserted: the verb ``enables'' has become ``supports'', and the
+sentence now carries the experimental result and its significance.
+
+\changes
+New Methods and Results subsections; new Figure~5; revised Abstract; Case Studies
+reclassified as retrospective applications.
+
+\sepline
+
+\refitem{Comment 2 --- Assessment based on gene presence/absence and KO annotation}
+
+\begin{refcomment}
+The authors mention that the assessment of bioremediation function is based on gene
+presence/absence and KO annotation; however, bioremediation capacity is influenced by a
+variety of factors. Is this reasonable?
+\end{refcomment}
+
+\answer
+The reviewer is right that bioremediation capacity is governed by considerably more than
+the presence of catabolic genes, and the revised manuscript states this where the
+limitation is raised rather than leaving it implicit. The text now names the factors that
+annotation does not report --- gene expression and its regulation, enzyme kinetics,
+contaminant bioavailability and speciation, physicochemical conditions such as
+temperature, pH, salinity and electron acceptor availability, and interactions between
+community members --- and positions the compound-centric profiles as a first-pass screen
+that narrows a large candidate space to a set small enough to be assayed, rather than as a
+prediction of performance \textit{in situ}.
+
+We regard this framing as reasonable precisely because it is now bounded by data instead
+of asserted. In the prospective assays reported in this revision, growth and electron
+transfer activity diverged for several isolates, which is exactly what one expects when
+annotation reports potential rather than realised activity; the annotation-based ranking
+nonetheless separated the predicted consortia from the non-degrading control under both
+hydrocarbon regimes. The screen is therefore useful for prioritisation, and it is not
+presented as a substitute for the physiological and environmental measurements.
+
+\changes
+Results and Discussion, limitation paragraph beginning ``These layers link inferred
+biodegradation potential\ldots''.
+
+\sepline
+
+\refitem{Comment 3 --- Introduction paragraphs 2 and 3 are redundant}
+
+\begin{refcomment}
+The second and third paragraphs in the Introduction are highly redundant. The second
+paragraph has already introduced the functions of various types of databases and tools,
+while the third paragraph repeats these definitions just to introduce specific databases
+and tools.
+\end{refcomment}
+
+\answer
+We agree, and the two paragraphs have been merged into one. Each category of resource is
+now defined once and introduced together with its named example: metabolic pathway
+databases with KEGG and MetaCyc, chemical resources with ChEBI, specialized repositories
+with HADEG, and toxicity prediction with toxCSM. The statement of the integration gap,
+which previously opened the third paragraph, now closes the merged one.
+
+
+
+\changes
+Introduction, second paragraph (previously paragraphs 2 and 3); order of the two
+following paragraphs exchanged.
+
+\sepline
+
+\refitem{Comment 4 --- Inconsistent terminology}
+
+\begin{refcomment}
+The Abstract refers to ``384 priority pollutants'', whereas the Introduction describes
+them as ``384 priority compounds''. Please use the same expression throughout the
+manuscript.
+\end{refcomment}
+
+\answer
+We thank the reviewer for this observation. \textit{Priority contaminants} has been
+adopted as the single term throughout the manuscript, replacing both ``priority
+pollutants'' and ``priority compounds'' in the Abstract, the Keywords, the Introduction,
+Materials and Methods, Results and the Conclusions. The term \textit{pollutant} is
+retained only where it belongs to a proper name or to an established expression, such as
+persistent organic pollutants, and in the titles of cited references.
+
+\changes
+Eight occurrences, all marked in red; the graphical abstract was relabelled to match.
+
+\sepline
+
+\refitem{Comment 5 --- Clarity of all figures}
+
+\begin{refcomment}
+The clarity of all figures needs to be improved.
+\end{refcomment}
+
+\answer
+All figures have been remade for this revision and now follow the NAR figure guidelines.
+Figures 1--4 were rebuilt from vector sources rather than rescaled: each is composed at
+the full page width of 180\,mm with all type set in Arial, and is supplied as a vector
+master in SVG together with a 600\,dpi LZW-compressed TIFF. Labels were re-laid out so
+that none collides with the plotting area or with another label, and the isolates are
+colour-coded consistently across the four figures, with one legend per figure. Figure~5
+and the graphical abstract are supplied to the same specification.
+
+Within the manuscript, every figure is now inline, scaled to the text column and placed
+immediately above its own caption, with alt text below it.
+
+\changes
+Figures 1--4 regenerated from vector sources (SVG master, 600\,dpi TIFF, 180\,mm,
+Arial); all figures made inline above their captions; caption of Figure~2 separated from
+that of Figure~1; alt text added to Figures 1--4; Table~1 unfloated.
+
+\clearpage
+
+
+% =====================================================================
+\section*{Summary of the changes}
+% =====================================================================
+
+\noindent\begin{tabularx}{\linewidth}{@{}l X l@{}}
+\toprule
+\textbf{Comment} & \textbf{Principal change} & \textbf{Status} \\
+\midrule
+R1.1 & New Methods and Results subsections reporting a prospective
+       validation experiment; new Figure~5; selection rationale written out;
+       Supplementary Figures S1--S2 & Addressed \\[0.4em]
+R1.2 & Scoring functions defined by numerator and denominator in Methods;
+       Supplementary Note~S1 (Equations S1--S5); denominator scope stated
+       in the platform description and in the Results & Addressed \\[0.4em]
+R1.3 & New subsection \textit{Inferences enabled by compound-centric
+       integration} & Addressed \\[0.4em]
+R1.4 & Limitation paragraph rewritten so that the cost of independent
+       verification is measured by the new data rather than presumed & Addressed \\[0.4em]
+R2.1 & Numerator and denominator stated in the main text; Supplementary
+       Note~S1 & Addressed \\[0.4em]
+R2.2 & Graphical abstract redesigned with an explicit boundary between
+       BioRemPP and the external resources & Addressed \\[0.4em]
+R3.1 & Consortia designed solely from BioRemPP outputs and fixed before
+       measurement; MC1 reclassified as a retrospective application;
+       Abstract revised & Addressed \\[0.4em]
+R3.2 & Factors not reported by annotation enumerated; approach positioned
+       as a first-pass screen, bounded by the new data & Addressed \\[0.4em]
+R3.3 & Introduction paragraphs 2 and 3 merged into one & Addressed \\[0.4em]
+R3.4 & \textit{Priority contaminants} adopted throughout & Addressed \\[0.4em]
+R3.5 & Figures 1--4 rebuilt from vector sources at full page width,
+       600\,dpi; figures made inline and placed above their captions;
+       alt text added & Addressed \\
+\bottomrule
+\end{tabularx}
+
+
+% =====================================================================
+\section*{Compliance with the revision instructions}
+% =====================================================================
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.35em]
+\item All text changed or added in response to the referees or the Editor is marked in
+      red in the revised manuscript. The supplementary material carries no red marking,
+      as it is new in its entirety.
+\item A graphical abstract is supplied, redrawn for this revision, as an editable PDF and
+      as a 600\,dpi TIFF at $180 \times 72$\,mm (5:2 landscape), with Arial at 12\,pt or
+      larger and no logo.
+\item Supplementary Data are available at NAR Online; the required statement has been
+      added before the References.
+\item \TODO{CONFIRM: final reference pass --- reference [29] is cited before [28] in
+      Methods (inherited from R1), the three-authors-plus-et-al.\ rule, and Chemical
+      Abstracts journal abbreviations.}
+\item \TODO{CONFIRM: author list and CRediT contributions for the two authors added with
+      the experimental work.}
+\item \TODO{CONFIRM: statistical test, post-hoc test, number of replicates and software
+      version in the Statistics subsection of Methods.}
+\item \TODO{RELEASE BEFORE SUBMISSION: of the eight BioSample records cited, only
+      SAMN29151907 (BD54), SAMN53471653 (BD120) and SAMN21897459 (E7) are public at
+      NCBI. SAMN55267912 (BD2), SAMN55196913 (BD117), SAMN55249331 (BD127),
+      SAMN55249733 (BD147) and SAMN55249545 (BD161) return no public record and must
+      be released, or the hold date brought forward, before the revision is sent.}
+\item \TODO{RESOLVE: the NCBI registration of two isolates disagrees with the
+      manuscript. SAMN53471653 is registered as \textit{Bacillus stercoris}, while the
+      text calls BD120 \textit{Bacillus subtilis}; SAMN29151907 is registered as
+      \textit{Acinetobacter} sp. BD54, while the text calls it \textit{A. baumannii}
+      subsp. \textit{oleumficedula}. Either the records or the manuscript should be
+      corrected so that they agree.}
+\end{itemize}
+
+\end{document}

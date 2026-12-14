@@ -1,0 +1,36 @@
+[
+ {
+  "templates": {
+   "heading": "Supplementary Note S1",
+   "body": "This note defines the five percentage scores"
+  },
+  "where": "end",
+  "anchor": "",
+  "paragraphs": [
+   {
+    "kind": "heading",
+    "text": "Supplementary Figures"
+   },
+   {
+    "kind": "body",
+    "text": "Supplementary Figures S1 and S2 show how the isolates taken forward into the bench consortia sit within the UC-8.1 guild structure of their target compound class. A guild is a set of isolates sharing an identical annotated compound profile, so that complementarity is assessed between guilds rather than between redundant inventories. In both figures each panel is one guild; within a panel, each column is an isolate belonging to that guild and each row is a compound of the class, and a point marks an annotated association between the two. Point colour encodes the number of distinct KEGG Orthologs associated with that compound across the analysed universe; it is an annotation count and does not represent gene expression, enzymatic activity or experimentally demonstrated removal. The universe is the analysed dataset after removal of the three isolates assembled into the non-degrading control, which leaves 48 isolates and 20 candidate guilds in each class. Names of the isolates taken forward into the bench consortia are highlighted, and a guild marked with an asterisk is one displayed so that every consortium member remains visible, which is not part of the computed cover. Vector versions of both figures are provided as separate Supplementary Data files, uc81_aliphatic_official_style.svg and uc81_polyaromatic_official_style.svg."
+   },
+   {
+    "kind": "body",
+    "text": "Supplementary Figure S1. UC-8.1 guild structure for the aliphatic hydrocarbon class. Six guilds, comprising ten isolates, cover all 59 compounds of the class present in the analysed universe. Two members of the aliphatic consortium belong to guilds within that cover, E7 in Group 1 and BD117 in Group 14; the guild containing BD127, Group 7, is displayed as a seventh panel and is not part of the cover."
+   },
+   {
+    "kind": "body",
+    "text": "Alt text: Faceted dot plot with seven panels, one per functional guild. Within each panel, columns are the isolates of that guild and rows are the aliphatic compounds of the class, with a dot where a compound is associated with an isolate. Dot colour runs from pale to dark green with the number of distinct KEGG Orthologs associated with the compound. The names E7, BD117 and BD127 are highlighted among the isolate labels."
+   },
+   {
+    "kind": "body",
+    "text": "Supplementary Figure S2. UC-8.1 guild structure for the polyaromatic hydrocarbon class. Four guilds, comprising six isolates, cover all 44 compounds of the class present in the analysed universe. Of the polyaromatic consortium, BD117 belongs to a guild within that cover, Group 4; the guilds containing BD54 and BD120, Groups 1 and 5, are displayed as additional panels and are not part of the cover. Both figures show the guild structure in which the consortia were composed, and neither consortium is presented as the minimum cover of its class: members were also required to satisfy the eligibility filter and the three-member cap described in Materials and Methods, and the cover computed here is a greedy solution rather than a proven combinatorial optimum."
+   },
+   {
+    "kind": "body",
+    "text": "Alt text: Faceted dot plot with six panels, one per functional guild. Within each panel, columns are the isolates of that guild and rows are the polyaromatic compounds of the class, with a dot where a compound is associated with an isolate. Dot colour runs from pale to dark green with the number of distinct KEGG Orthologs associated with the compound. The names BD117, BD54 and BD120 are highlighted among the isolate labels."
+   }
+  ]
+ }
+]

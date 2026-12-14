@@ -1,0 +1,26 @@
+[
+  {
+    "anchor": "83. Silva-Portela",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "same",
+        "text": "84. Leite, J.A.S.B., Freitas, J.F., de Araújo, P.V. et al. Functional complementarity in a heavy oil-degrading consortium through cross-feeding, detoxification, pH stability, and transcriptional relief. J. Hazard. Mater., 518:143918, 2026. doi: 10.1016/j.jhazmat.2026.143918."
+      }
+    ]
+  },
+  {
+    "anchor": "Figure 4. Toxicological profiling",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "same",
+        "text": "Figure 5. Growth and biodegradation performance of bacterial isolates and BioRemPP-guided synthetic consortia in the presence of hydrocarbons. (A) Biomass variation (OD600) of individual isolates in BH medium supplemented with aromatic hydrocarbons (naphthalene, phenanthrene, pyrene and toluene) at 0 h and after 48 h. (B) Biomass variation of the aromatic consortium (BD120+BD54+BD117) and the non-degrading control consortium (BD2+BD161+BD147) in aromatic-supplemented medium. (C) Biodegradation percentage, measured by DCPIP reduction, of individual isolates and consortia in aromatic-supplemented medium. (D) Biomass variation of individual isolates in basal medium supplemented with mineral oil at 0 h and after 48 h. (E) Biomass variation of the aliphatic consortium (BD127+E7+BD117) and the control consortium in mineral oil-supplemented medium. (F) Biodegradation percentage of individual isolates and consortia in mineral oil-supplemented medium. Asterisks indicate statistically significant differences (* p < 0.05; ** p < 0.01; *** p < 0.001; **** p < 0.0001)."
+      },
+      {
+        "kind": "same",
+        "text": "Alt text: Six-panel figure. Panels A and D are bar charts of optical density at 600 nm for eight individual bacterial isolates at 0 and 48 hours, in medium with aromatic hydrocarbons and with mineral oil respectively. Panels B and E compare optical density of a BioRemPP-guided consortium against a non-degrading control consortium at 0 and 48 hours in the same two conditions. Panels C and F are bar charts of biodegradation percentage measured by DCPIP reduction for individual isolates and consortia in the same two conditions. Asterisks above bars mark statistical significance."
+      }
+    ]
+  }
+]

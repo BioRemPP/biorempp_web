@@ -1,0 +1,42 @@
+[
+  {
+    "anchor": "Figure 1. BioRemPP data-architecture",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "same",
+        "text": "Alt text: Five-panel figure. Panel A is a schematic of the BioRemPP data architecture, with the core database at the centre linked to the HADEG, KEGG and toxCSM external resources. Panel B is an UpSet plot of KEGG Orthology identifiers shared between databases, with vertical bars for intersection sizes above a dot matrix. Panel C is a screenshot of the Data Tables interface listing integrated relations, KO match rates and per-database contributions. Panel D is a heatmap of degradation potential per sample across regulatory frameworks, with colour intensity encoding the compliance percentage. Panel E is an UpSet plot of compound intersections between regulatory frameworks."
+      }
+    ]
+  },
+  {
+    "anchor": "Figure 2. Exploratory ranking",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "same",
+        "text": "Alt text: Six-panel figure. Panel A is a bar plot ranking samples by number of unique KEGG Orthology identifiers. Panel B is a principal component analysis scatter plot with one point per sample, coloured by organism. Panel C is a correlation heatmap of functional similarity between samples, on a blue-to-red scale. Panel D is a hierarchical clustering dendrogram of samples, with branch colours marking clusters. Panel E is a bubble plot of sample-compound pairs in which dot size and colour encode unique KO counts. Panel F is a dot plot of gene symbols detected across samples."
+      }
+    ]
+  },
+  {
+    "anchor": "Figure 3. Network architecture",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "same",
+        "text": "Alt text: Three-panel figure. Panel A is a chord diagram linking biological samples on the left to compound categories on the right, with ribbon width encoding annotation frequency. Panel B is a co-annotation network of genes in which node colour encodes degree centrality, showing a densely connected core and sparse periphery. Panel C is a three-tier Sankey diagram with flows running from samples through chemical classes to enzymatic activities, flow width proportional to annotation frequency."
+      }
+    ]
+  },
+  {
+    "anchor": "Figure 4. Toxicological profiling",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "same",
+        "text": "Alt text: Four-panel figure. Panel A is a heatmap of predicted toxicity scores with compounds in rows and five endpoint categories in columns. Panel B is a heatmap linking high-risk compounds to per-sample gene counts. Panel C is a dot plot of sample groupings for consortium assembly, dot colour encoding unique KO counts per compound and columns representing coverage groups. Panel D is a heatmap of pathway completeness, with samples in rows, compound classes in columns and colour intensity encoding the percentage of reference KOs detected."
+      }
+    ]
+  }
+]

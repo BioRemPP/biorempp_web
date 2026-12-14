@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1397" height="972" viewBox="0 0 1397 972">
+<rect x="0.00" y="0.00" width="1397.00" height="972.00" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.0"/>
+<rect x="44.00" y="33.00" width="1289.00" height="926.00" rx="8" fill="#FFFFFF" stroke="#D2D2D2" stroke-width="1.4"/>
+<path d="M44,41 a8,8 0 0,1 8,-8 L1325,33 a8,8 0 0,1 8,8 L1333,96 L44,96 Z" fill="#FBFBFB" stroke="none" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="44.00" y1="96.00" x2="1333.00" y2="96.00" stroke="#CECECE" stroke-width="1.4" stroke-linecap="butt"/>
+<rect x="70.10" y="71.05" width="5.28" height="4.95" rx="0" fill="#444444" stroke="none" stroke-width="1.0"/>
+<rect x="77.36" y="65.55" width="5.28" height="10.45" rx="0" fill="#444444" stroke="none" stroke-width="1.0"/>
+<rect x="84.62" y="68.30" width="5.28" height="7.70" rx="0" fill="#444444" stroke="none" stroke-width="1.0"/>
+<text x="98.00" y="74.00" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">UC-2.1: Ranking of Samples by KO Richness</text>
+<rect x="1029.00" y="46.00" width="81.00" height="38.00" rx="6" fill="#78C2AD" stroke="none" stroke-width="1.0"/>
+<text x="1069.00" y="72.00" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="normal">Methods</text>
+<rect x="1118.00" y="46.00" width="187.00" height="38.00" rx="6" fill="#56CC9D" stroke="none" stroke-width="1.0"/>
+<path d="M1134.0,56.9 L1134.0,66.4 M1129.7,62.1 L1134.0,66.4 L1138.3,62.1" fill="none" stroke="#FFFFFF" stroke-width="3.2300000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1126.88" y="69.28" width="14.25" height="4.18" rx="1.33" fill="#FFFFFF" stroke="none" stroke-width="1.0"/>
+<text x="1152.00" y="72.00" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">Download Data</text>
+<polygon points="1288.00,63.90 1300.00,63.90 1294.00,69.30" fill="#FFFFFF" stroke="none" stroke-width="1.0"/>
+<rect x="69.00" y="121.00" width="1239.00" height="38.00" rx="6" fill="#FFFFFF" stroke="#56CC9D" stroke-width="1.6"/>
+<circle cx="550.60" cy="140.00" r="8.55" fill="#1A9E62" stroke="none" stroke-width="1.0"/>
+<text x="550.60" y="144.68" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">i</text>
+<text x="568.60" y="147.00" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1A9E62" text-anchor="start" font-weight="normal" font-style="normal">View Use Case Description</text>
+<rect x="69.00" y="175.00" width="1239.00" height="751.00" rx="5" fill="#FFFFFF" stroke="#DFDFDF" stroke-width="1.4"/>
+<rect x="69.00" y="175.00" width="1239.00" height="53.00" rx="5" fill="#EBF5FF" stroke="#DFDFDF" stroke-width="1.4"/>
+<text x="90.00" y="209.00" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#0056B5" text-anchor="start" font-weight="normal" font-style="normal">View Results</text>
+<path d="M1252.0,205.0 L1262.0,197.0 L1272.0,205.0" fill="none" stroke="#0056B5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88.00" y="265.00" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">Select Database:</text>
+<rect x="213.00" y="244.00" width="119.10" height="30.00" rx="4" fill="#78C2AD" stroke="none" stroke-width="1.4"/>
+<text x="272.55" y="265.00" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="normal" font-style="normal">BioRemPP</text>
+<rect x="336.10" y="244.00" width="93.64" height="30.00" rx="4" fill="#FFFFFF" stroke="#78C2AD" stroke-width="1.4"/>
+<text x="382.92" y="265.00" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#78C2AD" text-anchor="middle" font-weight="normal" font-style="normal">HADEG</text>
+<rect x="433.74" y="244.00" width="81.10" height="30.00" rx="4" fill="#FFFFFF" stroke="#78C2AD" stroke-width="1.4"/>
+<text x="474.29" y="265.00" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#78C2AD" text-anchor="middle" font-weight="normal" font-style="normal">KEGG</text>
+<text x="88.00" y="332.00" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">Filter by KO Count Range:</text>
+<line x1="114.50" y1="353.00" x2="1262.50" y2="353.00" stroke="#ABE2FB" stroke-width="4.0" stroke-linecap="round"/>
+<circle cx="114.50" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="114.50" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">0</text>
+<circle cx="227.80" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="227.80" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">23</text>
+<circle cx="341.10" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="341.10" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">46</text>
+<circle cx="454.40" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="454.40" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">69</text>
+<circle cx="567.70" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="567.70" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">92</text>
+<circle cx="681.00" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="681.00" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">115</text>
+<circle cx="794.30" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="794.30" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">138</text>
+<circle cx="907.60" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="907.60" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">161</text>
+<circle cx="1020.90" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="1020.90" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">184</text>
+<circle cx="1134.20" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="1134.20" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">207</text>
+<circle cx="1247.50" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<text x="1247.50" y="382.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">230</text>
+<circle cx="1262.50" cy="348.00" r="6.50" fill="#FFFFFF" stroke="#ABE2FB" stroke-width="2.2"/>
+<rect x="103.02" y="368.00" width="22.96" height="22.00" rx="4" fill="#3A3A3A" stroke="none" stroke-width="1.0"/>
+<text x="114.50" y="384.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">0</text>
+<rect x="1242.06" y="368.00" width="40.88" height="22.00" rx="4" fill="#3A3A3A" stroke="none" stroke-width="1.0"/>
+<text x="1262.50" y="384.00" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">233</text>
+<rect x="1021.50" y="410.24" width="17.00" height="10.54" rx="2" fill="none" stroke="#B8B8B8" stroke-width="1.6"/>
+<circle cx="1030.00" cy="415.51" r="3.40" fill="none" stroke="#B8B8B8" stroke-width="1.6"/>
+<circle cx="1055.30" cy="413.64" r="5.61" fill="none" stroke="#B8B8B8" stroke-width="1.8"/>
+<line x1="1059.72" y1="418.06" x2="1064.82" y2="422.82" stroke="#B8B8B8" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="1084.00" y1="407.35" x2="1084.00" y2="422.65" stroke="#B8B8B8" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="1076.35" y1="415.00" x2="1091.65" y2="415.00" stroke="#B8B8B8" stroke-width="1.8" stroke-linecap="butt"/>
+<rect x="1103.35" y="409.05" width="15.30" height="11.90" rx="2" fill="none" stroke="#B8B8B8" stroke-width="1.6" stroke-dasharray="3,3"/>
+<rect x="1130.35" y="409.05" width="15.30" height="11.90" rx="2" fill="none" stroke="#B8B8B8" stroke-width="1.6" stroke-dasharray="3,3"/>
+<rect x="1157.35" y="409.05" width="15.30" height="11.90" rx="2" fill="none" stroke="#B8B8B8" stroke-width="1.6"/>
+<line x1="1161.60" y1="415.00" x2="1168.40" y2="415.00" stroke="#B8B8B8" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="1165.00" y1="411.60" x2="1165.00" y2="418.40" stroke="#B8B8B8" stroke-width="1.8" stroke-linecap="butt"/>
+<rect x="1184.35" y="409.05" width="15.30" height="11.90" rx="2" fill="none" stroke="#B8B8B8" stroke-width="1.6"/>
+<line x1="1188.60" y1="415.00" x2="1195.40" y2="415.00" stroke="#B8B8B8" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M1211.3,409.1 L1226.7,420.9 M1211.3,420.9 L1226.7,409.1" fill="none" stroke="#B8B8B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1238.3,415.0 L1246.0,407.9 L1253.7,415.0 L1251.1,415.0 L1251.1,421.5 L1240.9,421.5 L1240.9,415.0 Z" fill="none" stroke="#B8B8B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1264.50" y="407.86" width="17.00" height="14.28" rx="2" fill="#3A3A3A" stroke="none" stroke-width="1.0"/>
+<rect x="1267.90" y="415.00" width="2.21" height="5.10" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.0"/>
+<rect x="1271.64" y="411.26" width="2.21" height="8.84" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.0"/>
+<rect x="1275.38" y="413.64" width="2.21" height="6.46" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.0"/>
+<text x="688.00" y="450.00" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Ranking of Samples by Functional Richness</text>
+<line x1="162.00" y1="789.50" x2="169.00" y2="789.50" stroke="#444444" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="157.00" y="795.50" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#444444" text-anchor="end" font-weight="normal" font-style="normal">0</text>
+<line x1="162.00" y1="728.50" x2="169.00" y2="728.50" stroke="#444444" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="157.00" y="734.50" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#444444" text-anchor="end" font-weight="normal" font-style="normal">50</text>
+<line x1="162.00" y1="667.50" x2="169.00" y2="667.50" stroke="#444444" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="157.00" y="673.50" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#444444" text-anchor="end" font-weight="normal" font-style="normal">100</text>
+<line x1="162.00" y1="606.50" x2="169.00" y2="606.50" stroke="#444444" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="157.00" y="612.50" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#444444" text-anchor="end" font-weight="normal" font-style="normal">150</text>
+<line x1="162.00" y1="545.50" x2="169.00" y2="545.50" stroke="#444444" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="157.00" y="551.50" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#444444" text-anchor="end" font-weight="normal" font-style="normal">200</text>
+<line x1="169.00" y1="484.50" x2="169.00" y2="789.50" stroke="#444444" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="169.00" y1="789.50" x2="1240.00" y2="789.50" stroke="#444444" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="105.00" y="644.75" transform="rotate(-90 105.00 644.75)" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#444444" text-anchor="middle" font-weight="normal">Number of Unique KOs</text>
+<rect x="184.00" y="505.24" width="106.00" height="284.26" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 237.0 803.5)"><text x="237.0" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">BD127</text></g>
+<rect x="318.86" y="519.88" width="106.00" height="269.62" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 371.9 803.5)"><text x="371.9" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">BD54</text></g>
+<rect x="453.72" y="519.88" width="106.00" height="269.62" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 506.7 803.5)"><text x="506.7" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">E7</text></g>
+<rect x="588.58" y="524.76" width="106.00" height="264.74" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 641.6 803.5)"><text x="641.6" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">BD120</text></g>
+<rect x="723.44" y="561.36" width="106.00" height="228.14" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 776.4 803.5)"><text x="776.4" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">BD161</text></g>
+<rect x="858.30" y="602.84" width="106.00" height="186.66" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 911.3 803.5)"><text x="911.3" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">BD117</text></g>
+<rect x="993.16" y="610.16" width="106.00" height="179.34" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 1046.2 803.5)"><text x="1046.2" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">BD2</text></g>
+<rect x="1128.02" y="695.56" width="106.00" height="93.94" rx="0" fill="#3CB371" stroke="none" stroke-width="1.0"/>
+<g transform="rotate(-45 1181.0 803.5)"><text x="1181.0" y="803.5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#444444" text-anchor="end">BD147</text></g>
+<text x="708.00" y="876.00" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#444444" text-anchor="middle" font-weight="normal" font-style="normal">Sample ID</text>
+</svg>

@@ -1,0 +1,7 @@
+compoundclass,test_isolate,guild_id,all_guild_members,guild_member_count,compounds_in_guild,selected_in_global_minimum_cover,global_selection_order,new_compounds_at_selection
+Aliphatic,BD127,Group 7,BD127,1,43,False,,0
+Aliphatic,E7,Group 1,E7;BD48;BD54,3,34,True,3,3
+Aliphatic,BD117,Group 14,BD117,1,27,True,5,1
+Polyaromatic,BD120,Group 5,BD120;BD126;BD81,3,27,False,,0
+Polyaromatic,BD54,Group 1,E7;BD48;BD54,3,28,False,,0
+Polyaromatic,BD117,Group 4,BD8;BD117,2,17,True,3,3

@@ -1,0 +1,12 @@
+[
+  {
+    "anchor": "Input data undergoes preprocessing, including deduplication",
+    "where": "after",
+    "paragraphs": [
+      {
+        "kind": "body",
+        "text": "Annotation coverage scores are computed as set ratios over the loaded dataset. For a sample s and a target t, which may be a chemical class, a compound, or a HADEG or KEGG pathway, the score is the number of distinct KOs associated with both s and t, divided by the number of distinct KOs associated with t across all samples of the analysed dataset, expressed as a percentage. The denominator is therefore the KO universe observed for that target in the dataset rather than an exhaustive canonical pathway list, and a value of 100% indicates that a sample carries every KO observed for that target in the analysed data rather than a complete canonical pathway. The regulatory score reported in UC-1.5 is a distinct quantity, namely the fraction of the compound list of a given agency that is also associated with the sample, which measures list overlap and not legal compliance or demonstrated removal. Formal definitions for each use case, the notation, the conventions adopted for empty universes, and worked examples are provided in Supplementary Note S1 (Equations S1-S5)."
+      }
+    ]
+  }
+]

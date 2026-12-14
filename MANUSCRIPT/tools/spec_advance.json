@@ -1,0 +1,20 @@
+[
+  {
+    "anchor": "Conclusions",
+    "where": "before",
+    "paragraphs": [
+      {
+        "kind": "heading",
+        "text": "Inferences enabled by compound-centric integration"
+      },
+      {
+        "kind": "body",
+        "text": "The individual data layers combined in BioRemPP are available from their source resources, and the contribution of the platform therefore rests on the inferences that become possible once regulatory status, catabolic annotation, chemical class and predicted toxicity are resolved for the same compound within a single query. Three such inferences are not obtainable from the component resources used separately. The first is the separation of catabolic coverage from residual hazard: for a given organism or community, the platform distinguishes compounds that are regulatory priorities and carry high predicted toxicity but lack any annotated catabolic route in the sample, from those for which such a route is present. Pathway databases answer only the second half of this question, and toxicity predictors only the first, because neither is indexed by regulatory relevance. The second is the identification of actionable knowledge gaps, that is, contaminants that appear across regulatory frameworks yet have no functional evidence associated with them in any of the integrated resources. These gaps are visible only when the organizing axis is the regulated compound rather than the metabolic pathway, and they delimit where bioprospecting or curation effort would be most informative. The third is the assembly of candidate consortia from complementarity in compound-KO coverage rather than from taxonomic or phenotypic similarity, which is the inference tested experimentally in this work."
+      },
+      {
+        "kind": "body",
+        "text": "The consortia described above illustrate the practical consequence of this organization. Their members were selected from compound-centric queries covering the aromatic and aliphatic hydrocarbons of interest, together with a control consortium defined by the absence of the corresponding annotations, and the selection was completed within a single analytical session rather than by manually reconciling pathway, chemical, toxicity and regulatory records across four resources. The experimental outcome, in which the predicted consortia and the control behaved differently in both growth and electron transfer assays, indicates that the ranking produced by this integration is informative at the point where it is used, namely before any strain is cultured."
+      }
+    ]
+  }
+]

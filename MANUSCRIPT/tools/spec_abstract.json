@@ -1,0 +1,12 @@
+[
+  {
+    "anchor": "Environmental contamination by priority contaminants poses",
+    "old": "Beyond screening individual organisms, BioRemPP enables the design of minimal microbial consortia for targeted degradation.",
+    "new": "Beyond screening individual organisms, BioRemPP supports the design of minimal microbial consortia, tested here prospectively: consortia assembled de novo from BioRemPP outputs sustained growth and biodegradation of aromatic and aliphatic hydrocarbons, while a non-degrading control consortium did not (p < 0.0001)."
+  },
+  {
+    "anchor": "Environmental contamination by priority contaminants poses",
+    "old": "The server provides interactive visualizations for data analysis and hypothesis generation.",
+    "new": "Results are explored through interactive visualizations."
+  }
+]
